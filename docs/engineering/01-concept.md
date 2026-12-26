@@ -22,7 +22,7 @@ Sabbath, even where they keep it differently or not at all. A country, a languag
 
 **There is more than one cycle.** The yearly cycle of readings is Babylonian. In Palestine, and in Egypt as late as 1170, the Torah was
 read over about three years, in more than one arrangement; some Reform and Conservative synagogues do so today. Ethiopian Jews and
-Karaites have reckonings of their own. The calendar page must show these beside each other, never one with exceptions.
+Karaites are said to have reckonings of their own. The calendar page must show these beside each other, never one with exceptions.
 
 ## The first question, and the first screen
 
@@ -47,4 +47,5 @@ An AI agent opened these on 26 December 2026. No person has checked them.
 | The day begins at evening | "Day", *Jewish Encyclopedia* 4, p. 475, [address](https://www.jewishencyclopedia.com/articles/5007-day) | supported, with an exception for the time of sacrifices |
 | Cycles of reading | "Triennial Cycle", *Encyclopaedia Judaica*, [Encyclopedia.com](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/triennial-cycle) | supported. "The older three-year cycle" was dropped: neither is shown to be older. |
 | Blue-purple and red-purple as Torah colours | Z. C. Koren, "Tekhelet", *Tradition* 54:1 (2022), [PDF](https://traditiononline.org/wp-content/uploads/2022/01/54.1-Koren.pdf) | in part: the shade of *tekhelet* is debated. The museum does not say that its purple is *tekhelet*. |
+| Ethiopian Jews and Karaites have reckonings of their own | none yet | **from general knowledge; needs a source before a page says it** |
 | Relations of Yemenite, Ethiopian, Karaite, Hasidic, Reform and secular Jews to the Sabbath | none yet | **from general knowledge; needs a source before a page says it** |

@@ -1,6 +1,6 @@
 // The first screen: this week.
 import { html, raw, page, ph, src, figure, CLDR } from '../chrome.mjs';
-import { facing, sevenDays } from '../reader.mjs';
+import { facing, sevenDays, printNote } from '../reader.mjs';
 
 export default function (ctx) {
   const gen = ctx.content('genesis-1'); const days = sevenDays(gen);
@@ -13,7 +13,8 @@ export default function (ctx) {
 <h1>The week, the month, the year</h1>
 <p class="lede">This museum is ordered by time. It begins with today, and with the reading of this week.</p>
 <p class="today" data-ui="calendars" data-cals="hebrew,gregorian" data-names='{"hebrew":"Hebrew calendar","gregorian":"Civil calendar"}'>With scripts on, today’s date in the Hebrew calendar stands here.</p>
-<p class="note">The dates on this page are computed by your browser. Nobody has compared them with a printed Jewish calendar yet. ${ph('from what hour the Jewish day is counted, with its source', 'no source for the reckoning of the day is harvested yet')}</p>
+<p class="note">The dates on this page are computed by your browser. Nobody has compared them with a printed Jewish calendar yet. </p>
+<p class="note">The Jewish day is counted from evening to evening. Your browser changes the date at midnight, so in the evening the Hebrew date here is one day behind. ${src({ title: '“Day”, Jewish Encyclopedia, vol. 4, p. 475', where: 'https://www.jewishencyclopedia.com/articles/5007-day', licence: 'told in our own words', checked: false })}</p>
 </section>
 
 <section class="band mid" aria-labelledby="h-reading">
@@ -21,6 +22,7 @@ export default function (ctx) {
 <p>${ph('the name and the limits of this week’s Torah reading, and which communities read it this week', 'the table of the weekly readings is not harvested yet')}</p>
 <p class="note">Until it is, here are the first words of the book of Genesis, and the seven days that follow them.</p>
 ${facing(gen, { from: 0, to: 0, one: true, book: 'Genesis' })}
+${printNote()}
 <p class="note">${src({ title: `Hebrew: ${gen.versions[0].edition}, ${gen.versions[0].licence}. English: ${gen.versions[1].edition}, translated by ${gen.versions[1].translator}, ${gen.versions[1].licence}` })}</p>
 <ol class="seven" aria-label="The seven days of Genesis 1:1 to 2:3">
 ${days.map((d) => html`<li><a href="/texts/genesis-the-seven-days/#${d.id}"><bdi lang="he" dir="rtl">${d.he}</bdi> <span>${d.en}</span> <small>from ${d.ref}</small></a></li>`)}
@@ -45,5 +47,5 @@ ${days.map((d) => html`<li><a href="/texts/genesis-the-seven-days/#${d.id}"><bdi
 <li><h3><a href="/shared/jerusalem/">Jerusalem</a></h3><p>A subject that this museum shares with its sister museums. Each tells it in its own words.</p></li>
 </ul>
 </section>`,
-  }) }, records: [] };
+  }) }, records: [{ url: '/texts/genesis-the-seven-days/#v2-1', title: 'Shabbat, the seventh day', kind: 'Day', desc: 'the seventh day in Genesis 2:1–3', names: ['Shabbat', 'Sabbath', new Intl.DateTimeFormat('he', { weekday: 'long', timeZone: 'UTC' }).format(Date.UTC(2026, 11, 26))] }] };
 }

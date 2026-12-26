@@ -6,6 +6,7 @@ const editions = (doc) => html`<div class="scroll" role="region" aria-label="The
 <caption>The editions on this page, in the words of their files</caption>
 <thead><tr><th scope="col">Language</th><th scope="col">Edition</th><th scope="col">Translator</th><th scope="col">Licence</th><th scope="col">Where the file comes from</th></tr></thead>
 <tbody>${doc.versions.map((v) => html`<tr><th scope="row">${v.lang === 'he' ? 'Hebrew' : 'English'}</th><td>${v.edition}</td><td>${v.translator && v.translator !== 'None' ? v.translator : 'none: this is the original'}</td><td>${v.licence}</td><td>${v.source_url}</td></tr>`)}</tbody></table></div>`;
+import { moves } from '../words.mjs';
 
 export default function (ctx) {
   const gen = ctx.content('genesis-1'), haz = ctx.content('haazinu'); const days = sevenDays(gen);
@@ -15,8 +16,8 @@ export default function (ctx) {
       '/texts/': () => page({ path: '/texts/', title: 'Texts', desc: 'The texts of this prototype: Hebrew on the right, a named translation on the left.', crumb: [['/', 'This week'], ['/texts/', 'Texts']],
         body: html`<section class="band mid"><h1>Texts</h1><p class="lede">Hebrew on the right, a named translation on the left, the number between them.</p></section>
 <section class="band"><ul class="cells">
-<li><h3><a href="/texts/genesis-the-seven-days/">Genesis 1:1–2:3: the seven days</a></h3><p>${gen.versions[0].lines.length} verses in Hebrew and in the English of ${gen.versions[1].translator}.</p></li>
-<li><h3><a href="/week/haazinu/">Ha’azinu: Deuteronomy 32</a></h3><p>${haz.versions[0].lines.length} verses. The file of the harvest calls it one whole weekly portion.</p></li>
+<li><h2 class="h3"><a href="/texts/genesis-the-seven-days/">Genesis 1:1–2:3: the seven days</a></h2><p>${gen.versions[0].lines.length} verses in Hebrew and in the English of ${gen.versions[1].translator}.</p></li>
+<li><h2 class="h3"><a href="/week/haazinu/">Ha’azinu: Deuteronomy 32</a></h2><p>${haz.versions[0].lines.length} verses. The file of the harvest calls it one whole weekly portion.</p></li>
 </ul>
 <p class="note">${ph('the Mishnah, the two Talmuds, the prayer book, the commentaries, and texts in Judeo-Arabic, Ladino and Yiddish', 'not harvested yet')}</p></section>` }),
 
@@ -31,7 +32,7 @@ ${voice('record', html`<b>This museum</b>`, html`<p>The Hebrew is the text of on
 ${voice('record', html`<b>The file of the harvest</b>`, html`<p>${gen.warnings[1]}</p>`)}
 <p class="note">${ph('what the single letters at the end of some Hebrew verses mean', 'they are marks of the edition; a source that explains them is not harvested yet')} ${ph('where the weekly reading that begins here ends', 'the table of the weekly readings is not harvested yet')}</p>
 <p class="note">Notes of the Hebrew edition on these verses: ${gen.notes_of_the_hebrew_edition.map(([r, n], i) => html`${i ? ' ' : ''}<b>${r}</b> ${n}`)}</p>
-${editions(gen)}</section>` }),
+${editions(gen)}${moves('')}</section>` }),
 
       '/week/haazinu/': () => page({ path: '/week/haazinu/', title: 'Ha’azinu: Deuteronomy 32', desc: 'One whole weekly reading in Hebrew and English: Deuteronomy 32, of which verses 1 to 43 are a song.', crumb: [['/', 'This week'], ['/texts/', 'Texts'], ['/week/haazinu/', 'Ha’azinu']],
         body: html`<section class="band mid"><p class="kick">A weekly reading · ${haz.reference_system}</p><h1>Ha’azinu <bdi lang="he" dir="rtl">${raw(haz.versions[0].lines[0][1].split(/\s+/)[0].replace(/[\u0591-\u05AF\u05BD]/g, ''))}</bdi></h1>
@@ -48,7 +49,7 @@ ${voice('record', html`<b>The file of the harvest</b>`, html`<p>${haz.title}.</p
 <p class="note">Notes of the Hebrew edition on these verses: ${haz.notes_of_the_hebrew_edition.map(([r, n], i) => html`${i ? ' ' : ''}<b>${r}</b> <bdi lang="he" dir="rtl">${n}</bdi>`)}</p>
 <h2>Sound</h2>
 <p>${ph('this reading chanted, in the ways of several communities, each with the reader’s name, the place and the year', 'no recording of a reading of this length is harvested yet')}</p>
-${editions(haz)}</section>` }),
+${editions(haz)}${moves('')}</section>` }),
     },
     records: [
       { url: '/texts/genesis-the-seven-days/', title: 'Genesis 1:1–2:3: the seven days', kind: 'Text', desc: 'Hebrew and English, facing', names: ['Genesis', gen.versions[0].lines[0][1].split(/\s+/)[0], 'seven days', 'creation'] },

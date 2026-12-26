@@ -33,7 +33,7 @@ export const entry = ({ id, title, url, own, body, place }) => html`<li class="e
 /** The three moves of this museum. A page without a day of its own leaves the first one out. */
 export const moves = (day, ask = '/questions/') => html`<p class="moves">${day ? html`<a class="btn" href="${day}">To its day</a> ` : ''}<a class="btn" href="/calendar/">Around the year</a> <a class="btn" href="${ask}">Ask</a></p>`;
 export const list = (...items) => html`<ul class="plain">${items.map((x) => html`<li>${x}</li>`)}</ul>`;
-export const table = (label, caption, heads, rows) => html`<div class="scroll" role="region" aria-label="${label}" tabindex="0"><table class="${heads.length > 4 ? 'wide' : 'fit'}"><caption>${caption}</caption>
+export const table = (label, caption, heads, rows) => html`<div class="scroll" role="region" aria-label="Table: ${label}" tabindex="0"><table class="${heads.length > 4 ? 'wide' : 'fit'}"><caption>${caption}</caption>
 <thead><tr>${heads.map((h) => html`<th scope="col">${h}</th>`)}</tr></thead><tbody>${rows}</tbody></table></div>`;
 export const namesOf = (r) => [r.name_en, ...Object.values(r.names_own || {})];
 export const ownOf = (r) => Object.entries(r.names_own || {});

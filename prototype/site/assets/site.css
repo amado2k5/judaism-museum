@@ -216,7 +216,7 @@ blockquote { margin: 0 0 0.5rem; font-size: var(--s1); line-height: 1.5; }
 .ph { font-size: 0.8em; line-height: 1.35; color: var(--ink2); border: 1.5px dashed var(--rule); padding: 0.05em 0.45em; border-radius: var(--r-panel); }
 
 /* ---- cells: lists of ways in ---- */
-.cells { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
+.cells { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr)); gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
 .cells > li { background: var(--ground2); border-radius: var(--r-panel); padding: 0.9rem 1rem 1rem; max-width: none; }
 .cells > li > :last-child { margin-bottom: 0; }
 .cells h3 a { color: var(--ink); }
@@ -271,7 +271,7 @@ details.care summary { font-weight: 600; cursor: pointer; min-height: 2.75rem; d
 .results li { display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; align-items: baseline; padding: 0.55rem 0; border-top: 1px dotted var(--rule); max-width: none; }
 .results .k { font: var(--s-1) var(--ui); color: var(--ink2); min-width: 7rem; }
 
-.foot { margin-top: 2rem; padding: 1.2rem var(--edge) 2.2rem; font-size: var(--s-1); color: var(--ink2); background: var(--ground2); display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.5rem 2rem; }
+.foot { margin-top: 2rem; padding: 1.2rem var(--edge) 2.2rem; font-size: var(--s-1); color: var(--ink2); background: var(--ground2); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 0.5rem 2rem; }
 .foot p { margin: 0 0 0.4rem; }
 .foot a { color: var(--ink); }
 
@@ -377,3 +377,9 @@ h1 + .warn { margin-top: 1rem; }
 .wide-page h1 { margin-bottom: 0.8rem; }
 .wide-page blockquote { margin-bottom: 0.4rem; }
 @media (max-width: 40rem) { .wide-page dl.facts { grid-template-columns: 1fr; gap: 0; } .wide-page dl.facts dd { margin-bottom: 0.8rem; } }
+h2.h3 { font-size: var(--s1); margin-bottom: 0.3rem; }
+
+/* the browser draws the ring on a button inside its player; the player itself shows it too */
+audio:focus, audio:focus-within { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+h1, h2, h3 { overflow-wrap: break-word; }

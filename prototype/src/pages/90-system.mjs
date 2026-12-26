@@ -2,8 +2,8 @@
 import { html, page, voice, ph, src, CLDR } from '../chrome.mjs';
 import { slug, tt, scriptLang, table, HOME } from '../words.mjs';
 
-const ORDER = ['Text', 'Weekly reading', 'Month', 'Festival', 'Community', 'Place', 'Person', 'Thing', 'Question', 'About'];
-const PLURAL = { Text: 'Texts', 'Weekly reading': 'Weekly readings', Month: 'Months', Festival: 'Festivals', Community: 'Communities', Place: 'Places', Person: 'People', Thing: 'Things', Question: 'Questions', About: 'About the museum' };
+const ORDER = ['Day', 'Text', 'Weekly reading', 'Month', 'Festival', 'Community', 'Place', 'Person', 'Thing', 'Question', 'About'];
+const PLURAL = { Day: 'Days of the week', Text: 'Texts', 'Weekly reading': 'Weekly readings', Month: 'Months', Festival: 'Festivals', Community: 'Communities', Place: 'Places', Person: 'People', Thing: 'Things', Question: 'Questions', About: 'About the museum' };
 
 export default function (ctx) {
   const words = { idle: 'Type a name: a community, a place, a person, a month, a thing.', loading: 'Looking through the list of names…',
@@ -21,7 +21,7 @@ export default function (ctx) {
   const search = () => html`
 <section class="band mid"><h1>Search</h1>
 <p class="lede">Find a name in any spelling or script that our files hold.</p>
-<form class="find-here" role="search" action="/search/" data-ui="search" data-index="/search-index.json"><label for="q2">A name, a word, a day</label> <input id="q2" name="q" type="search" autocomplete="off"><button type="submit">Search</button></form>
+<form class="find-here" role="search" aria-label="Search the museum" action="/search/" data-ui="search" data-index="/search-index.json"><label for="q2">A name, a word, a day</label> <input id="q2" name="q" type="search" autocomplete="off"><button type="submit">Search</button></form>
 <p class="note">The search runs on your own device. What you type is not sent anywhere.</p>
 <div data-search-out aria-live="polite" data-words='${JSON.stringify(words)}'><p>Without scripts the search cannot run. The list below holds everything in this prototype.</p></div></section>
 <section class="band mid"><h2>Everything by name</h2></section>

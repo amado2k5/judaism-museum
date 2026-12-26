@@ -64,4 +64,7 @@ ${rows}
 }
 
 export const printChoice = () => html`<p class="note printchoice" hidden><label><input type="checkbox" data-print-hebrew> Print the Hebrew too.</label> Unless you tick this, a printed copy of this page leaves the Hebrew out. <a href="/about/the-name/">Why</a>.</p>
-<p class="printnote">The Hebrew of this text was left out of this printed copy on purpose: it holds divine names. The page on the screen says how to print it and why this museum asks first.</p>`;
+${printNote()}`;
+
+/** What a printed copy says where the Hebrew was left out. It is not seen on the screen. */
+export const printNote = () => html`<p class="printnote">The Hebrew of this text was left out of this printed copy on purpose: it holds divine names. The page on the screen says how to print it and why this museum asks first.</p>`;
