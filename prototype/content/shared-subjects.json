@@ -1,0 +1,113 @@
+{
+ "copied_from": "/Volumes/LaCie/religion-museums/shared-subjects.md, first version, 26 December 2026 (only the rows that name this museum)",
+ "rows": [
+  {
+   "subject": "Abraham, Sarah, Hagar",
+   "home": "judaism",
+   "also": "christianity",
+   "note": "islam.museum has its own"
+  },
+  {
+   "subject": "Moses, the Exodus, Sinai",
+   "home": "judaism",
+   "also": "christianity",
+   "note": "Sinai's monastery: christianity"
+  },
+  {
+   "subject": "David, Solomon, the two Temples",
+   "home": "judaism",
+   "also": "christianity",
+   "note": ""
+  },
+  {
+   "subject": "The Hebrew Bible",
+   "home": "judaism",
+   "also": "christianity",
+   "note": "Judaism tells the Tanakh; Christianity tells the Old Testament and its canons as a page of its own"
+  },
+  {
+   "subject": "The Septuagint",
+   "home": "judaism",
+   "also": "christianity",
+   "note": "made by Greek-speaking Jews; Christianity tells its use as scripture"
+  },
+  {
+   "subject": "The Dead Sea Scrolls",
+   "home": "judaism",
+   "also": "christianity",
+   "note": ""
+  },
+  {
+   "subject": "Jesus of Nazareth",
+   "home": "christianity",
+   "also": "judaism",
+   "note": "Judaism tells the history of Jewish views, in its own sources"
+  },
+  {
+   "subject": "Paul, and the first Jewish followers of Jesus",
+   "home": "christianity",
+   "also": "judaism",
+   "note": "the parting of the ways is told by both"
+  },
+  {
+   "subject": "Jerusalem",
+   "home": "none: three full pages",
+   "also": "christianity, judaism, islam.museum",
+   "note": "each faith tells its own city; one shared chronology with neutral wording"
+  },
+  {
+   "subject": "Bethlehem, Nazareth, Galilee",
+   "home": "christianity",
+   "also": "judaism",
+   "note": ""
+  },
+  {
+   "subject": "Hebron",
+   "home": "none: each its own page",
+   "also": "judaism, christianity, islam.museum",
+   "note": ""
+  },
+  {
+   "subject": "Philo, Josephus",
+   "home": "judaism",
+   "also": "christianity",
+   "note": ""
+  },
+  {
+   "subject": "Anti-Jewish teaching, blood libel, the Crusades of 1096",
+   "home": "judaism tells the victims' history; christianity tells the teaching and its authors",
+   "also": "both",
+   "note": "facts, never one view among others"
+  },
+  {
+   "subject": "The Holocaust",
+   "home": "judaism",
+   "also": "christianity",
+   "note": "Christianity tells what churches and Christians did, and failed to do"
+  },
+  {
+   "subject": "Messianic Jews",
+   "home": "none: each its own page",
+   "also": "judaism, christianity",
+   "note": "how they see themselves, and who disagrees"
+  },
+  {
+   "subject": "Samaritans, Karaites",
+   "home": "judaism",
+   "also": "",
+   "note": "membership described in their own words"
+  },
+  {
+   "subject": "Beta Israel",
+   "home": "judaism",
+   "also": "christianity (as neighbours in Ethiopia)",
+   "note": ""
+  },
+  {
+   "subject": "The Jews and the Christians of Kerala",
+   "home": "each its own",
+   "also": "judaism, christianity, hinduism (as the land's setting)",
+   "note": ""
+  }
+ ]
+}

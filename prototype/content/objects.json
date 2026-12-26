@@ -1,0 +1,895 @@
+{
+ "religion": "judaism",
+ "note": "Titles and other strings are the museums' own, copied as found. Manifest lines: /Volumes/LaCie/religion-museums/manifests/ (met, walters, cleveland, artic).",
+ "count": 16,
+ "figure_free_true": 7,
+ "figure_free_unsure": 9,
+ "without_holy_figure_flag": 16,
+ "objects": [
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "239512",
+   "accession": "2013.443",
+   "title": "Torah crown (keter)",
+   "object_name": "Torah crown",
+   "date_text": "ca. 1740–50",
+   "begin_year": "1735",
+   "end_year": "1755",
+   "culture_place": {
+    "Culture": "Italian, Venice"
+   },
+   "medium": "Silver, parcel gilt",
+   "dimensions": "Overall (confirmed, irregular diameter): 10 13/16 × 12 3/8 × 12 3/8 in. (27.5 × 31.4 × 31.4 cm)",
+   "credit_line": "Director's Fund, 2013",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/239512",
+   "tags": "Crowns",
+   "classification": "Metalwork-Silver|Judaica",
+   "marks": {
+    "judaism": [
+     "divine-name-possible"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 239512",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [
+    "divine-name"
+   ],
+   "figure_free": true,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Italy"
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "903518",
+   "accession": "2023.732.1, .2",
+   "title": "Pair of Torah finials (Rimmonim)",
+   "object_name": "Torah Finials",
+   "date_text": "1775–90",
+   "begin_year": "1775",
+   "end_year": "1790",
+   "culture_place": {
+    "Culture": "Austrian, Galicia (present day Poland/Ukraine)"
+   },
+   "medium": "Silver, partially gilded, rubies, emeralds, freshwater pearls, enamel, colored glass",
+   "dimensions": "6 1/2 in., 22.255oz. (16.5 cm, 631g)",
+   "credit_line": "Purchase, Dina Axelrad Perry and Ruth and Andrew Suzman Gifts, 2023",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/903518",
+   "tags": null,
+   "classification": "Metalwork-Silver|Judaica",
+   "marks": {
+    "judaism": [
+     "divine-name-possible"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 903518",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [
+    "divine-name"
+   ],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Poland/Ukraine (Galicia)"
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "239519",
+   "accession": "2013.444.1, .2",
+   "title": "Pair of Torah finials (rimonim)",
+   "object_name": "Torah finials",
+   "date_text": "1895",
+   "begin_year": "1895",
+   "end_year": "1895",
+   "culture_place": {
+    "Culture": "Georgian, Tiflis"
+   },
+   "medium": "Silver, parcel gilt",
+   "dimensions": "Overall (confirmed .1): 16 5/16 × 3 3/4 × 3 3/4 in. (41.4 × 9.5 × 9.5 cm);\nOverall (confirmed, .2): 16 7/16 in. (41.8 cm)",
+   "credit_line": "Purchase, Mortimer B. Zuckerman Gift and Fletcher Fund, 2013",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/239519",
+   "tags": null,
+   "classification": "Metalwork-Silver|Judaica",
+   "marks": {
+    "judaism": [
+     "divine-name-possible"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 239519",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [
+    "divine-name"
+   ],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Georgia"
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "849457",
+   "accession": "2021.308",
+   "title": "Torah ark curtain",
+   "object_name": "Torah Ark Curtain",
+   "date_text": "1685/86, with other seventeenth-century elements, assembled ca. 1725",
+   "begin_year": "1685",
+   "end_year": "1730",
+   "culture_place": {
+    "Culture": "Italian, Mantua"
+   },
+   "medium": "Cotton embroidery appliquéd on satin ground, needle lace and bobbin lace",
+   "dimensions": "85 × 73 in. (215.9 × 185.4 cm)",
+   "credit_line": "Gift of Dr. Eugene and Carmel Krauss, 2021",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/849457",
+   "tags": null,
+   "classification": "Judaica|Textiles-Ecclesiastical",
+   "marks": {
+    "judaism": [
+     "divine-name-possible"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 849457",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [
+    "divine-name"
+   ],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Italy"
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "500994",
+   "accession": "89.4.372",
+   "title": "Shofar",
+   "object_name": "Shofar",
+   "date_text": "19th century",
+   "begin_year": "1801",
+   "end_year": "1900",
+   "culture_place": {
+    "Culture": "Indian",
+    "City": "Mumbai (Bombay)",
+    "Country": "India?"
+   },
+   "medium": "Animal horn",
+   "dimensions": "Length  73 cm (28-3/4 in.)-measured straight from end to end,  Diam. of bell  8.5 cm (3-5/16 in.)-at widest.",
+   "credit_line": "The Crosby Brown Collection of Musical Instruments, 1889",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/500994",
+   "tags": null,
+   "classification": "Aerophone-Lip Vibrated-horn",
+   "marks": {
+    "judaism": []
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 500994",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [],
+   "figure_free": true,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "India",
+   "scout_note": "Catalogue culture 'Indian', Country 'India?': the question mark is the museum's. The record does not say which community used it."
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "751313",
+   "accession": "2018.89",
+   "title": "Baraffael Family Hanukkah Lamp",
+   "object_name": "Hanukkah lamp",
+   "date_text": "1773–75",
+   "begin_year": "1773",
+   "end_year": "1775",
+   "culture_place": {
+    "Culture": "Italian, Rome"
+   },
+   "medium": "Silver, embossed, engraved, punched; soft wood back support",
+   "dimensions": "confirmed: 16 9/16 × 11 9/16 × 3 3/4 in. (42 × 29.4 × 9.5 cm)",
+   "credit_line": "Purchase, Acquisitions Fund, Friends of European Sculpture and Decorative Arts Gifts, Renée E. and Robert A. Belfer, Leon D. and Debra R. Black, Betsy and Ed Cohen/Arete, Mark Fisch and Rachel Davidson, Álvaro Saieh Bendeck, Ruth and Andrew Suzman, Ann Tenenbaum and Thomas H.  Lee, and Merryl H. and James S. Tisch Gifts, 2018",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/751313",
+   "tags": null,
+   "classification": "Metalwork-Silver|Judaica",
+   "marks": {
+    "judaism": []
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 751313",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Italy"
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "912983",
+   "accession": "2024.515",
+   "title": "Passover seder plate",
+   "object_name": "Seder Plate",
+   "date_text": "1824",
+   "begin_year": "1824",
+   "end_year": "1824",
+   "culture_place": {
+    "Culture": "Italian, Turin"
+   },
+   "medium": "Silver: embossed and engraved",
+   "dimensions": "confirmed: 1 1/8 × 17 in., 28oz. (2.9 × 43.2 cm, 793.876g)",
+   "credit_line": "Purchase, Manda and Albert Kalimian Gift, in honor of Sabrina and Daniel Kalimian, 2024",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/912983",
+   "tags": null,
+   "classification": "Metalwork-Silver|Judaica",
+   "marks": {
+    "judaism": []
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 912983",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Italy"
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "912985",
+   "accession": "2025.104",
+   "title": "Fish-form spice container (Besamim)",
+   "object_name": "Spice Container",
+   "date_text": "1813",
+   "begin_year": "1813",
+   "end_year": "1813",
+   "culture_place": {
+    "Culture": "Austrian, Vienna"
+   },
+   "medium": "Silver, foil-backed glass",
+   "dimensions": "confirmed: 3 1/8 × 13 3/8 × 3 in., 15.872oz. (8 × 34 × 7.6 cm, 450g)",
+   "credit_line": "Purchase, Manda and Albert Kalimian Gift, in honor of Sabrina and Daniel Kalimian, 2025",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/912985",
+   "tags": "Fish",
+   "classification": "Metalwork-Silver|Judaica",
+   "marks": {
+    "judaism": []
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 912985",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [],
+   "figure_free": true,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Austria",
+   "scout_note": "A spice container in the form of a fish."
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "937064",
+   "accession": "2026.334a–f",
+   "title": "Sabbath lamp",
+   "object_name": "Sabbath Lamp",
+   "date_text": "1771",
+   "begin_year": "1771",
+   "end_year": "1771",
+   "culture_place": {
+    "Culture": "Dutch, Amsterdam"
+   },
+   "medium": "Silver: chased",
+   "dimensions": "confirmed: 36 1/2 × 13 in., 5 lb. (92.7 × 33 cm, 2285.5g)",
+   "credit_line": "Purchase, Manda and Albert Kalimian Gift, in honor of Sabrina and Daniel Kalimian, 2026",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/937064",
+   "tags": null,
+   "classification": "Judaica|Metalwork-Silver",
+   "marks": {
+    "judaism": []
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 937064",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Netherlands"
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "773026",
+   "accession": "2018.59",
+   "title": "Hebrew Bible",
+   "object_name": null,
+   "date_text": "1300–1350 (before 1366)",
+   "begin_year": "1300",
+   "end_year": "1350",
+   "culture_place": {
+    "Culture": "Spanish",
+    "County": "Castile",
+    "Country": "Spain"
+   },
+   "medium": "Ink, tempera, and gold on parchment; leather binding",
+   "dimensions": "476 folios: 9 5/16 × 7 15/16 in. (23.7 × 20.1 cm)\nBinding: 9 15/16 × 8 3/4 × 4 1/4 in. (25.2 × 22.3 × 10.8 cm)",
+   "credit_line": "The Cloisters Collection, 2018",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/773026",
+   "tags": null,
+   "classification": "Manuscripts and Illuminations",
+   "marks": {
+    "judaism": []
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 773026",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [
+    "divine-name"
+   ],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Spain",
+   "scout_note": "Sacred book: a Hebrew Bible."
+  },
+  {
+   "museum": "Art Institute of Chicago",
+   "catalogue_id": "107339",
+   "accession": "1984.560",
+   "title": "Illuminated Jewish Marriage Contract Fragment in Aramaic",
+   "object_name": "Drawing and Watercolor",
+   "date_text": "18th century",
+   "begin_year": 1700,
+   "end_year": 1800,
+   "culture_place": "Italy",
+   "medium": "Manuscript cutting in tempera and colored inks, with floral cutouts, and Hebraic inscriptions in brown and black inks, on vellum",
+   "dimensions": "17.6 × 19.9 cm (6 15/16 × 7 7/8 in.)",
+   "credit_line": "The Art Institute of Chicago",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": true,
+   "object_url": "https://api.artic.edu/api/v1/artworks/107339",
+   "object_url_web_constructed": "https://www.artic.edu/artworks/107339",
+   "image_id": "c4c0ecca-165c-6331-1211-6534a8b2fcd1",
+   "record_licence_text": null,
+   "archive_member": "artic-api-data/json/artworks/107339.json",
+   "picture_note": "artic.edu answers picture requests with a bot check (HARVEST-STATUS.md, 26 Dec): pictures not to be fetched",
+   "marks": {
+    "judaism": []
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/artic-api-data.tar.bz2",
+    "record": "json/artworks member with id = 107339",
+    "fields": {
+     "accession": "main_reference_number",
+     "title": "title",
+     "object_name": "artwork_type_title",
+     "date_text": "date_display",
+     "begin_year": "date_start",
+     "end_year": "date_end",
+     "culture_place": "place_of_origin",
+     "medium": "medium_display",
+     "dimensions": "dimensions",
+     "credit_line": "credit_line",
+     "provenance": "provenance_text",
+     "public_domain": "is_public_domain",
+     "object_url": "api_link",
+     "image_urls": "image_id (identifier only)"
+    }
+   },
+   "flags": [],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Italy",
+   "scout_note": "A fragment; 'Aramaic' and 'Jewish Marriage Contract' are the museum's title."
+  },
+  {
+   "museum": "The Walters Art Museum",
+   "catalogue_id": "23200",
+   "accession": "W.841",
+   "title": "Bible, Proverbs, in Hebrew and in the Judaeo-Arabic Translation of Sa'Adya Gaon",
+   "object_name": "manuscripts",
+   "date_text": "14th century",
+   "begin_year": "1300",
+   "end_year": "1399",
+   "culture_place": null,
+   "medium": "Manuscript on vellum",
+   "dimensions": "Overall: 11 1/8 x 7 3/4 in. (28.2 x 19.7 cm)",
+   "credit_line": " Purchased Sassoon Sale, Sotheby's",
+   "provenance": "David Solomon Sassoon (1880-1942) MS.333; Purchased Sassoon Sale, Sotheby's",
+   "image_urls": [],
+   "public_domain": null,
+   "public_domain_note": "The Walters gives no per-object mark; the manifest line of art.csv says 'CC0 1.0 (The Walters Art Museum open data)', which speaks of the data. Check each picture at the museum before use.",
+   "object_url": "https://purl.thewalters.org/art/W.841",
+   "inscriptions": null,
+   "marks": {
+    "judaism": []
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/walters-art.csv (images: walters-media.csv)",
+    "record": "row with ObjectID = 23200",
+    "fields": {
+     "accession": "AccessionNumber",
+     "title": "Title",
+     "object_name": "ObjectName",
+     "date_text": "DateText",
+     "begin_year": "DateBeginYear",
+     "end_year": "DateEndYear",
+     "culture_place": "Culture",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "CreditLine",
+     "provenance": "Provenance",
+     "public_domain": "(no per-object mark)",
+     "object_url": "ResourceURL",
+     "image_urls": "walters-media.csv ImageURL"
+    }
+   },
+   "flags": [
+    "divine-name"
+   ],
+   "figure_free": true,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Yemen",
+   "scout_note": "Yemen: the Walters description says 'old square yemenite hand'. Sacred text."
+  },
+  {
+   "museum": "The Walters Art Museum",
+   "catalogue_id": "18422",
+   "accession": "64.181",
+   "title": "Panel from a Torah Ark Door",
+   "object_name": "doors; panels",
+   "date_text": "11th century with later carving and paint (Medieval)",
+   "begin_year": "1001",
+   "end_year": "1100",
+   "culture_place": "Jewish",
+   "medium": "wood (walnut) with traces of paint and gilding",
+   "dimensions": "H: 34 3/8 x W: 14 7/16 x D: 1 in. (87.3 x 36.7 x 2.5 cm)",
+   "credit_line": " Walters Art Museum, 2000, by purchase [in conjunction with Yeshiva University Museum, New York City].",
+   "provenance": "Ben Ezra Synagogue, Cairo [removed during renovation, ca. 1900]; Estate auction house, Oakland Park, Florida, by purchase; Barry Ragone, Miami, Florida, 1993, by purchase; Walters Art Museum, 2000, by purchase [in conjunction with Yeshiva University Museum, New York City].",
+   "image_urls": [
+    "https://art.thewalters.org/images/raw/PS4_64.181_DD_AT23_42831-tms.jpg",
+    "https://art.thewalters.org/images/raw/PS4_64.181_DD_AT23_42870-tms.jpg",
+    "https://art.thewalters.org/images/raw/PS4_64.181_DD_AT23_42876-tms.jpg"
+   ],
+   "public_domain": null,
+   "public_domain_note": "The Walters gives no per-object mark; the manifest line of art.csv says 'CC0 1.0 (The Walters Art Museum open data)', which speaks of the data. Check each picture at the museum before use.",
+   "object_url": "https://purl.thewalters.org/art/64.181",
+   "inscriptions": "[Transcription] Side A: פִּתְחוּ-לִי שַׁעֲרֵי-צֶדֶק ; [Translation] Open to me the gates of righteousness (Psalm 118:19); [Transcription]  זֶה-הַשַּׁעַר לַיהוָה ; [Translation] This is the gate of the LORD (Psalm 118:20); [Transcription] Side B:  יְבָרֶכְךָ יְהוָה, וְיִשְׁמְרֶךָ ; [Translation] The LORD bless thee, and keep thee (Numbers 6:24); [Transcription] יִשָּׂא יְהוָה פָּנָיו אֵלֶיךָ ; [Translation] The LORD lift up His countenance upon thee (Numbers 6:26)",
+   "marks": {
+    "judaism": [
+     "divine-name-possible"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/walters-art.csv (images: walters-media.csv)",
+    "record": "row with ObjectID = 18422",
+    "fields": {
+     "accession": "AccessionNumber",
+     "title": "Title",
+     "object_name": "ObjectName",
+     "date_text": "DateText",
+     "begin_year": "DateBeginYear",
+     "end_year": "DateEndYear",
+     "culture_place": "Culture",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "CreditLine",
+     "provenance": "Provenance",
+     "public_domain": "(no per-object mark)",
+     "object_url": "ResourceURL",
+     "image_urls": "walters-media.csv ImageURL"
+    }
+   },
+   "flags": [
+    "divine-name"
+   ],
+   "figure_free": true,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "not stated",
+   "scout_note": "The Inscriptions field quotes biblical verses with the four-letter name. Region is not in the fields copied here."
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "465921",
+   "accession": "18.145.1a, b",
+   "title": "Bowl Fragments with Menorah, Shofar, and Torah Ark",
+   "object_name": "Bowl fragments",
+   "date_text": "300–350",
+   "begin_year": "300",
+   "end_year": "350",
+   "culture_place": {
+    "Culture": "Roman"
+   },
+   "medium": "Glass, gold leaf",
+   "dimensions": "Overall: 2 11/16 x 2 3/4 x 1/4 in. (6.9 x 7 x 0.7 cm)\na only: 1 1/2 x 3 1/2 in. (3.8 x 8.9 cm)\nb only: 1 1/2 x 1 1/4 in. (3.8 x 3.2 cm)",
+   "credit_line": "Rogers Fund, 1918",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/465921",
+   "tags": "Menorah",
+   "classification": "Glass-Gold glass",
+   "marks": {
+    "judaism": [
+     "divine-name-possible"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 465921",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / City / Country",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   },
+   "flags": [
+    "divine-name"
+   ],
+   "figure_free": true,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Roman world",
+   "scout_note": "Menorah, shofar, Torah ark per the title."
+  },
+  {
+   "museum": "The Walters Art Museum",
+   "catalogue_id": "22346",
+   "accession": "23.240",
+   "title": "Jewish Ossuary",
+   "object_name": "ossuaries (funerary containers)",
+   "date_text": "1st century CE",
+   "begin_year": "1",
+   "end_year": "100",
+   "culture_place": "Jewish",
+   "medium": "limestone",
+   "dimensions": "28 3/8 x 27 15/16 x 12 5/8 in. (72.1 x 71 x 32.1 cm)",
+   "credit_line": " purchased by Lyn P. Meyerhoff, Baltimore and given to the  Walters Art Museum, 1987.",
+   "provenance": "Safani Gallery, Mr. Edward Safani, Lenox Hill Station, New York; purchased by Lyn P. Meyerhoff, Baltimore and given to the  Walters Art Museum, 1987.",
+   "image_urls": [
+    "https://art.thewalters.org/images/raw/PL2_23.240_DetA_BW_T87.jpg",
+    "https://art.thewalters.org/images/raw/PL7_23.240_Fnt_BW.jpg"
+   ],
+   "public_domain": null,
+   "public_domain_note": "The Walters gives no per-object mark; the manifest line of art.csv says 'CC0 1.0 (The Walters Art Museum open data)', which speaks of the data. Check each picture at the museum before use.",
+   "object_url": "https://purl.thewalters.org/art/23.240",
+   "inscriptions": "[Inscribed, Hebrew, on back. Transliteration] Yehosef bar Aglon [Translation]  Yehosef, the son of Aglon",
+   "marks": {
+    "judaism": []
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/walters-art.csv (images: walters-media.csv)",
+    "record": "row with ObjectID = 22346",
+    "fields": {
+     "accession": "AccessionNumber",
+     "title": "Title",
+     "object_name": "ObjectName",
+     "date_text": "DateText",
+     "begin_year": "DateBeginYear",
+     "end_year": "DateEndYear",
+     "culture_place": "Culture",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "CreditLine",
+     "provenance": "Provenance",
+     "public_domain": "(no per-object mark)",
+     "object_url": "ResourceURL",
+     "image_urls": "walters-media.csv ImageURL"
+    }
+   },
+   "flags": [
+    "human-remains"
+   ],
+   "figure_free": true,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "not stated",
+   "scout_note": "An ossuary (a box for bones, per the Walters description). The record copied here does not say remains are present; treat with the human-remains answer until a person checks."
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "98209",
+   "accession": "1917.894",
+   "title": "Scroll of Esther for the Purim Festival",
+   "object_name": "Manuscript",
+   "date_text": "c. 1850",
+   "begin_year": 1825,
+   "end_year": 1875,
+   "culture_place": [
+    "Europe (Eastern?), Hebrew, 19th century"
+   ],
+   "medium": "ink on vellum (eight columns, 39 lines of text on three membranes)",
+   "dimensions": "Overall: 37.9 cm (14 15/16 in.)",
+   "credit_line": "Gift of Miss Belle Colman",
+   "provenance": null,
+   "image_urls": [
+    "https://openaccess-cdn.clevelandart.org/1917.894/1917.894_web.jpg",
+    "https://openaccess-cdn.clevelandart.org/1917.894/1917.894_print.jpg",
+    "https://openaccess-cdn.clevelandart.org/1917.894/1917.894_full.tif"
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1917.894",
+   "inscriptions": null,
+   "marks": {
+    "judaism": [
+     "divine-name-possible"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "judaism": false
+   },
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+    "record": "element with id = 98209",
+    "fields": {
+     "accession": "accession_number",
+     "title": "title",
+     "object_name": "type",
+     "date_text": "creation_date",
+     "begin_year": "creation_date_earliest",
+     "end_year": "creation_date_latest",
+     "culture_place": "culture",
+     "medium": "technique",
+     "dimensions": "measurements",
+     "credit_line": "creditline",
+     "provenance": "provenance[].description, .date",
+     "public_domain": "share_license_status",
+     "object_url": "url",
+     "image_urls": "images.*.url"
+    }
+   },
+   "flags": [
+    "divine-name"
+   ],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Europe",
+   "scout_note": "Esther scroll; the Hebrew book of Esther is generally said not to contain the divine name, but that is not checked from a file here: flag kept from the candidate mark."
+  }
+ ],
+ "copied_from": "/Volumes/religions-build/_work/scout-jhb/judaism-objects.json (unchanged)"
+}

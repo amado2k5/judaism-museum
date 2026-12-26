@@ -1,0 +1,913 @@
+{
+ "source": {
+  "places_file": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-places.csv.gz",
+  "names_file": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-names.csv.gz",
+  "manifest": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl (source 'pleiades')",
+  "license": "CC BY 3.0 (Pleiades)",
+  "license_class": "cc-by",
+  "source_url": "https://pleiades.stoa.org/downloads"
+ },
+ "coordinate_order": "latitude, longitude (columns reprLat, reprLong of the places file: Pleiades' representative point)",
+ "places": [
+  {
+   "sought": "Jerusalem",
+   "museums": "judaism",
+   "pleiades_id": "687928",
+   "title": "Ierusalem/Hierosolyma/Col. Aelia Capitolina",
+   "uri": "https://pleiades.stoa.org/places/687928",
+   "latitude": 31.7771895,
+   "longitude": 35.234978,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement, archaeological-site, findspot",
+   "description": "The city of Jerusalem.",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Ierusalem",
+     "timePeriods": "HRL",
+     "title": "Ierusalem"
+    },
+    {
+     "nameAttested": "Ἱεροσόλυμα",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Hierosolyma",
+     "timePeriods": "HRL",
+     "title": "Hierosolyma"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "la",
+     "nameTransliterated": "Col. Aelia Capitolina",
+     "timePeriods": "HRL",
+     "title": "Col. Aelia Capitolina"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "la",
+     "nameTransliterated": "Colonia Aelia Capitolina",
+     "timePeriods": "R",
+     "title": "Colonia Aelia Capitolina"
+    },
+    {
+     "nameAttested": "Αἰλἴα",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Ailia",
+     "timePeriods": "L",
+     "title": "Ailia"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "la",
+     "nameTransliterated": "Aelia Capitolina",
+     "timePeriods": "HPRL",
+     "title": "Aelia Capitolina"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Yǝrušalayim",
+     "timePeriods": "N",
+     "title": "Yǝrušalayim"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Yėrūšalayim",
+     "timePeriods": "M",
+     "title": "Yėrūšalayim"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Yǝrūšȧlayim",
+     "timePeriods": "M",
+     "title": "Yǝrūšȧlayim"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "hbo",
+     "nameTransliterated": "Īliyāʾ, Iliya', Iliya, Iliya, Iliya",
+     "timePeriods": "C",
+     "title": "Īliyāʾ"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "arb",
+     "nameTransliterated": "Īliyā, Īliyāʾ, Īlyāʾ, Ilya', Ilya, Iliya, Iliya'",
+     "timePeriods": "CA",
+     "title": "Īliyā"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Quds-e Šerīf, Quds-e Sherif",
+     "timePeriods": "L",
+     "title": "Quds-e Šerīf"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "ota",
+     "nameTransliterated": "Quds-i Šerīf, Quds-i Sherif",
+     "timePeriods": "L",
+     "title": "Quds-i Šerīf"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "arb",
+     "nameTransliterated": "Bait al-Maqdis, Bayt al-Maqdis, Beit el-Maqdis, Beyt el-Maqdis, Bayt al-Muqaddas, Bait al-Muqaddas, Beyt el-Muqaddas, Beit el-Muqaddas",
+     "timePeriods": "CSCI1",
+     "title": "Bait al-Maqdis"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "akk",
+     "nameTransliterated": "Ursalimmu",
+     "timePeriods": "N",
+     "title": "Ursalimmu"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "de",
+     "nameTransliterated": "Jerusalem",
+     "timePeriods": "2HRCELKOM",
+     "title": "Jerusalem"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "en",
+     "nameTransliterated": "Jerusalem",
+     "timePeriods": "2HRCELKOM",
+     "title": "Jerusalem"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Ierousalēm, Ierousalem, Jerousalem",
+     "timePeriods": "HHL",
+     "title": "Ierousalēm"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "cana",
+     "nameTransliterated": "yrwšlm",
+     "timePeriods": "A",
+     "title": "yrwšlm"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "arb",
+     "nameTransliterated": "al-Quds, el-Quds, al-Kuds",
+     "timePeriods": "ETM2LE1INHPLEOLKM",
+     "title": "al-Quds"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Quds-i Šarīf, Quds-i Sharif",
+     "timePeriods": "L",
+     "title": "Quds-i Šarīf"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "al Quds, el Quds",
+     "timePeriods": "LM",
+     "title": "al Quds"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Quds",
+     "timePeriods": "E",
+     "title": "Quds"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "akk",
+     "nameTransliterated": "Urusalim",
+     "timePeriods": "E",
+     "title": "Urusalim"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "hbo",
+     "nameTransliterated": "Yǝrušȧlayim, Yerushalayim",
+     "timePeriods": "ETMLINHPRRLLM",
+     "title": "Yǝrušȧlayim"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "heb",
+     "nameTransliterated": "Yǝrušȧlayim, Yerushalayim",
+     "timePeriods": "ETMLINHPRRLLM",
+     "title": "Yǝrušȧlayim"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "ota",
+     "nameTransliterated": "Orişalim",
+     "timePeriods": "S",
+     "title": "Orişalim"
+    },
+    {
+     "nameAttested": "قدس شريف",
+     "nameLanguage": "ota",
+     "nameTransliterated": "Ḳuds-ı Şerīf",
+     "timePeriods": "S",
+     "title": "Ḳuds-ı Şerīf"
+    },
+    {
+     "nameAttested": "بیت المقدس",
+     "nameLanguage": "ota",
+     "nameTransliterated": "Beytü’l-maḳdis",
+     "timePeriods": "S",
+     "title": "Beytü’l-maḳdis"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "ota",
+     "nameTransliterated": "Īliyā",
+     "timePeriods": "S",
+     "title": "Īliyā"
+    }
+   ]
+  },
+  {
+   "sought": "Hebron",
+   "museums": "judaism",
+   "pleiades_id": "687915",
+   "title": "Hebron",
+   "uri": "https://pleiades.stoa.org/places/687915",
+   "latitude": 31.52481315,
+   "longitude": 35.10218155,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement, archaeological-site",
+   "description": "An ancient place, cited: BAtlas 70 G2 Hebron",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "Χεβρών",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Hebron",
+     "timePeriods": "HRL",
+     "title": "Hebron"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Hevron",
+     "timePeriods": "HRL",
+     "title": "Hevron"
+    },
+    {
+     "nameAttested": "תל חברון",
+     "nameLanguage": "he",
+     "nameTransliterated": "Tel Hebron",
+     "timePeriods": "M",
+     "title": "Tel Hebron"
+    }
+   ]
+  },
+  {
+   "sought": "Tiberias",
+   "museums": "judaism",
+   "pleiades_id": "678431",
+   "title": "Tiberias",
+   "uri": "https://pleiades.stoa.org/places/678431",
+   "latitude": 32.787692,
+   "longitude": 35.542294,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "description": "Tiberias was founded by Herod Antipas ca. 20 BC.",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Tiberias",
+     "timePeriods": "RL",
+     "title": "Tiberias"
+    },
+    {
+     "nameAttested": "Τιβηριάς",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Tiberias, Tibēriás",
+     "timePeriods": "R",
+     "title": "Tiberias"
+    }
+   ]
+  },
+  {
+   "sought": "Babylon",
+   "museums": "judaism",
+   "pleiades_id": "893951",
+   "title": "Babylon",
+   "uri": "https://pleiades.stoa.org/places/893951",
+   "latitude": 32.53729695,
+   "longitude": 44.42497815,
+   "locationPrecision": "precise",
+   "featureTypes": "urban, settlement, archaeological-site",
+   "description": "The ancient city of Babylon began as an Akkadian city-state founded by Amorites in 1894 B.C. The city was also the seat of the Neo-Babylonian Empire from 608 to 539 B.C.",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "Babylon",
+     "nameLanguage": "la",
+     "nameTransliterated": "Babylon",
+     "timePeriods": "HRL",
+     "title": "Babylon"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Babil",
+     "timePeriods": "ACHRL",
+     "title": "Babil"
+    },
+    {
+     "nameAttested": "Βαβυλών",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Babylon, Babylōn",
+     "timePeriods": "R",
+     "title": "Babylon"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "akk",
+     "nameTransliterated": "Bābili",
+     "timePeriods": "LNAH",
+     "title": "Bābili"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "akk",
+     "nameTransliterated": "Bābilim",
+     "timePeriods": "O",
+     "title": "Bābilim"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "akk",
+     "nameTransliterated": "Šuanna",
+     "timePeriods": "NAH",
+     "title": "Šuanna"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "sux",
+     "nameTransliterated": "Eridu",
+     "timePeriods": "NAH",
+     "title": "Eridu"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "sux",
+     "nameTransliterated": "Ka-dingirra",
+     "timePeriods": "NAH",
+     "title": "Ka-dingirra"
+    },
+    {
+     "nameAttested": "بابيل",
+     "nameLanguage": "ar",
+     "nameTransliterated": "Bābīl",
+     "timePeriods": "",
+     "title": "Bābīl"
+    },
+    {
+     "nameAttested": "Babylonia",
+     "nameLanguage": "la",
+     "nameTransliterated": "Babylonia",
+     "timePeriods": "L",
+     "title": "Babylonia"
+    },
+    {
+     "nameAttested": "بابل",
+     "nameLanguage": "ota",
+     "nameTransliterated": "Bābil",
+     "timePeriods": "S",
+     "title": "Bābil"
+    }
+   ],
+   "scout_note": "727082 'Babylon/al-Fustat/Old Cairo' is the Egyptian Babylon, not used"
+  },
+  {
+   "sought": "Pumbedita",
+   "museums": "judaism",
+   "pleiades_id": "894043",
+   "title": "Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha",
+   "uri": "https://pleiades.stoa.org/places/894043",
+   "latitude": 33.378611,
+   "longitude": 43.715833,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "description": "An ancient place, cited: BAtlas 91 E4 Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Misiche",
+     "timePeriods": "RL",
+     "title": "Misiche"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Peroz-Shapur",
+     "timePeriods": "",
+     "title": "Peroz-Shapur"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Anbar",
+     "timePeriods": "",
+     "title": "Anbar"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Pumbedita",
+     "timePeriods": "",
+     "title": "Pumbedita"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Pallughtha",
+     "timePeriods": "",
+     "title": "Pallughtha"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Bersabora",
+     "timePeriods": "",
+     "title": "Bersabora"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Besechana",
+     "timePeriods": "R",
+     "title": "Besechana"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Pirisabora",
+     "timePeriods": "",
+     "title": "Pirisabora"
+    },
+    {
+     "nameAttested": "انبار",
+     "nameLanguage": "ota",
+     "nameTransliterated": "Enbār",
+     "timePeriods": "S",
+     "title": "Enbār"
+    }
+   ],
+   "scout_note": "one record joins several names (Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha): the identification is Pleiades'"
+  },
+  {
+   "sought": "Alexandria",
+   "museums": "judaism",
+   "pleiades_id": "727070",
+   "title": "Alexandria",
+   "uri": "https://pleiades.stoa.org/places/727070",
+   "latitude": 31.201435,
+   "longitude": 29.909773,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement, port",
+   "description": "The ancient port city in Egypt's Nile Delta, founded by Alexander the Great in 332/331 BCE.",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Alexandria",
+     "timePeriods": "HRL",
+     "title": "Alexandria"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "de",
+     "nameTransliterated": "Alexandria",
+     "timePeriods": "NELOM",
+     "title": "Alexandria"
+    },
+    {
+     "nameAttested": "ⲣⲁⲕⲟⲧⲉ",
+     "nameLanguage": "cop",
+     "nameTransliterated": "Rakote",
+     "timePeriods": "L",
+     "title": "Rakote"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "al-İskandarīya",
+     "timePeriods": "SM",
+     "title": "al-İskandarīya"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "al-Iskandariyya",
+     "timePeriods": "T",
+     "title": "al-Iskandariyya"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "arb",
+     "nameTransliterated": "al-Iskandarīya, al-Iskandariya, al-Iskandariyah, el-Iskandariya, el-Iskandariyah, al-Iskandariyya, al-Iskandariyyah, el-Iskandariyya, el-Iskandariyyah",
+     "timePeriods": "MN1PCEASITE1OLKM",
+     "title": "al-Iskandarīya"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Rhakōtis, Rhakotis",
+     "timePeriods": "HP",
+     "title": "Rhakōtis"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Alexandreia",
+     "timePeriods": "AHPRRLP",
+     "title": "Alexandreia"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "ka",
+     "nameTransliterated": "Alexandrea ad Aegyptum",
+     "timePeriods": "ARTLL",
+     "title": "Alexandrea ad Aegyptum"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Alexandreia ad Aegyptum",
+     "timePeriods": "R",
+     "title": "Alexandreia ad Aegyptum"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "ota",
+     "nameTransliterated": "İskenderiyye",
+     "timePeriods": "S",
+     "title": "İskenderiyye"
+    },
+    {
+     "nameAttested": "Scanderia",
+     "nameLanguage": "en",
+     "nameTransliterated": "Scanderia",
+     "timePeriods": "E",
+     "title": "Scanderia"
+    }
+   ]
+  },
+  {
+   "sought": "Elephantine",
+   "museums": "judaism",
+   "pleiades_id": "786021",
+   "title": "Elephantine",
+   "uri": "https://pleiades.stoa.org/places/786021",
+   "latitude": 24.09,
+   "longitude": 32.889,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "description": "A fortified settlement located just before the First Cataract of the Nile. During the Second Intermediate Period, Elephantine marked the southern border of Egypt.",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Elephantine",
+     "timePeriods": "ACHRL",
+     "title": "Elephantine"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Abu",
+     "timePeriods": "ACHRL",
+     "title": "Abu"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "egy",
+     "nameTransliterated": "(jw)ꜣbw, (jw)3bw, jw3bw, jw 3bw",
+     "timePeriods": "O",
+     "title": "(jw)ꜣbw"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "egy",
+     "nameTransliterated": "(jw) 3bw",
+     "timePeriods": "O",
+     "title": "(jw) 3bw"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "egy",
+     "nameTransliterated": "ꜣbw, 3bw, Abu",
+     "timePeriods": "FMSN",
+     "title": "ꜣbw"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "3bw",
+     "timePeriods": "N",
+     "title": "3bw"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Iēb, Ieb, Yabu",
+     "timePeriods": "L",
+     "title": "Iēb"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "cop",
+     "nameTransliterated": "Iēb, Ieb, Yabu",
+     "timePeriods": "L",
+     "title": "Iēb"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Elephantinē, Elephantine",
+     "timePeriods": "NAHPL",
+     "title": "Elephantinē"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "ar",
+     "nameTransliterated": "Gazirat Aswān, Gazirat Aswan",
+     "timePeriods": "M",
+     "title": "Gazirat Aswān"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "arb",
+     "nameTransliterated": "Ǧazīrat Aswān, Jazirat Aswan, Jezirat Aswan, Aswan Island",
+     "timePeriods": "M",
+     "title": "Ǧazīrat Aswān"
+    }
+   ]
+  },
+  {
+   "sought": "Dura-Europos",
+   "museums": "judaism",
+   "pleiades_id": "893990",
+   "title": "D(o)ura/Europos",
+   "uri": "https://pleiades.stoa.org/places/893990",
+   "latitude": 34.7478848156,
+   "longitude": 40.7298542823,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement, archaeological-site",
+   "description": "An ancient settlement on the Euphrates River in modern Syria.",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "Dura",
+     "nameLanguage": "la",
+     "nameTransliterated": "Dura",
+     "timePeriods": "R",
+     "title": "Dura"
+    },
+    {
+     "nameAttested": "Europus",
+     "nameLanguage": "la",
+     "nameTransliterated": "Europus",
+     "timePeriods": "HR",
+     "title": "Europus"
+    },
+    {
+     "nameAttested": "Δοῦρα",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Doura",
+     "timePeriods": "R",
+     "title": "Doura"
+    },
+    {
+     "nameAttested": "Εὐρωπός",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Europos",
+     "timePeriods": "R",
+     "title": "Europos"
+    },
+    {
+     "nameAttested": "Dura-Europos",
+     "nameLanguage": "en",
+     "nameTransliterated": "Dura-Europos",
+     "timePeriods": "TT",
+     "title": "Dura-Europos"
+    },
+    {
+     "nameAttested": "Dura-Europus",
+     "nameLanguage": "en",
+     "nameTransliterated": "Dura-Europus",
+     "timePeriods": "TT",
+     "title": "Dura-Europus"
+    },
+    {
+     "nameAttested": "Europos-Doura",
+     "nameLanguage": "fr",
+     "nameTransliterated": "Europos-Doura",
+     "timePeriods": "T",
+     "title": "Europos-Doura"
+    },
+    {
+     "nameAttested": "دورا أوربوس",
+     "nameLanguage": "ar",
+     "nameTransliterated": "Dūrā Awrubūs",
+     "timePeriods": "M",
+     "title": "Dūrā Awrubūs"
+    }
+   ]
+  },
+  {
+   "sought": "Sardis",
+   "museums": "judaism",
+   "pleiades_id": "550867",
+   "title": " Sardis/Hyde?",
+   "uri": "https://pleiades.stoa.org/places/550867",
+   "latitude": 38.488314,
+   "longitude": 28.040286,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "description": "Sardis was the capital of the Lydian Empire, located in western Turkey. In 188 B.C. Sardis became a part of the Attalid kingdom, and thus it passed with the territory of Attalus III to Rome in 133 B.C.",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Sardis",
+     "timePeriods": "ACHRL",
+     "title": "Sardis"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Hyde",
+     "timePeriods": "ACHRL",
+     "title": "Hyde"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Sard",
+     "timePeriods": "M",
+     "title": "Sard"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "tr",
+     "nameTransliterated": "Sartmustafa",
+     "timePeriods": "M",
+     "title": "Sartmustafa"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Sparda",
+     "timePeriods": "N",
+     "title": "Sparda"
+    },
+    {
+     "nameAttested": "Σάρδεις",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Sardeis, Sardis, Sardis",
+     "timePeriods": "ME1NAHRRTLLLPEAMRM",
+     "title": "Sardeis"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "tr",
+     "nameTransliterated": "Sart, Sard",
+     "timePeriods": "M",
+     "title": "Sart"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "ota",
+     "nameTransliterated": "Ṣart, Sart",
+     "timePeriods": "E",
+     "title": "Ṣart"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Sardies",
+     "timePeriods": "A",
+     "title": "Sardies"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "arc",
+     "nameTransliterated": "sprd",
+     "timePeriods": "A",
+     "title": "sprd"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "akk",
+     "nameTransliterated": "Šibartu",
+     "timePeriods": "N",
+     "title": "Šibartu"
+    }
+   ]
+  },
+  {
+   "sought": "Rome",
+   "museums": "judaism",
+   "pleiades_id": "423025",
+   "title": "Roma",
+   "uri": "https://pleiades.stoa.org/places/423025",
+   "latitude": 41.8898697465,
+   "longitude": 12.4916896601,
+   "locationPrecision": "related",
+   "featureTypes": "urban, settlement",
+   "description": "The capital of the Roman Republic and Empire.",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "Roma",
+     "nameLanguage": "la",
+     "nameTransliterated": "Roma, Rōma",
+     "timePeriods": "ACHRL",
+     "title": "Roma"
+    },
+    {
+     "nameAttested": "Rome",
+     "nameLanguage": "en",
+     "nameTransliterated": "Rome",
+     "timePeriods": "M",
+     "title": "Rome"
+    },
+    {
+     "nameAttested": "Ῥώμῃ",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Rhome, Rhṓmē, Rome",
+     "timePeriods": "R",
+     "title": "Rhome"
+    },
+    {
+     "nameAttested": "ϩⲣⲱⲙⲏ",
+     "nameLanguage": "cop",
+     "nameTransliterated": "Romē",
+     "timePeriods": "",
+     "title": "Romē"
+    },
+    {
+     "nameAttested": "Rom",
+     "nameLanguage": "de",
+     "nameTransliterated": "Rom",
+     "timePeriods": "M",
+     "title": "Rom"
+    },
+    {
+     "nameAttested": "Roma",
+     "nameLanguage": "it",
+     "nameTransliterated": "Roma",
+     "timePeriods": "M",
+     "title": "Roma"
+    },
+    {
+     "nameAttested": "罗马市",
+     "nameLanguage": "zh",
+     "nameTransliterated": "Rome",
+     "timePeriods": "M",
+     "title": "Rome"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "ota",
+     "nameTransliterated": "Rūme",
+     "timePeriods": "",
+     "title": "Rūme"
+    }
+   ]
+  }
+ ],
+ "not_found": [
+  {
+   "sought": "Safed",
+   "museums": "judaism",
+   "note": "no name or title matched; 'Khoki-safed' is another place; no coordinates supplied"
+  },
+  {
+   "sought": "Sura",
+   "museums": "judaism",
+   "note": "the Babylonian town of the academy was not found; the records titled 'Soura' (e.g. 668376, 35.897 38.780, in the north on the Euphrates) are other places and are not used; no coordinates supplied"
+  }
+ ],
+ "copied_from": "/Volumes/religions-build/_work/scout-jhb/places.json (only the places of this museum)"
+}
