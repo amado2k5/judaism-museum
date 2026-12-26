@@ -1,0 +1,15 @@
+# Asks the museum's graph database one read-only question a day. A free AuraDB pauses after 72 hours without a query and
+# can be deleted after 30 days paused. It writes nothing and prints no secret. A failed run means: look in the Aura console.
+# GitHub switches a timer off after 60 days without a commit in the repository.
+name: Keep the graph database awake
+on:
+  schedule:
+    - cron: "23 5 * * *"
+permissions:
+  contents: read
+jobs:
+  ask:
+    uses: amado2k5/religions-engine/.github/workflows/neo4j-check.yml@main
+    with:
+      museum: judaism
+    secrets: inherit
