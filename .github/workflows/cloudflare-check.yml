@@ -1,0 +1,14 @@
+# Checks that the Cloudflare, R2 and IndexNow secrets work. Started by hand only. Every call is a read;
+# nothing is deployed or uploaded, and no secret is printed. The work is written once, in religions-engine.
+name: Cloudflare secrets check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    uses: amado2k5/religions-engine/.github/workflows/cloudflare-check.yml@main
+    with:
+      museum: judaism
+      indexnow_secret: JUDAISM_INDEXNOW_KEY
+    secrets: inherit
