@@ -1,0 +1,13 @@
+# Checks that the four Neo4j secrets reach the museum's graph database, and says how full it is. Started by hand only.
+# It asks one read question and prints no secret. The work is written once, in religions-engine.
+name: Neo4j connection check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    uses: amado2k5/religions-engine/.github/workflows/neo4j-check.yml@main
+    with:
+      museum: judaism
+    secrets: inherit
