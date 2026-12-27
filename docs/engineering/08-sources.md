@@ -16,6 +16,7 @@ The counts were read on 27 December 2026 from the manifests. The harvest was sti
 | Project Gutenberg | books | 139 | public domain in the USA |
 | Wikisource, eight languages | laws, declarations, letters | 39 pages | CC BY-SA 4.0 for the transcription |
 | Avalon Project, Yale | documents in English | 8 | official documents; name the project |
+| Key documents, saved from their publishers' pages | the French decree of 27 September 1791 with two debates; the Crémieux decree of 1870; five Reform platforms, 1885 to 1999; the Wannsee protocol in German; "World Jewish Population, 2024" and two others | 14 files | cite only, unless the text itself is old enough |
 | Zenodo | research data: Babylonian exiles, the Cairo Geniza, cemeteries, synagogues in 3D | 57 records | mostly CC BY 4.0, some CC BY-SA and CC0 |
 | OAPEN and publishers | open books | 92, still running | CC BY and CC BY-SA; four only by the catalogue, so read and cite those |
 | Journals, found with DOAJ | articles | 236 | CC BY, CC BY-SA or CC0, as the page or the PDF says |
@@ -53,8 +54,9 @@ Commons.
 | Reform and Conservative Judaism after 1930 | the same. Before 1930 they speak in their own books |
 | Abayudaya, Bnei Menashe, Lemba, Igbo Jews, Syrian and Kurdish Jews on Wikidata | their lists came back empty. That means "not recorded" |
 | Romaniotes, Ioannina, women rabbis | no article in DOAJ under these words |
-| the Pittsburgh and Columbus platforms, the Crémieux decree, the French decree of 1791, the Pact of Umar in a free translation, the Wannsee protocol in German | Wikisource and Avalon; the English Wannsee protocol is held |
-| how many Jews live in each country | not started |
+| the Pact of Umar in a free translation | Wikisource and Avalon; Fordham's page is closed to programs |
+| the Crémieux decree as printed | a web transcription is held: compare it with the printed law before quoting |
+| how many Jews live in each country, as data that may be reused | one report is held, to cite only |
 
 ## What was checked
 
