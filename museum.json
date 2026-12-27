@@ -5,8 +5,8 @@
   "wikidata": "Q9268"
  },
  "engine": {
-  "ref": "05a47637792f76ae798f04e9a6e4187ed4f2830f",
-  "sha": "05a47637792f76ae798f04e9a6e4187ed4f2830f"
+  "ref": "70c6d6bc8cc29d50f630e9b2c45289f0a57d6861",
+  "sha": "70c6d6bc8cc29d50f630e9b2c45289f0a57d6861"
  },
  "lang": "en",
  "title": "Judaism in Time",
@@ -54,5 +54,7 @@
   "fonts": 160000
  },
  "email": "judaism@islam.museum",
- "support": true
+ "support": true,
+ "raw": "/Volumes/LaCie/judaism-museum-raw",
+ "raw_shared": "/Volumes/LaCie/religion-museums"
 }

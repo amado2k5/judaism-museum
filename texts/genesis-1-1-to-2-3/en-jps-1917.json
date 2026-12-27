@@ -10,7 +10,7 @@
  "source": "source/jps-1917",
  "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
  "from": {
-  "file": "genesis-1-1-to-2-3.json",
+  "file": "texts/genesis-1-1-to-2-3.json",
   "version": 1
  },
  "hash": "deae78922fbf1e26f99d332c69d98faf212e26ec26178df753bf508ab9445ace",

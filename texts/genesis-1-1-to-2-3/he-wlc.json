@@ -10,7 +10,7 @@
  "source": "source/wlc",
  "url": "https://github.com/openscriptures/morphhb",
  "from": {
-  "file": "genesis-1-1-to-2-3.json",
+  "file": "texts/genesis-1-1-to-2-3.json",
   "version": 0
  },
  "hash": "7929573ac1c55c816769945f3fd06829b45ff7547fe7ef4a14aa1a29a5a557e1",
