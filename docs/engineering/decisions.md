@@ -22,3 +22,4 @@ One line each, with the reason. Decisions for all four museums are in `religions
 | 16 | 2026-12-26 | The seventh cell keeps its double frame on every day; today is the filled cell. | Before, a today on Shabbat took the frame away from the one cell that has it for a reason. |
 | 17 | 2026-12-26 | The page on the Holocaust stands at `/remembrance/`, not under "Ask". | It is not a question. |
 | 18 | 2026-12-26 | The divine name stands in short form first; one choice shows it as the edition prints it. This replaces decision 5. | It serves the stricter voices first and hides nothing. Gemini was asked. |
+| 19 | 2026-12-27 | A book whose licence stands only in a catalogue is read and cited, not reused. | Four open books carry no licence line inside. See [08-sources.md](08-sources.md). |
