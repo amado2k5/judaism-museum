@@ -5,61 +5,6 @@
  "model": "claude-opus-5-6",
  "records": [
   {
-   "id": "tradition/judaism",
-   "file": "wikidata/entities/part-00000.jsonl.gz",
-   "kind": "family",
-   "label": "Judaism",
-   "src": [
-    {
-     "id": "source/wikidata",
-     "loc": "Q9268",
-     "url": "https://www.wikidata.org/wiki/Q9268"
-    }
-   ]
-  },
-  {
-   "id": "tradition/beta-israel",
-   "file": "texts/samples/prototype-records.json",
-   "kind": "family",
-   "label": "Beta Israel",
-   "names": [
-    {
-     "t": "ቤተ እስራኤል",
-     "lang": "am"
-    },
-    {
-     "t": "ביתא ישראל",
-     "lang": "he"
-    }
-   ],
-   "src": [
-    {
-     "id": "source/wikidata",
-     "loc": "Q202812, revision 2586364739",
-     "url": "https://www.wikidata.org/w/index.php?title=Q202812&oldid=2586364739"
-    }
-   ]
-  },
-  {
-   "id": "tradition/karaite-judaism",
-   "file": "texts/samples/prototype-records.json",
-   "kind": "movement",
-   "label": "Karaite Judaism",
-   "names": [
-    {
-     "t": "יהדות קראית",
-     "lang": "he"
-    }
-   ],
-   "src": [
-    {
-     "id": "source/wikidata",
-     "loc": "Q208398, revision 2578803331",
-     "url": "https://www.wikidata.org/w/index.php?title=Q208398&oldid=2578803331"
-    }
-   ]
-  },
-  {
    "id": "work/genesis",
    "file": "texts/genesis-1-1-to-2-3.json",
    "kind": "text",

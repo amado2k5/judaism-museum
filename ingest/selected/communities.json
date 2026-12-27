@@ -1,0 +1,4502 @@
+{
+ "v": 1,
+ "about": "The communities, and the people whose words stand on their pages (R-04). Names of Wikidata; words from the named books, prayers and studies.",
+ "by": "The session religions-build, an AI. No person has checked it.",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "tradition/judaism",
+   "file": "wikidata/entities/part-00000.jsonl.gz",
+   "kind": "family",
+   "label": "Judaism",
+   "names": [
+    {
+     "t": "יהדות",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "יידישקייט",
+     "lang": "yi",
+     "s": 0
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "The latter are, nevertheless, called Oral Law (‏תורה שבעל פה‎), as distinguished from the Torah or Written Law (‏תורה שבכתב‎), which from the first was committed to writing.",
+     "s": 3
+    },
+    {
+     "k": "taught",
+     "by": "person/lilian-montagu",
+     "t": "Thou hast willed that we should teach all peoples at all times to trust in Thee, O God, in Thee alone.",
+     "s": 4
+    },
+    {
+     "k": "found",
+     "t": "Who belongs is disputed for some groups. Hebrew Israelites say that they are the Israelites of the Bible; a scholar writes that their claim seems unacceptable to much of the Jewish community of the world.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The State of Israel counts the Samaritans as Jews. A rabbinic decree of 1985 ruled that by Jewish law they are not.",
+     "s": 2
+    }
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q9268, revision 2582291070",
+     "url": "https://www.wikidata.org/w/index.php?title=Q9268&oldid=2582291070"
+    },
+    {
+     "id": "source/article-869e7fadf9cb",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/article-161ccfe02d71",
+     "loc": "pp. 1–2"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 4406 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/opensiddur-50717",
+     "line": "texts/opensiddur/50717.json",
+     "loc": "the text of the page",
+     "url": "https://opensiddur.org/?p=50717"
+    }
+   ]
+  },
+  {
+   "id": "tradition/ashkenazi-jews",
+   "file": "wikidata/entities/part-00000.jsonl.gz",
+   "kind": "family",
+   "label": "Ashkenazi Jews",
+   "names": [
+    {
+     "t": "יהדות אשכנז",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "אשכנזים",
+     "lang": "yi",
+     "s": 0
+    }
+   ],
+   "desc": "Jews whose families come from Central, Western and Eastern Europe",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "In Holland the Ashkenazi and the Sephardi communities had synagogues, schools and prayer books of their own.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "A second congregation, of Polish and German, or Ashkenazic Jews, was organized in Montreal in 1846,",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/worms",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "lived_in",
+     "place/speyer",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "lived_in",
+     "place/mainz",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "lived_in",
+     "place/cologne",
+     {
+      "s": 6
+     }
+    ],
+    [
+     "lived_in",
+     "place/krakow",
+     {
+      "s": 7
+     }
+    ],
+    [
+     "lived_in",
+     "place/montreal",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "lived_in",
+     "place/amsterdam",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q34069, revision 2588705931",
+     "url": "https://www.wikidata.org/w/index.php?title=Q34069&oldid=2588705931"
+    },
+    {
+     "id": "source/gutenberg-57911",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 6916 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/57911"
+    },
+    {
+     "id": "source/gutenberg-64574",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11941 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/64574"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 3669 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    },
+    {
+     "id": "source/gutenberg-43337",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 9130 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    },
+    {
+     "id": "source/gutenberg-43337",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 7554 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    },
+    {
+     "id": "source/gutenberg-43337",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1572 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1470 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    }
+   ]
+  },
+  {
+   "id": "tradition/sephardi-jews",
+   "file": "wikidata/entities/part-00000.jsonl.gz",
+   "kind": "family",
+   "label": "Sephardi Jews",
+   "names": [
+    {
+     "t": "יהדות ספרד",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews whose families lived in Spain and Portugal",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "Judeo-Spanish was a language of every day. Ladino, in this study, is the language that was made to translate religious texts from Hebrew.",
+     "s": 1
+    },
+    {
+     "k": "view",
+     "by": "person/menasseh-ben-israel",
+     "t": "our Nation at the present is spread all about, and hath its seat and dwelling in the most flourishing parts of all the Kingdomes, and Countreys of the World, as well in America, as in the other three parts thereof; except onely in this considerable and mighty Island.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/toledo",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "lived_in",
+     "place/cordoba",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "lived_in",
+     "place/granada",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "lived_in",
+     "place/barcelona",
+     {
+      "s": 6
+     }
+    ],
+    [
+     "lived_in",
+     "place/girona",
+     {
+      "s": 7
+     }
+    ],
+    [
+     "lived_in",
+     "place/lisbon",
+     {
+      "s": 8
+     }
+    ],
+    [
+     "lived_in",
+     "place/corfu",
+     {
+      "s": 9
+     }
+    ],
+    [
+     "lived_in",
+     "place/thessaloniki",
+     {
+      "s": 10
+     }
+    ],
+    [
+     "lived_in",
+     "place/istanbul",
+     {
+      "s": 11
+     }
+    ],
+    [
+     "lived_in",
+     "place/amsterdam",
+     {
+      "s": 12
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q102251, revision 2588742072",
+     "url": "https://www.wikidata.org/w/index.php?title=Q102251&oldid=2588742072"
+    },
+    {
+     "id": "source/article-493c8fb0205b",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/gutenberg-62562",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 5586 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/62562"
+    },
+    {
+     "id": "source/gutenberg-43337",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 18509 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    },
+    {
+     "id": "source/gutenberg-43337",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 6574 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    },
+    {
+     "id": "source/gutenberg-13678",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1830 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/13678"
+    },
+    {
+     "id": "source/gutenberg-43337",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11786 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 2; line 668 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 10437 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11228 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 12439 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 12356 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 20644 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    }
+   ]
+  },
+  {
+   "id": "tradition/spanish-and-portuguese-jews",
+   "file": "wikidata/entities/part-00027.jsonl.gz",
+   "kind": "family",
+   "label": "Spanish and Portuguese Jews",
+   "names": [
+    {
+     "t": "יהודי ספרד ופורטוגל",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Communities of Jews from Spain and Portugal in Western Europe and the Americas",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "By the close of the sixteenth century a settlement of the dispossessed Spanish and Portuguese Jews had been formed in Holland, and Amsterdam was growing into a strange Dutch likeness of a new Jerusalem,",
+     "s": 1
+    },
+    {
+     "k": "witness",
+     "by": "person/isaac-pinto",
+     "t": "In Europe, the Spanish and Portuguese Jews have a Translation in Spanish, which as they generally understand, may be sufficient; but that not being the Case in the British Dominions in America, has induced me to Attempt a Translation in English,",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/sephardi-jews",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/amsterdam",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q18707533, revision 2580092261",
+     "url": "https://www.wikidata.org/w/index.php?title=Q18707533&oldid=2580092261"
+    },
+    {
+     "id": "source/gutenberg-56048",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1523 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/56048"
+    },
+    {
+     "id": "source/opensiddur-33113",
+     "line": "texts/opensiddur/33113.json",
+     "loc": "the text of the page",
+     "url": "https://opensiddur.org/?p=33113"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 20644 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    }
+   ]
+  },
+  {
+   "id": "tradition/crypto-jews",
+   "file": "wikidata/entities/part-00006.jsonl.gz",
+   "kind": "family",
+   "label": "Conversos and crypto-Jews",
+   "desc": "People who were made Christians, and those among them who kept Jewish ways in secret",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "A study of 2015 names two groups in Portugal, in Belmonte and in the district of Bragança, and the Chuetas of Mallorca.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/sephardi-jews",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/algiers",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1468229, revision 2586979731",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1468229&oldid=2586979731"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 6300 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    },
+    {
+     "id": "source/article-0e285d8624d1",
+     "loc": "p. 1"
+    }
+   ]
+  },
+  {
+   "id": "tradition/lithuanian-jews",
+   "file": "wikidata/entities/part-00006.jsonl.gz",
+   "kind": "family",
+   "label": "Lithuanian Jews",
+   "names": [
+    {
+     "t": "ליטוואקעס",
+     "lang": "yi",
+     "s": 0
+    }
+   ],
+   "desc": "Jews with roots in what is now Belarus, Lithuania, Latvia and lands near them",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "witness",
+     "by": "person/mary-antin",
+     "t": "When I was a little girl, the world was divided into two parts; namely, Polotzk, the place where I lived, and a strange land called Russia.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "But surpassing all the yeshibot of the nineteenth century, if not of all centuries, was the Yeshibah Tree of Life (Yeshibat 'Ez Hayyim) in the townlet of Volozhin.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/ashkenazi-jews",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/vilnius",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1421205, revision 2582105625",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1421205&oldid=2582105625"
+    },
+    {
+     "id": "source/gutenberg-20885",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 332 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20885"
+    },
+    {
+     "id": "source/gutenberg-15921",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 2892 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15921"
+    },
+    {
+     "id": "source/gutenberg-15729",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 4095 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15729"
+    }
+   ]
+  },
+  {
+   "id": "tradition/iraqi-jews",
+   "file": "wikidata/entities/part-00006.jsonl.gz",
+   "kind": "family",
+   "label": "Iraqi Jews",
+   "names": [
+    {
+     "t": "יהדות בבל",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "The Jews of Babylonia and Iraq, and their descendants",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "In Bagdad there are about 40,000 Jews",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "A study of 2022 follows writers and thinkers of Baghdad whose culture was both Arab and Jewish. It says that this culture is coming to its end.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/baghdad",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/mosul",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1517398, revision 2510439255",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1517398&oldid=2510439255"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 60; line 1914 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/article-79f180f6c679",
+     "loc": "pp. 1–2"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 52; line 1750 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    }
+   ]
+  },
+  {
+   "id": "tradition/kurdistani-jews",
+   "file": "wikidata/entities/part-00008.jsonl.gz",
+   "kind": "family",
+   "label": "Jews of Kurdistan",
+   "names": [
+    {
+     "t": "יהדות כורדיסטן",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews who lived among the Kurds; almost all of them moved to Israel",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "There is more solid evidence of them from the sixteenth century on. In Israel they have largely kept their customs.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1750102, revision 2548565156",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1750102&oldid=2548565156"
+    },
+    {
+     "id": "source/article-d1e30b0e973b",
+     "loc": "p. 1"
+    }
+   ]
+  },
+  {
+   "id": "tradition/iranian-jews",
+   "file": "wikidata/entities/part-00009.jsonl.gz",
+   "kind": "family",
+   "label": "Iranian Jews",
+   "names": [
+    {
+     "t": "יהדות איראן",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Persia and Iran",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "The only national monument which the Jews in Persia possess is the tomb of Esther at Hamadan, the ancient Ecbatana, whither they have made pilgrimages from time immemorial.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "The Alliance Israélite Universelle, a Jewish body in Paris, opened schools in Iran after the visit of the shah to that city.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/hamadan",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "lived_in",
+     "place/isfahan",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "lived_in",
+     "place/shiraz",
+     {
+      "s": 4
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2309935, revision 2548935838",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2309935&oldid=2548935838"
+    },
+    {
+     "id": "source/article-3e3ee8d0a389",
+     "loc": "pp. 1–2"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 112; line 4514 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 82; line 2402 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 82; line 2404 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    }
+   ]
+  },
+  {
+   "id": "tradition/syrian-jews",
+   "file": "wikidata/entities/part-00008.jsonl.gz",
+   "kind": "family",
+   "label": "Syrian Jews",
+   "names": [
+    {
+     "t": "יהדות סוריה",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Aleppo, Damascus and other towns of Syria",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "Thence it is two days to Haleb (Aleppo) or Aram Zoba, which is the royal city of Nur-ed-din.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/aleppo",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "lived_in",
+     "place/damascus",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1840268, revision 2548565745",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1840268&oldid=2548565745"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 51; line 1708 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 51; line 1712 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 48; line 1662 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    }
+   ]
+  },
+  {
+   "id": "tradition/yemenite-jews",
+   "file": "wikidata/entities/part-00003.jsonl.gz",
+   "kind": "family",
+   "label": "Yemenite Jews",
+   "names": [
+    {
+     "t": "יהדות תימן",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Yemen and the south of Arabia",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "They were numerously represented, however, in southern Arabia (Yemen),",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "Many of these Jews of the land of Aden come to Persia and Egypt",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/sanaa",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "lived_in",
+     "place/aden",
+     {
+      "s": 4
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q657993, revision 2569081804",
+     "url": "https://www.wikidata.org/w/index.php?title=Q657993&oldid=2569081804"
+    },
+    {
+     "id": "source/gutenberg-43337",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1992 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 96; line 2693 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 112; line 4200 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 96; line 2687 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    }
+   ]
+  },
+  {
+   "id": "tradition/bukharan-jews",
+   "file": "wikidata/entities/part-00000.jsonl.gz",
+   "kind": "family",
+   "label": "Bukharan Jews",
+   "names": [
+    {
+     "t": "יהדות בוכרה",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Central Asia, most of whom lived in Uzbekistan and Tajikistan until the end of the Soviet Union",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "Almost all have left the region. Large communities live in Israel, New York, Austria and Germany.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/samarkand",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q44949, revision 2542475091",
+     "url": "https://www.wikidata.org/w/index.php?title=Q44949&oldid=2542475091"
+    },
+    {
+     "id": "source/article-005718ab0e8f",
+     "loc": "pp. 2 and 5"
+    }
+   ]
+  },
+  {
+   "id": "tradition/mountain-jews",
+   "file": "wikidata/entities/part-00003.jsonl.gz",
+   "kind": "family",
+   "label": "Mountain Jews",
+   "names": [
+    {
+     "t": "יהודי ההרים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of the eastern Caucasus, who call themselves Juhuri",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "Their language is called Judeo-Tat. Their main centres in Azerbaijan are Baku and Krasnaya Sloboda in the district of Quba.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/qirmizi-qesebe",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/baku",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "lived_in",
+     "place/oguz",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/nalchik",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q628490, revision 2563216666",
+     "url": "https://www.wikidata.org/w/index.php?title=Q628490&oldid=2563216666"
+    },
+    {
+     "id": "source/article-ffef62cb1b9c",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/article-ffef62cb1b9c",
+     "loc": "p. 1 and p. 2"
+    },
+    {
+     "id": "source/article-8cc813d84e31",
+     "loc": "p. 2"
+    }
+   ]
+  },
+  {
+   "id": "tradition/georgian-jews",
+   "file": "wikidata/entities/part-00008.jsonl.gz",
+   "kind": "family",
+   "label": "Georgian Jews",
+   "names": [
+    {
+     "t": "יהדות גאורגיה",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Georgia, who spoke Georgian",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "Most of their family names are formed from the Georgian language.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "Zvi Kasdoi, a Jewish traveller from Russia, wrote in 1912 that they descend from the ten lost tribes. A study calls this a legend.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/akhaltsikhe",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2075566, revision 2548935182",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2075566&oldid=2548935182"
+    },
+    {
+     "id": "source/article-39efcc6dfd8d",
+     "loc": "pp. 1–2"
+    },
+    {
+     "id": "source/article-fd6f0a55323d",
+     "loc": "p. 10"
+    },
+    {
+     "id": "source/article-39efcc6dfd8d",
+     "loc": "p. 20 of the file"
+    }
+   ]
+  },
+  {
+   "id": "tradition/moroccan-jews",
+   "file": "wikidata/entities/part-00026.jsonl.gz",
+   "kind": "family",
+   "label": "Moroccan Jews",
+   "names": [
+    {
+     "t": "יהדות מרוקו",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Morocco: some families were there of old, others came from Spain",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "The Jews of the south describe themselves in contrast to the families who were expelled from Spain. All of them have left the southern regions.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Under the Alawid sultans they became the largest group of Jews in a Muslim country.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/fes",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "lived_in",
+     "place/essaouira",
+     {
+      "s": 4
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q16152214, revision 2540378036",
+     "url": "https://www.wikidata.org/w/index.php?title=Q16152214&oldid=2540378036"
+    },
+    {
+     "id": "source/article-478b94ac4fc5",
+     "loc": "pp. 1–2"
+    },
+    {
+     "id": "source/article-bdfed6b4bb50",
+     "loc": "p. 4"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11996 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    },
+    {
+     "id": "source/gutenberg-52779",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 6985 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/52779"
+    }
+   ]
+  },
+  {
+   "id": "tradition/amazigh-speaking-jews",
+   "file": "wikidata/entities/part-00009.jsonl.gz",
+   "kind": "family",
+   "label": "Amazigh-speaking Jews",
+   "names": [
+    {
+     "t": "יהדות הרי האטלס",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews who lived among the Amazigh, or Berbers, of North Africa and shared their languages",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "In the oases of southern Morocco they worked in small rural settlements, in close contact with the Berbers around them.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/moroccan-jews",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2152757, revision 2548935407",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2152757&oldid=2548935407"
+    },
+    {
+     "id": "source/article-478b94ac4fc5",
+     "loc": "p. 1"
+    }
+   ]
+  },
+  {
+   "id": "tradition/algerian-jews",
+   "file": "wikidata/entities/part-00008.jsonl.gz",
+   "kind": "family",
+   "label": "Algerian Jews",
+   "names": [
+    {
+     "t": "יהדות אלג'יריה",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Algeria, who lived under French rule from 1830",
+   "x": {
+    "s": {
+     "desc": 2
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "The distinguished rabbi, Isaac ben Sheshet-Barfat, who had escaped from Spain and settled in Algiers, was recognized by the king of Tlemçen as chief rabbi and judge of all the communities.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "In the French period they had many identities at the same time. A historian sees in this both the wealth of the community and a matter of dispute.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/algiers",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2076740, revision 2548935192",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2076740&oldid=2548935192"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 6322 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    },
+    {
+     "id": "source/article-8872f8639053",
+     "loc": "p. 1"
+    }
+   ]
+  },
+  {
+   "id": "tradition/tunisian-jews",
+   "file": "wikidata/entities/part-00011.jsonl.gz",
+   "kind": "family",
+   "label": "Tunisian Jews",
+   "names": [
+    {
+     "t": "יהדות תוניסיה",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Tunisia; the community of Kairouan was a centre of learning in the early Middle Ages",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "Outside of the Gaonate, in Egypt and Kairuan, there was a scientific movement among the Rabbanites, weak at first, but increasing in strength every year.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/kairouan",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "lived_in",
+     "place/tunis",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2916034, revision 2548942024",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2916034&oldid=2548942024"
+    },
+    {
+     "id": "source/gutenberg-43337",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 5665 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    },
+    {
+     "id": "source/gutenberg-43337",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 4399 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 12036 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    }
+   ]
+  },
+  {
+   "id": "tradition/libyan-jews",
+   "file": "wikidata/entities/part-00005.jsonl.gz",
+   "kind": "family",
+   "label": "Libyan Jews",
+   "names": [
+    {
+     "t": "יהדות לוב",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Libya, most of them in Tripoli and in Cyrenaica",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "A study counts 6,500 to 7,000 people in the first half of the twentieth century, and says that Italian rule treated them worse than the Jews of Italy.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1276856, revision 2548561787",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1276856&oldid=2548561787"
+    },
+    {
+     "id": "source/article-e0a21c8fa364",
+     "loc": "p. 1"
+    }
+   ]
+  },
+  {
+   "id": "tradition/egyptian-jews",
+   "file": "wikidata/entities/part-00009.jsonl.gz",
+   "kind": "family",
+   "label": "Egyptian Jews",
+   "names": [
+    {
+     "t": "יהדות מצרים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Egypt, from the time of the Persian kings on",
+   "x": {
+    "s": {
+     "desc": 2
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "Two large synagogues are there, one belonging to the men of the land of Israel and one belonging to the men of the land of Babylon.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "Recently a fortunate accident has disclosed, at the upper cataract of the Nile, a garrison community of Jews, of which the records, known as the Assuan and Elephantine papyri, have opened up quite new vistas in Jewish history.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/cairo",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/alexandria",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "lived_in",
+     "place/elephantine",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2600128, revision 2583841941",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2600128&oldid=2583841941"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 98; line 2734 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-58245",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1463 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/58245"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 107; line 2938 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    }
+   ]
+  },
+  {
+   "id": "tradition/italian-jews",
+   "file": "wikidata/entities/part-00009.jsonl.gz",
+   "kind": "family",
+   "label": "Italian Jews",
+   "names": [
+    {
+     "t": "יהדות איטליה",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Italy, with old communities in Rome and other towns",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "At about this time the Roman Jews had made an advance in material welfare and intellectual culture.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/rome",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "lived_in",
+     "place/venice",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "lived_in",
+     "place/palermo",
+     {
+      "s": 4
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2605053, revision 2548939019",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2605053&oldid=2548939019"
+    },
+    {
+     "id": "source/gutenberg-43900",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 2205 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 8; line 791 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-45085",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 2445 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/45085"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 108; line 2970 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    }
+   ]
+  },
+  {
+   "id": "tradition/romaniote-jews",
+   "file": "wikidata/entities/part-00009.jsonl.gz",
+   "kind": "family",
+   "label": "Romaniote Jews",
+   "names": [
+    {
+     "t": "רומניוטים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Greece and the lands of the eastern Mediterranean",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "A full alphabetical acrostic version of the Barukh shèAmar prayer, part of the uniquely complex old Romaniote-rite Psuqei d-Zimra liturgy for Shabbat as found in as found in the 1523 Venice printing of the Maḥzor Romaniote.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "In the town of Trikala some people describe their community as Romaniote, and others as Sephardi.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2265699, revision 2554680362",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2265699&oldid=2554680362"
+    },
+    {
+     "id": "source/article-6a9704866ad8",
+     "loc": "p. 10"
+    },
+    {
+     "id": "source/opensiddur-68587",
+     "line": "texts/opensiddur/68587.json",
+     "loc": "the text of the page",
+     "url": "https://opensiddur.org/?p=68587"
+    }
+   ]
+  },
+  {
+   "id": "tradition/beta-israel",
+   "file": "wikidata/entities/part-00001.jsonl.gz",
+   "kind": "family",
+   "label": "Beta Israel",
+   "names": [
+    {
+     "t": "ביתא ישראל",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "ቤተ እስራኤል",
+     "lang": "am",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Ethiopia; the greater part of them moved to Israel by 1991",
+   "x": {
+    "s": {
+     "desc": 2
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "Sharon Shalom, whose grandfather was Abba Djan Mengesha, writes that in Ethiopia the days before Yom Kippur were called \"Days of Joy\".",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "\"Meṣḥafe Se‘atāt\" means a \"Book of Hours\" (i.e., a horologion).",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/gondar",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "lived_in",
+     "place/addis-ababa",
+     {
+      "s": 5
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q202812, revision 2586364739",
+     "url": "https://www.wikidata.org/w/index.php?title=Q202812&oldid=2586364739"
+    },
+    {
+     "id": "source/article-fd6ee018b1fe",
+     "loc": "pp. 1–4"
+    },
+    {
+     "id": "source/article-2403caf4fe67",
+     "loc": "p. 2"
+    },
+    {
+     "id": "source/opensiddur-69791",
+     "line": "texts/opensiddur/69791.json",
+     "loc": "the text of the page",
+     "url": "https://opensiddur.org/?p=69791"
+    },
+    {
+     "id": "source/article-5070b66e6da3",
+     "loc": "p. 6 and p. 8"
+    },
+    {
+     "id": "source/article-5070b66e6da3",
+     "loc": "p. 6"
+    }
+   ]
+  },
+  {
+   "id": "tradition/cochin-jews",
+   "file": "wikidata/entities/part-00005.jsonl.gz",
+   "kind": "family",
+   "label": "Cochin Jews",
+   "names": [
+    {
+     "t": "יהדות קוצ'ין",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of the coast of Malabar in the south-west of India",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "An otherwise unknown person, Joseph Rabban by name, who is recognizable as a Babylonian by reason of this title, arrived in the year 4250 of the Jewish era (490), with many Jewish families, on the rich and busy coast of Malabar; he must accordingly have started on his journey before this date, and therefore have emigrated under Firuz.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "It is the only major Jewish community to speak a Dravidian language.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/kochi",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "lived_in",
+     "place/kodungallur",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1105126, revision 2546796016",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1105126&oldid=2546796016"
+    },
+    {
+     "id": "source/gutenberg-43057",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 18961 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43057"
+    },
+    {
+     "id": "source/opensiddur-30274",
+     "line": "texts/opensiddur/30274.json",
+     "loc": "the text of the page",
+     "url": "https://opensiddur.org/?p=30274"
+    },
+    {
+     "id": "source/gutenberg-43057",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 18977 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43057"
+    }
+   ]
+  },
+  {
+   "id": "tradition/bene-israel",
+   "file": "wikidata/entities/part-00004.jsonl.gz",
+   "kind": "family",
+   "label": "Bene Israel",
+   "names": [
+    {
+     "t": "בני ישראל",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "The largest of three groups of Jews in India, at home in the Konkan in Maharashtra",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "For centuries they had little contact with other Jews. They keep Shila San, a day for the souls of the ancestors, after Yom Kippur.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/mumbai",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q817287, revision 2546792769",
+     "url": "https://www.wikidata.org/w/index.php?title=Q817287&oldid=2546792769"
+    },
+    {
+     "id": "source/article-ca5966a47fbb",
+     "loc": "pp. 8–9"
+    },
+    {
+     "id": "source/article-ca5966a47fbb",
+     "loc": "p. 8"
+    }
+   ]
+  },
+  {
+   "id": "tradition/baghdadi-jews",
+   "file": "wikidata/entities/part-00005.jsonl.gz",
+   "kind": "family",
+   "label": "Baghdadi Jews",
+   "names": [
+    {
+     "t": "יהדות בגדאד",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews from Iraq who settled in Bombay and Calcutta from the late eighteenth century",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "grew_from",
+     "tradition/iraqi-jews",
+     {
+      "s": 1,
+      "basis": "evidence"
+     }
+    ],
+    [
+     "lived_in",
+     "place/mumbai",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/kolkata",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1112405, revision 2552975940",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1112405&oldid=2552975940"
+    },
+    {
+     "id": "source/article-ca5966a47fbb",
+     "loc": "p. 8"
+    }
+   ]
+  },
+  {
+   "id": "tradition/kaifeng-jews",
+   "file": "wikidata/entities/part-00009.jsonl.gz",
+   "kind": "family",
+   "label": "Kaifeng Jews",
+   "names": [
+    {
+     "t": "יהדות קאיפנג",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of the Chinese city of Kaifeng, whose synagogue stood from 1163 to 1841",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "Scholars do not agree on when and by which road they came. Four inscribed stones, of 1489, 1512, 1663 and 1679, are the main texts about them.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/kaifeng",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2167231, revision 2580406764",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2167231&oldid=2580406764"
+    },
+    {
+     "id": "source/article-4de1d449cb44",
+     "loc": "pp. 2–3"
+    },
+    {
+     "id": "source/article-23d943d0836b",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/article-4de1d449cb44",
+     "loc": "p. 2, after Paper 2012"
+    }
+   ]
+  },
+  {
+   "id": "tradition/karaite-judaism",
+   "file": "wikidata/entities/part-00001.jsonl.gz",
+   "kind": "movement",
+   "label": "Karaite Judaism",
+   "names": [
+    {
+     "t": "יהדות קראית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews who take the Hebrew Bible as their authority, and do not hold the Oral Law of the rabbis to be binding",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "the proper way of determining the beginning of the months (and consequently the dates of the feasts), which the Rabbanites fixed by calculation of the conjunctions, while the Karaites depended on observation of the visible new moon.",
+     "s": 4
+    },
+    {
+     "k": "found",
+     "t": "The Karaite Jews of America, in Daly City in California, print a Passover Haggadah of their own.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "The Religious Council of Universal Karaite Judaism, in Ramla in Israel, gives out a calendar for each year, with the days of the new moon and the festivals.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/trakai",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "lived_in",
+     "place/feodosiya",
+     {
+      "s": 6
+     }
+    ],
+    [
+     "lived_in",
+     "place/damascus",
+     {
+      "s": 7
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q208398, revision 2578803331",
+     "url": "https://www.wikidata.org/w/index.php?title=Q208398&oldid=2578803331"
+    },
+    {
+     "id": "source/article-6e7ea79abd10",
+     "loc": "p. 2"
+    },
+    {
+     "id": "source/karaite-haggadah-2014",
+     "loc": "the page \"About This Edition\""
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "the title page in English"
+    },
+    {
+     "id": "source/gutenberg-31960",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1269 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/31960"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1713 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 941 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 48; line 1662 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    }
+   ]
+  },
+  {
+   "id": "tradition/crimean-karaites",
+   "file": "wikidata/entities/part-00004.jsonl.gz",
+   "kind": "family",
+   "label": "Karaites of Crimea and Lithuania",
+   "names": [
+    {
+     "t": "קראי מזרח אירופה",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Karaite communities of Eastern Europe, whose language, Karaim, belongs to the Turkic family",
+   "x": {
+    "s": {
+     "desc": 2
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "One study says that their ancestors were Jews who took up the Karaite form of Judaism, and that the communities of Lithuania came from Crimea.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Some national leaders of the Karaites of Crimea hold that theirs is an independent religion, based on the Bible.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/karaite-judaism",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/feodosiya",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "lived_in",
+     "place/trakai",
+     {
+      "s": 5
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q720982, revision 2573172451",
+     "url": "https://www.wikidata.org/w/index.php?title=Q720982&oldid=2573172451"
+    },
+    {
+     "id": "source/article-a42434cd99e4",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/article-6e7ea79abd10",
+     "loc": "p. 2"
+    },
+    {
+     "id": "source/article-04f202975e3a",
+     "loc": "p. 2"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 941 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1713 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    }
+   ]
+  },
+  {
+   "id": "tradition/samaritans",
+   "file": "wikidata/entities/part-00001.jsonl.gz",
+   "kind": "family",
+   "label": "Samaritans",
+   "names": [
+    {
+     "t": "שומרונים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A community that takes its origin from ancient Israel, and has its centre on Mount Gerizim by Nablus",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "They explain their name by a Hebrew word for \"keepers\": the keepers of the Law. A study of 2020 counts about 810 people, in Holon and on Mount Gerizim.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "the Jews saying that, according to the laws of Moses, the temple was to be built at Jerusalem; and the Samaritans saying that it was to be built at Gerizzim.",
+     "s": 3
+    },
+    {
+     "k": "found",
+     "t": "The State of Israel counts them as Jews and has given them the right to return since 1950. A rabbinic decree of 1985 ruled that they are not Jews by Jewish law.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Their scripture is the Samaritan Pentateuch, in Samaritan Hebrew.",
+     "s": 4
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/judaism",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/nablus",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "lived_in",
+     "place/damascus",
+     {
+      "s": 5
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q182651, revision 2588788574",
+     "url": "https://www.wikidata.org/w/index.php?title=Q182651&oldid=2588788574"
+    },
+    {
+     "id": "source/article-161ccfe02d71",
+     "loc": "pp. 1–2"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 32; line 1313 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-2848",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 30146 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    },
+    {
+     "id": "source/article-8dd1f969f6f3",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "p. 48; line 1662 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14981"
+    }
+   ]
+  },
+  {
+   "id": "tradition/orthodox-judaism",
+   "file": "wikidata/entities/part-00000.jsonl.gz",
+   "kind": "movement",
+   "label": "Orthodox Judaism",
+   "names": [
+    {
+     "t": "יהדות אורתודוקסית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews who hold the written Torah and the Oral Law of the rabbis to be binding",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "view",
+     "by": "person/kaufmann-kohler",
+     "t": "Orthodox Judaism, then, accepted as a fundamental doctrine the view that both the Mosaic Law and its Rabbinical interpretation were given by God to Moses on Mt. Sinai",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "The want of an orthodox book, dealing with the preparation of economical dishes, has been keenly felt by us during the last few years, and it is this that has led us to think our little handbook may be of service.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q80970, revision 2586363527",
+     "url": "https://www.wikidata.org/w/index.php?title=Q80970&oldid=2586363527"
+    },
+    {
+     "id": "source/gutenberg-32722",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1459 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/32722"
+    },
+    {
+     "id": "source/gutenberg-54045",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 119 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/54045"
+    }
+   ]
+  },
+  {
+   "id": "tradition/modern-orthodox-judaism",
+   "file": "wikidata/entities/part-00008.jsonl.gz",
+   "kind": "movement",
+   "label": "Modern Orthodox Judaism",
+   "names": [
+    {
+     "t": "יהדות אורתודוקסית מודרנית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Orthodox Jews who keep Jewish law and take part in modern, secular learning",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "rel": [
+    [
+     "part_of",
+     "tradition/orthodox-judaism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1771622, revision 2498386965",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1771622&oldid=2498386965"
+    },
+    {
+     "id": "source/article-e8f1ffbdef4e",
+     "loc": "p. 3"
+    }
+   ]
+  },
+  {
+   "id": "tradition/haredi-judaism",
+   "file": "wikidata/entities/part-00001.jsonl.gz",
+   "kind": "movement",
+   "label": "Haredi Judaism",
+   "names": [
+    {
+     "t": "היהדות החרדית",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "חרדים",
+     "lang": "yi",
+     "s": 0
+    }
+   ],
+   "desc": "Orthodox Jews who keep the commandments strictly",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "A study names three main groups in Israel: Lithuanians, Hasidim and Sephardim.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "Many historians see its beginning in the nineteenth century, as an answer to the Jewish Enlightenment and to Reform. This study argues that its ways are older.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/orthodox-judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q212912, revision 2578811685",
+     "url": "https://www.wikidata.org/w/index.php?title=Q212912&oldid=2578811685"
+    },
+    {
+     "id": "source/article-53c3a78a45ea",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/article-5b7462feede9",
+     "loc": "p. 3"
+    }
+   ]
+  },
+  {
+   "id": "tradition/religious-zionism",
+   "file": "wikidata/entities/part-00006.jsonl.gz",
+   "kind": "movement",
+   "label": "Religious Zionism",
+   "names": [
+    {
+     "t": "ציונות דתית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Orthodox Jews for whom Zionism is a central part of Judaism",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "The “Mizrachi” of America comprises one hundred and three associate-societies and twenty-four synagogues.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/orthodox-judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1577041, revision 2556292449",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1577041&oldid=2556292449"
+    },
+    {
+     "id": "source/gutenberg-70865",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 3401 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/70865"
+    }
+   ]
+  },
+  {
+   "id": "tradition/musar-movement",
+   "file": "wikidata/entities/part-00008.jsonl.gz",
+   "kind": "movement",
+   "label": "Musar movement",
+   "names": [
+    {
+     "t": "תנועת המוסר",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A movement of the nineteenth century among Orthodox Jews of Lithuania, founded by Israel Salanter",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "rel": [
+    [
+     "part_of",
+     "tradition/orthodox-judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/lithuanian-jews",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1955480, revision 2498501435",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1955480&oldid=2498501435"
+    }
+   ]
+  },
+  {
+   "id": "tradition/hasidism",
+   "file": "wikidata/entities/part-00001.jsonl.gz",
+   "kind": "movement",
+   "label": "Hasidism",
+   "names": [
+    {
+     "t": "תנועת החסידות",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "חסידות",
+     "lang": "yi",
+     "s": 0
+    }
+   ],
+   "desc": "A movement that began in Podolia in the eighteenth century with Israel Baal Shem Tov",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/baal-shem-tov",
+     "t": "It is necessary for man constantly to bear in mind that God is with him always and everywhere; that He is, so to speak, the finest kind of matter, which is poured out everywhere; that He is the master of all that happens in the Universe.... Let man realize that when he looks at things material he beholds in reality the Divine Countenance, which is present everywhere.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Its groups are led by families of teachers. The memory of the fathers of the family is one of its foundations.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/baal-shem-tov",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/medzhybizh",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q171201, revision 2578777146",
+     "url": "https://www.wikidata.org/w/index.php?title=Q171201&oldid=2578777146"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 6864 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    },
+    {
+     "id": "source/article-07b4102b385b",
+     "loc": "p. 2"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 6850 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    }
+   ]
+  },
+  {
+   "id": "tradition/chabad",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "movement",
+   "label": "Chabad-Lubavitch",
+   "desc": "A Hasidic movement that goes back to Shneur Zalman, and had its seat in Ladi and Lubavitch",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "In White Russia the sceptre lay in the hands of the Shneorsohn dynasty, the successors of the \"Old Rabbi,\" Shneor Zalman, the progenitor of the Northern Hasidim. The son of the \"Old Rabbi,\" Baer, nicknamed \"the Middle Rabbi\" (1813-1828), and the latter's son-in-law Mendel Lubavicher (1828-1866) succeeded one another on the hasidic \"throne\" during this period, with a change in their place of residence. Under Rabbi Zalman the townlets of Lozno and Ladi served as \"capitals\"; under his successors, they were Ladi and Lubavichi.",
+     "s": 0
+    },
+    {
+     "k": "found",
+     "t": "Menachem Mendel Schneerson, its seventh Rebbe, led it from 1950.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/hasidism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-15729",
+     "loc": "line 3577 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15729"
+    },
+    {
+     "id": "source/article-a7a3cb3a8bac",
+     "loc": "p. 2"
+    }
+   ]
+  },
+  {
+   "id": "tradition/breslov",
+   "file": "wikidata/entities/part-00010.jsonl.gz",
+   "kind": "movement",
+   "label": "Breslov Hasidism",
+   "names": [
+    {
+     "t": "חסידות ברסלב",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "ברסלב",
+     "lang": "yi",
+     "s": 0
+    }
+   ],
+   "desc": "The Hasidim of Nahman of Bratzlav, who died in Uman",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "Down to this day his grave serves as a place of pilgrimage for the \"Bratzlav Hasidim.\"",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "In his tale of the clever man and the simple man, Nahman praises a simple life of trust.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/hasidism",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/uman",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2915139, revision 2498804361",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2915139&oldid=2498804361"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11669 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    },
+    {
+     "id": "source/article-d74578f83d21",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/gutenberg-15729",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 3745 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15729"
+    }
+   ]
+  },
+  {
+   "id": "tradition/satmar",
+   "file": "wikidata/entities/part-00011.jsonl.gz",
+   "kind": "movement",
+   "label": "Satmar",
+   "names": [
+    {
+     "t": "חסידות סאטמר",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "סאטמאר",
+     "lang": "yi",
+     "s": 0
+    }
+   ],
+   "desc": "The Hasidic community of Rabbi Yoel Teitelbaum, named after Satu Mare in Romania",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "He came to America on 27 September 1946 and built the community anew there.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/hasidism",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/new-york-city",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q3490215, revision 2498971005",
+     "url": "https://www.wikidata.org/w/index.php?title=Q3490215&oldid=2498971005"
+    },
+    {
+     "id": "source/article-aa0d59f0eba7",
+     "loc": "pp. 2–5"
+    }
+   ]
+  },
+  {
+   "id": "tradition/mitnagdim",
+   "file": "wikidata/entities/part-00004.jsonl.gz",
+   "kind": "movement",
+   "label": "Mitnagdim",
+   "names": [
+    {
+     "t": "מתנגדים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Rabbis and communities of Lithuania and White Russia who opposed Hasidism",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "The rabbis of Lithuania, assembling in 1781 at the fair of Zelva, in the Government of Grodno, issued appeals to all Jewish communities, demanding the severest possible penalties for \"the dishonorable followers of Besht, the destroyer of Israel.\" All orthodox Jews were called upon to ostracize the Hasidim socially, to regard them as infidels, to shun all contact and avoid intermarriage with them, and to refrain from burying their dead. The opponents of the Hasidim called themselves Mithnagdim, \"Protestants,\"",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/hasidism",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/vilnius",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q742796, revision 2497649151",
+     "url": "https://www.wikidata.org/w/index.php?title=Q742796&oldid=2497649151"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 7197 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    },
+    {
+     "id": "source/gutenberg-15729",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 4095 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15729"
+    }
+   ]
+  },
+  {
+   "id": "tradition/reform-judaism",
+   "file": "wikidata/entities/part-00005.jsonl.gz",
+   "kind": "movement",
+   "label": "Reform and Progressive Judaism",
+   "names": [
+    {
+     "t": "יהדות רפורמית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A movement that holds that Judaism grows and changes with time",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "view",
+     "by": "person/kaufmann-kohler",
+     "t": "For in my opinion the Jewish religion has never been static, fixed for all time by an ecclesiastical authority, but has ever been and still is the result of a dynamic process of growth and development.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "It is one of the largest streams of Judaism today, above all in North America. A study of 2025 describes how its rabbis in Israel open ceremonies to people with disabilities.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/hamburg",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1133485, revision 2585851865",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1133485&oldid=2585851865"
+    },
+    {
+     "id": "source/gutenberg-32722",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 209 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/32722"
+    },
+    {
+     "id": "source/article-3589c152858c",
+     "loc": "p. 3"
+    },
+    {
+     "id": "source/gutenberg-45085",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 17537 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/45085"
+    }
+   ]
+  },
+  {
+   "id": "tradition/conservative-judaism",
+   "file": "wikidata/entities/part-00001.jsonl.gz",
+   "kind": "movement",
+   "label": "Conservative and Masorti Judaism",
+   "names": [
+    {
+     "t": "יהדות קונסרבטיבית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A movement that keeps Jewish law and lets it answer to its time",
+   "x": {
+    "s": {
+     "desc": 2
+    }
+   },
+   "said": [
+    {
+     "k": "view",
+     "by": "person/solomon-schechter",
+     "t": "It is not the mere revealed Bible that is of first importance to the Jew, but the Bible as it repeats itself in history, in other words, as it is interpreted by Tradition.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The name \"Masorti\" is a Hebrew word for \"traditional\". The movement reached Argentina in the late 1950s.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/buenos-aires",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q205644, revision 2578778761",
+     "url": "https://www.wikidata.org/w/index.php?title=Q205644&oldid=2578778761"
+    },
+    {
+     "id": "source/gutenberg-48890",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 319 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/48890"
+    },
+    {
+     "id": "source/article-d494dc6028a0",
+     "loc": "pp. 2–5"
+    },
+    {
+     "id": "source/article-c94c0a19a337",
+     "loc": "pp. 1–2"
+    }
+   ]
+  },
+  {
+   "id": "tradition/reconstructionist-judaism",
+   "file": "wikidata/entities/part-00002.jsonl.gz",
+   "kind": "movement",
+   "label": "Reconstructionist Judaism",
+   "names": [
+    {
+     "t": "יהדות רקונסטרוקטיבית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A movement that goes back to Mordecai Kaplan",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "view",
+     "by": "person/mordecai-kaplan",
+     "t": "Jews must know not so much what Judaism meant twenty centuries ago, nor even a century ago, but what it is to mean to us of today.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q339284, revision 2586354929",
+     "url": "https://www.wikidata.org/w/index.php?title=Q339284&oldid=2586354929"
+    },
+    {
+     "id": "source/gutenberg-22300",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 12182 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/22300"
+    }
+   ]
+  },
+  {
+   "id": "tradition/jewish-renewal",
+   "file": "wikidata/entities/part-00000.jsonl.gz",
+   "kind": "movement",
+   "label": "Jewish Renewal",
+   "names": [
+    {
+     "t": "התנועה להתחדשות יהודית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A movement that uses the Kabbala, Hasidic teaching, music and meditation",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "Rabbi Zalman Schachter-Shalomi founded it in the early 1970s.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Groups in Israel take ideas from the North American movement.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q27712, revision 2529422860",
+     "url": "https://www.wikidata.org/w/index.php?title=Q27712&oldid=2529422860"
+    },
+    {
+     "id": "source/article-50dd4d33a2fe",
+     "loc": "p. 9"
+    },
+    {
+     "id": "source/article-fb923214b259",
+     "loc": "pp. 8–10"
+    }
+   ]
+  },
+  {
+   "id": "tradition/humanistic-judaism",
+   "file": "wikidata/entities/part-00004.jsonl.gz",
+   "kind": "movement",
+   "label": "Humanistic Judaism",
+   "names": [
+    {
+     "t": "יהדות חילונית-הומניסטית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A movement of the 1960s that offers a Jewish life without belief in God",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q951353, revision 2532175187",
+     "url": "https://www.wikidata.org/w/index.php?title=Q951353&oldid=2532175187"
+    }
+   ]
+  },
+  {
+   "id": "tradition/secular-jews",
+   "file": "wikidata/entities/part-00014.jsonl.gz",
+   "kind": "family",
+   "label": "Secular Jews",
+   "names": [
+    {
+     "t": "חילוניות יהודית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews who do not live by religious law, or do not believe",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "Nine secular Jews in Queensland told a researcher that they join in religious events of the community, though religion has little place at home.",
+     "s": 1
+    },
+    {
+     "k": "view",
+     "by": "person/ahad-haam",
+     "t": "“In Palestine,” I wrote, “we can and should found for ourselves a spiritual centre of our nationality.”",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q6190131, revision 2547949077",
+     "url": "https://www.wikidata.org/w/index.php?title=Q6190131&oldid=2547949077"
+    },
+    {
+     "id": "source/article-6c873dea6116",
+     "loc": "pp. 1–2"
+    },
+    {
+     "id": "source/gutenberg-67667",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 4077 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/67667"
+    }
+   ]
+  },
+  {
+   "id": "tradition/abayudaya",
+   "file": "wikidata/entities/part-00002.jsonl.gz",
+   "kind": "family",
+   "label": "Abayudaya",
+   "names": [
+    {
+     "t": "אבאיודאיה",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A community of the Baganda who practise Judaism",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q305721, revision 2558345417",
+     "url": "https://www.wikidata.org/w/index.php?title=Q305721&oldid=2558345417"
+    }
+   ]
+  },
+  {
+   "id": "tradition/igbo-jews",
+   "file": "wikidata/entities/part-00004.jsonl.gz",
+   "kind": "family",
+   "label": "Igbo Jews",
+   "names": [
+    {
+     "t": "יהודי האיגבו",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Igbo of Nigeria who say that they are of Jewish ancestry and practise Judaism",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "In 2006 two institutions of the United States, one of them a synagogue of Black Jews, paid for a journey to meet their communities.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/judaism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q729287, revision 2546791952",
+     "url": "https://www.wikidata.org/w/index.php?title=Q729287&oldid=2546791952"
+    },
+    {
+     "id": "source/article-fa0552092db1",
+     "loc": "p. 12"
+    },
+    {
+     "id": "source/article-bf10fee2622b",
+     "loc": "pp. 3–9"
+    }
+   ]
+  },
+  {
+   "id": "tradition/lemba",
+   "file": "wikidata/entities/part-00001.jsonl.gz",
+   "kind": "family",
+   "label": "Lemba",
+   "names": [
+    {
+     "t": "למבה",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A people of Zimbabwe and South Africa",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "Studies with the titles \"Y chromosomes traveling south\" and \"The Lemba: A Lost Tribe of Israel in Southern Africa?\" ask where they come from. The museum has not read them.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/judaism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q167577, revision 2549954982",
+     "url": "https://www.wikidata.org/w/index.php?title=Q167577&oldid=2549954982"
+    },
+    {
+     "id": "source/article-0e285d8624d1",
+     "loc": "p. 12"
+    },
+    {
+     "id": "source/article-bf10fee2622b",
+     "loc": "p. 13"
+    }
+   ]
+  },
+  {
+   "id": "tradition/bnei-menashe",
+   "file": "wikidata/entities/part-00010.jsonl.gz",
+   "kind": "family",
+   "label": "Bnei Menashe",
+   "names": [
+    {
+     "t": "בני מנשה",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A group of Jews from India",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2914516, revision 2550163098",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2914516&oldid=2550163098"
+    }
+   ]
+  },
+  {
+   "id": "tradition/african-hebrew-israelites",
+   "file": "wikidata/entities/part-00009.jsonl.gz",
+   "kind": "family",
+   "label": "African Hebrew Israelites of Jerusalem",
+   "desc": "A community of African Americans who have lived in Israel since 1969, with their centre in Dimona",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "They say that they descend from the Israelites of the Bible. They do not call themselves followers of modern Judaism.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "The government of Israel did not accept this, and at first refused them the right of return.",
+     "s": 3
+    },
+    {
+     "k": "found",
+     "t": "A study of 2019 counts about 3,000 people.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/judaism",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "part_of",
+     "tradition/black-hebrew-israelites",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2390424, revision 2576672388",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2390424&oldid=2576672388"
+    },
+    {
+     "id": "source/article-869e7fadf9cb",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/article-ddb65c5744b9",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/article-fa0552092db1",
+     "loc": "p. 10"
+    }
+   ]
+  },
+  {
+   "id": "tradition/black-hebrew-israelites",
+   "file": "wikidata/entities/part-00009.jsonl.gz",
+   "kind": "movement",
+   "label": "Hebrew Israelites",
+   "desc": "Groups of African Americans who say that they are the Israelites of the Bible",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "found",
+     "t": "Such groups have existed since the end of the nineteenth century at the latest. A study says that other Jews do not accept most of them as Jews.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Some congregations of Black Jews have rabbis of their own and work together with other Jews.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/judaism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2415143, revision 2584299307",
+     "url": "https://www.wikidata.org/w/index.php?title=Q2415143&oldid=2584299307"
+    },
+    {
+     "id": "source/article-869e7fadf9cb",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/article-fa0552092db1",
+     "loc": "pp. 10–12"
+    }
+   ]
+  },
+  {
+   "id": "tradition/pharisees",
+   "file": "wikidata/entities/part-00000.jsonl.gz",
+   "kind": "movement",
+   "label": "Pharisees",
+   "names": [
+    {
+     "t": "פרושים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A group of Jews in the time of the Second Temple that handed on customs beside the laws of Moses",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "by": "person/flavius-josephus",
+     "t": "the Pharisees have delivered to the people a great many observances by succession from their fathers, which are not written in the laws of Moses;",
+     "s": 1
+    },
+    {
+     "k": "witness",
+     "by": "person/flavius-josephus",
+     "t": "being now nineteen years old, and began to conduct myself according to the rules of the sect of the Pharisees,",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q26403, revision 2588700806",
+     "url": "https://www.wikidata.org/w/index.php?title=Q26403&oldid=2588700806"
+    },
+    {
+     "id": "source/gutenberg-2848",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 31314 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    },
+    {
+     "id": "source/gutenberg-2846",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 102 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/2846"
+    }
+   ]
+  },
+  {
+   "id": "tradition/sadducees",
+   "file": "wikidata/entities/part-00001.jsonl.gz",
+   "kind": "movement",
+   "label": "Sadducees",
+   "names": [
+    {
+     "t": "צדוקים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A group of Jews in the time of the Second Temple that held only to the written law",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "by": "person/flavius-josephus",
+     "t": "the Sadducees reject them, and say that we are to esteem those observances to be obligatory which are in the written word, but are not to observe what are derived from the tradition of our forefathers.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q182682, revision 2588788690",
+     "url": "https://www.wikidata.org/w/index.php?title=Q182682&oldid=2588788690"
+    },
+    {
+     "id": "source/gutenberg-2848",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 31316 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ]
+  },
+  {
+   "id": "tradition/essenes",
+   "file": "wikidata/entities/part-00001.jsonl.gz",
+   "kind": "movement",
+   "label": "Essenes",
+   "names": [
+    {
+     "t": "איסיים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A group of Jews in the time of the Second Temple, known from the books of Josephus",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "by": "person/flavius-josephus",
+     "t": "The doctrine of the Essens is this: That all things are best ascribed to God. They teach the immortality of souls, and esteem that the rewards of righteousness are to be earnestly striven for;",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q189204, revision 2582089934",
+     "url": "https://www.wikidata.org/w/index.php?title=Q189204&oldid=2582089934"
+    },
+    {
+     "id": "source/gutenberg-2848",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 42677 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ]
+  },
+  {
+   "id": "tradition/therapeutae",
+   "file": "wikidata/entities/part-00002.jsonl.gz",
+   "kind": "movement",
+   "label": "Therapeutae",
+   "names": [
+    {
+     "t": "תרפויטים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A community near Alexandria that Philo described",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "The community of Therapeutae, according to Philo’s description, was settled upon a low hill overlooking Lake Mareotis, not far from Alexandria.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/alexandria",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q383820, revision 2585293634",
+     "url": "https://www.wikidata.org/w/index.php?title=Q383820&oldid=2585293634"
+    },
+    {
+     "id": "source/gutenberg-70401",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 519 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/70401"
+    }
+   ]
+  },
+  {
+   "id": "tradition/damascus-covenant",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "movement",
+   "label": "The community of the Damascus covenant",
+   "desc": "A Jewish community known from a book that was found in Cairo in 1896",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "Among the Hebrew manuscripts recovered in 1896 from the Genizah of an old synagogue at Fostat, near Cairo, and now in the Cambridge University Library, England,",
+     "s": 0
+    },
+    {
+     "k": "record",
+     "t": "they who dug it are the captivity of Israel who went forth from the land of Judah and sojourned in the land of Damascus,",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/judaism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-31960",
+     "loc": "line 63 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/31960"
+    },
+    {
+     "id": "source/gutenberg-31960",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 158 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/31960"
+    }
+   ]
+  },
+  {
+   "id": "tradition/jews-of-elephantine",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "family",
+   "label": "The Jews of Elephantine",
+   "desc": "A garrison with a temple of its own on an island in the Nile, in the fifth century BCE",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "Recently a fortunate accident has disclosed, at the upper cataract of the Nile, a garrison community of Jews, of which the records, known as the Assuan and Elephantine papyri, have opened up quite new vistas in Jewish history.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/egyptian-jews",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/elephantine",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-58245",
+     "loc": "line 1463 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/58245"
+    },
+    {
+     "id": "source/gutenberg-56444",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 408 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/56444"
+    }
+   ]
+  },
+  {
+   "id": "tradition/hellenistic-jews-of-alexandria",
+   "file": "wikidata/entities/part-00006.jsonl.gz",
+   "kind": "family",
+   "label": "Hellenistic Jews of Alexandria",
+   "names": [
+    {
+     "t": "יהדות הלניסטית",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Jews of Alexandria who lived in the Greek language",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "Under Alexander, many Judæans had settled in that city, and, as this far-seeing hero had given equal rights of Macedonian citizenship to all comers, the first Judæan colony in Alexandria enjoyed perfect equality with the other inhabitants, and led a peaceful existence in the new land.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/egyptian-jews",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/alexandria",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1602777, revision 2526565625",
+     "url": "https://www.wikidata.org/w/index.php?title=Q1602777&oldid=2526565625"
+    },
+    {
+     "id": "source/gutenberg-43056",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 13140 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43056"
+    }
+   ]
+  },
+  {
+   "id": "tradition/jews-of-himyar",
+   "file": "wikidata/entities/part-00002.jsonl.gz",
+   "kind": "family",
+   "label": "Jews of Himyar",
+   "desc": "Jews, and kings who took up Judaism, in the south of Arabia before Islam",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "Especially memorable, however, in the history of the Arabs is the conversion to Judaism of a powerful king of Yemen.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/yemenite-jews",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q289577, revision 2576098428",
+     "url": "https://www.wikidata.org/w/index.php?title=Q289577&oldid=2576098428"
+    },
+    {
+     "id": "source/gutenberg-43337",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 2167 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    }
+   ]
+  },
+  {
+   "id": "tradition/khazars",
+   "file": "wikidata/entities/part-00001.jsonl.gz",
+   "kind": "family",
+   "label": "Khazars",
+   "names": [
+    {
+     "t": "כוזרים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "A Turkic people of the early Middle Ages; whether they took up Judaism is disputed",
+   "x": {
+    "s": {
+     "desc": 2
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "The conversion of the Khazars to Judaism, which took place about 740, is described circumstantially in the traditions preserved among the Jews and in the accounts of the medieval Arabic travelers:",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Samuel Kohn, a rabbi in Hungary in the nineteenth century, linked the origin of Hungarian Jews to them. A scholar of his time doubted that they ever took up Judaism.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "A study of 2026 keeps the history of the Karaites of Eastern Europe apart from theories that derive them from the Khazars.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/judaism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q173282, revision 2585036144",
+     "url": "https://www.wikidata.org/w/index.php?title=Q173282&oldid=2585036144"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 555 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    },
+    {
+     "id": "source/article-515d6b501a15",
+     "loc": "pp. 1–4"
+    },
+    {
+     "id": "source/article-6e7ea79abd10",
+     "loc": "p. 2"
+    }
+   ]
+  },
+  {
+   "id": "tradition/sabbatians",
+   "file": "wikidata/entities/part-00002.jsonl.gz",
+   "kind": "movement",
+   "label": "Sabbatians",
+   "names": [
+    {
+     "t": "שבתאות",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Followers of Sabbatai Zevi, who called himself the Messiah in the seventeenth century",
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "comes Sabatai Sevi to Smyrna, the City of his Nativity, infinitely desir'd there by the common Iewes; but by the Chochams, or Doctors of their Law, who gave little or no credence to what he pretended, was ill receiv'd,",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/judaism",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/izmir",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q269348, revision 2588839617",
+     "url": "https://www.wikidata.org/w/index.php?title=Q269348&oldid=2588839617"
+    },
+    {
+     "id": "source/gutenberg-38327",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 740 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/38327"
+    }
+   ]
+  },
+  {
+   "id": "tradition/frankists",
+   "file": "wikidata/entities/part-00014.jsonl.gz",
+   "kind": "movement",
+   "label": "Frankists",
+   "names": [
+    {
+     "t": "פרנקיזם",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Followers of Jacob Frank in Poland in the eighteenth century",
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "In 1759 the Frankists were busily engaged in negotiations with the highest representatives of the Polish Church concerning their proposed conversion to Christianity.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "grew_from",
+     "tradition/sabbatians",
+     {
+      "s": 1,
+      "basis": "evidence"
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q5491116, revision 2550006723",
+     "url": "https://www.wikidata.org/w/index.php?title=Q5491116&oldid=2550006723"
+    },
+    {
+     "id": "source/gutenberg-41547",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 6597 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    }
+   ]
+  },
+  {
+   "id": "group/jewish-refugees-in-shanghai",
+   "kind": "community",
+   "label": "Jewish refugees in Shanghai",
+   "desc": "Jews from Harbin and from Europe who fled to Shanghai in the Second World War",
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 1
+    }
+   },
+   "tie": "They found a refuge in China when they had to leave their homes.",
+   "said": [
+    {
+     "k": "found",
+     "t": "A study says that they settled in, although language and culture were strange to them, and that they helped the city to grow.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "lived_in",
+     "place/shanghai",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-23d943d0836b",
+     "loc": "p. 1"
+    },
+    {
+     "id": "source/article-8529def0bcc5",
+     "loc": "p. 8"
+    }
+   ]
+  },
+  {
+   "id": "group/jewish-labour-bund",
+   "file": "wikidata/entities/part-00003.jsonl.gz",
+   "kind": "political-party",
+   "label": "The Jewish Labour Bund",
+   "names": [
+    {
+     "t": "הבונד",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "בונד",
+     "lang": "yi",
+     "s": 0
+    }
+   ],
+   "desc": "A league of Jewish workers in Lithuania, Poland and Russia, formed in 1897",
+   "x": {
+    "s": {
+     "desc": 1,
+     "tie": 2
+    }
+   },
+   "tie": "It asked for public rights for the language that the Jews spoke.",
+   "said": [
+    {
+     "k": "record",
+     "t": "The first secret convention of the \"League\" took place in Vilna in the month of September, just one month after the first Zionist Congress at Basle.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "the convention of the \"Bund,\" held in 1905, adopted a resolution, demanding \"national-cultural autonomy\" in the domain of popular education as well as public rights for the language spoken by the Jews.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "founded_in",
+     "place/vilnius",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "tradition/secular-jews",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q647460, revision 2567935825",
+     "url": "https://www.wikidata.org/w/index.php?title=Q647460&oldid=2567935825"
+    },
+    {
+     "id": "source/gutenberg-47212",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1595 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/47212"
+    },
+    {
+     "id": "source/gutenberg-47212",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 1624 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/47212"
+    }
+   ]
+  },
+  {
+   "id": "person/menasseh-ben-israel",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Menasseh ben Israel",
+   "desc": "A rabbi of Amsterdam",
+   "tie": "He asked Cromwell to let Jews live in England again.",
+   "start": {
+    "y": 1604
+   },
+   "end": {
+    "y": 1657
+   },
+   "rel": [
+    [
+     "member_of",
+     "tradition/spanish-and-portuguese-jews"
+    ],
+    [
+     "lived_in",
+     "place/amsterdam"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-62562",
+     "loc": "the title and the introduction",
+     "url": "https://www.gutenberg.org/ebooks/62562"
+    }
+   ]
+  },
+  {
+   "id": "person/mary-antin",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Mary Antin",
+   "desc": "A writer from Polotzk who moved to the United States",
+   "tie": "Her book tells of her childhood in the Pale of Settlement.",
+   "start": {
+    "y": 1881
+   },
+   "end": {
+    "y": 1949
+   },
+   "rel": [
+    [
+     "member_of",
+     "tradition/lithuanian-jews"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-20885",
+     "loc": "the title and chapter I",
+     "url": "https://www.gutenberg.org/ebooks/20885"
+    }
+   ]
+  },
+  {
+   "id": "person/michael-friedlander",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Michael Friedländer",
+   "desc": "A teacher who wrote a handbook of the Jewish religion",
+   "tie": "His book explains the religion to other Jews.",
+   "start": {
+    "y": 1833
+   },
+   "end": {
+    "y": 1910
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/judaism"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-73092",
+     "loc": "the title and the preface",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ]
+  },
+  {
+   "id": "person/kaufmann-kohler",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Kaufmann Kohler",
+   "desc": "President of the Hebrew Union College in Cincinnati and a teacher of Reform Judaism",
+   "tie": "He wrote a theology for Reform Judaism.",
+   "start": {
+    "y": 1843
+   },
+   "end": {
+    "y": 1926
+   },
+   "rel": [
+    [
+     "member_of",
+     "tradition/reform-judaism"
+    ],
+    [
+     "worked_in",
+     "place/cincinnati"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-32722",
+     "loc": "the title and the preface",
+     "url": "https://www.gutenberg.org/ebooks/32722"
+    }
+   ]
+  },
+  {
+   "id": "person/solomon-schechter",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Solomon Schechter",
+   "desc": "A scholar who wrote on the history of Judaism",
+   "tie": "He described the view of the historical school in Judaism.",
+   "start": {
+    "y": 1847
+   },
+   "end": {
+    "y": 1915
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/conservative-judaism"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-48890",
+     "loc": "the title and the introduction",
+     "url": "https://www.gutenberg.org/ebooks/48890"
+    }
+   ]
+  },
+  {
+   "id": "person/ahad-haam",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Ahad Ha’am",
+   "desc": "A Hebrew essayist who wrote on the Jewish nation and its culture",
+   "tie": "He asked for a spiritual centre of the Jewish nation in Palestine.",
+   "start": {
+    "y": 1856
+   },
+   "end": {
+    "y": 1927
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/secular-jews"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-67667",
+     "loc": "the title and the introduction",
+     "url": "https://www.gutenberg.org/ebooks/67667"
+    }
+   ]
+  },
+  {
+   "id": "person/flavius-josephus",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Flavius Josephus",
+   "desc": "A historian from Judaea who wrote in the first century",
+   "tie": "His books describe the Pharisees, the Sadducees and the Essenes.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/pharisees"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-2846",
+     "loc": "the title and section 2",
+     "url": "https://www.gutenberg.org/ebooks/2846"
+    }
+   ]
+  },
+  {
+   "id": "person/mordecai-kaplan",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Mordecai M. Kaplan",
+   "desc": "A professor of the Jewish Theological Seminary",
+   "tie": "He asked what Judaism is to mean to the Jews of today.",
+   "rel": [
+    [
+     "founder_of",
+     "tradition/reconstructionist-judaism"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-22300",
+     "loc": "his essay in the first volume",
+     "url": "https://www.gutenberg.org/ebooks/22300"
+    }
+   ]
+  },
+  {
+   "id": "person/baal-shem-tov",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Israel Baal Shem Tov",
+   "desc": "A healer and teacher from Podolia, born about 1700",
+   "tie": "Hasidism goes back to him and his followers.",
+   "rel": [
+    [
+     "founder_of",
+     "tradition/hasidism"
+    ],
+    [
+     "lived_in",
+     "place/medzhybizh"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-41547",
+     "loc": "chapter \"The Rise of Hasidism and Israel Baal-Shem-Tob\"",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    }
+   ]
+  },
+  {
+   "id": "person/isaac-pinto",
+   "unfiled": "Only the name of the author and the year of the prayer were taken from the page of the Open Siddur Project.",
+   "kind": "person",
+   "label": "Isaac Pinto",
+   "desc": "A translator of prayers in the British colonies of America",
+   "tie": "He put the prayers for the Sabbath and the High Holy Days into English in 1766.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/spanish-and-portuguese-jews"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/opensiddur-33113",
+     "loc": "the head of the page"
+    }
+   ]
+  },
+  {
+   "id": "person/lilian-montagu",
+   "unfiled": "Only the name of the author and the year of the prayer were taken from the page of the Open Siddur Project.",
+   "kind": "person",
+   "label": "Lilian Helen Montagu",
+   "desc": "A writer of prayers",
+   "tie": "Her prayers for Jewish working girls were printed in 1895.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/judaism"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/opensiddur-50717",
+     "loc": "the head of the page"
+    }
+   ]
+  }
+ ]
+}
