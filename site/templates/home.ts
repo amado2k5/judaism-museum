@@ -16,7 +16,7 @@ export function home(ctx: Ctx): { title: string; main: Raw } {
   const cell = (k: string, r: R | undefined): Raw | '' => {
     if (!r) return '';
     const x = recordView(store, r);
-    return h`<li>${x.pictures.lead ? figure(store, x.pictures.lead, { of: r, sizes: '20rem' }) : ''}<p class="k">${k}</p><h3><a href="${r.url}">${r.label}</a></h3>${forms(x)}<p>${x.desc || x.kept || x.kind}</p></li>`;
+    return h`<li>${x.pictures.lead ? figure(store, x.pictures.lead, { of: r, sizes: '20rem' }) : ''}<p class="k">${k}</p><h3><a href="${r.url}">${r.label}</a></h3>${forms({ forms: x.forms.map((n) => ({ ...n, note: undefined })) })}<p>${x.desc || x.kept || x.kind}</p></li>`;
   };
   const main = h`<section class="band mid first"><p class="kick">This week</p><h1>The week, the month, the year</h1>
 <p class="lede">This museum is ordered by time. Without a script the week above names its seven days; with one it shows the Hebrew date of each.</p></section>
