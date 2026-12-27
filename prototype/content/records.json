@@ -1,0 +1,484 @@
+{
+ "about": "For prototypes only. Labels come from Wikidata, where anyone can edit; sentences come from Wikipedia. Both are leads: the museum's own records rest on better sources.",
+ "wikidata_licence": "CC0",
+ "records": [
+  {
+   "kind": "community",
+   "wikidata": "Q202812",
+   "wikidata_revision": 2586364739,
+   "name_en": "Beta Israel",
+   "names_own": {
+    "am": "ቤተ እስራኤል",
+    "he": "ביתא ישראל"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "The Beta Israel, or Ethiopian Jews, are a Jewish group originating in the Amhara and Tigray regions of northern Ethiopia, where they historically inhabited more than 500 small villages. […]",
+    "source": "English Wikipedia, Beta Israel, revision 1392752392",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392752392",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "Israel",
+    "Ethiopia",
+    "United States"
+   ]
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q208398",
+   "wikidata_revision": 2578803331,
+   "name_en": "Karaite Judaism",
+   "names_own": {
+    "he": "יהדות קראית"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "[…] Karaites (קראים, qaraʾīm) believe that all of the divine commandments which were handed down to Moses by God were recorded in the written Torah without any additional Oral Torah or explanation.",
+    "source": "English Wikipedia, Karaite Judaism, revision 1393218779",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1393218779",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [],
+   "warning": "Rabbinic authorities and Karaites disagree about standing and marriage: self-description first, then who disagrees."
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q1105126",
+   "wikidata_revision": 2546796016,
+   "name_en": "Cochin Jews",
+   "names_own": {
+    "ml": "കേരളത്തിലെ യഹൂദർ",
+    "he": "יהדות קוצ'ין"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Cochin Jews (also known as Malabar Jews or Kochinim from Hebrew: יְהוּדֵֽי־קוֹצִֽ׳ין, romanized: Yehudey Kochin) are one of the oldest groups of Jews in India, with roots that are claimed to date back to the time of King Solomon. The Cochin Jews settled in the Kingdom of Cochin in South India, now part of the present-day state of Kerala.",
+    "source": "English Wikipedia, Cochin Jews, revision 1390362135",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390362135",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [],
+   "warning": "The date of arrival is a tradition of the community, not a proven date."
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q2265699",
+   "wikidata_revision": 2554680362,
+   "name_en": "Romaniote Jews",
+   "names_own": {
+    "el": "Ρωμανιώτες",
+    "he": "רומניוטים"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "The Romaniote Jews or the Romaniotes (Greek: Ῥωμανιῶτες, Rhōmaniôtes; Hebrew: רומניוטים, romanized: Romanyotim) are a Greek-speaking ethnic Jewish community. They are one of the oldest Jewish communities in existence and the oldest Jewish community in Europe.",
+    "source": "English Wikipedia, Romaniote Jews, revision 1393324541",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1393324541",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "Greece",
+    "Turkey",
+    "Israel",
+    "United States"
+   ]
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q628490",
+   "wikidata_revision": 2563216666,
+   "name_en": "Mountain Jews",
+   "names_own": {
+    "he": "יהודי ההרים",
+    "ru": "горские евреи",
+    "az": "Dağ yəhudiləri"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Mountain Jews are the Mizrahi Jewish subgroup of the eastern and northern Caucasus, mainly Azerbaijan, and various republics in the Russian Federation: Chechnya, Ingushetia, Dagestan, North Ossetia–Alania, Karachay-Cherkessia, and Kabardino-Balkaria […]. Mountain Jews took shape as a community after Qajar Iran ceded the areas in which they lived to the Russian Empire as part of the Treaty of Gulistan of 1813.",
+    "source": "English Wikipedia, Mountain Jews, revision 1390259634",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390259634",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "Armenia",
+    "Azerbaijan",
+    "Israel",
+    "Russia",
+    "Germany",
+    "Austria",
+    "United States",
+    "Canada"
+   ],
+   "warning": "Wikidata's English description of this group is doubtful and is left out."
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q657993",
+   "wikidata_revision": 2569081804,
+   "name_en": "Yemenite Jews",
+   "names_own": {
+    "he": "יהדות תימן",
+    "ar": "يهود اليمن"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Yemenite Jews, also known as Yemeni Jews or Temanim (Hebrew: יְהוּדִי תֵּימָן, romanized: Yehudei Teman; Arabic: اليهود اليمنيون, romanized: al-yahūd al-yamaniyyūn), are a Jewish diaspora group who live or once lived in Yemen and their descendants who maintain their customs. After several waves of persecution, the vast majority of Yemenite Jews emigrated to Israel in Operation Magic Carpet between June 1949 and September 1950.",
+    "source": "English Wikipedia, Yemenite Jews, revision 1391189707",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1391189707",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "Israel"
+   ]
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q76993",
+   "wikidata_revision": 2569203265,
+   "name_en": "Glikl bas Judah Leib",
+   "names_own": {
+    "yi": "גליקל",
+    "de": "Glikl bas Judah Leib"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Glückel of Hameln (Yiddish: גליקל בת ר׳ יהודה לייב האַמיל Glikl bas Reb Yehude Leyb Hamil; also spelled Glückel, Glüeckel, Glickl Hamel or Glikl of Hamelin; also known as Glikl bas Judah Leib) (c. 1646 – September 19, 1724) was a German Jewish businesswoman and diarist. Written in her native tongue of Western Yiddish over the course of thirty years, her memoirs were originally intended to be an ethical will for her children and future descendants.",
+    "source": "English Wikipedia, Glückel of Hameln, revision 1378275462",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378275462",
+    "licence": "CC BY-SA 4.0"
+   },
+   "born": [
+    {
+     "value": {
+      "time": "+1646-01-01T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "BnF authorities",
+      "Open Library",
+      "Library of Congress Authorities"
+     ]
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1724-09-19T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": [
+      "BnF authorities"
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "value": "Hamburg",
+     "stated_in": [
+      "Integrated Authority File"
+     ]
+    }
+   ],
+   "place_of_death": [
+    {
+     "value": "Metz",
+     "stated_in": [
+      "Integrated Authority File"
+     ]
+    }
+   ],
+   "occupation": [
+    {
+     "value": "autobiographer",
+     "stated_in": []
+    },
+    {
+     "value": "diarist",
+     "stated_in": []
+    },
+    {
+     "value": "writer",
+     "stated_in": []
+    },
+    {
+     "value": "businessperson",
+     "stated_in": []
+    },
+    {
+     "value": "merchant",
+     "stated_in": [
+      "Integrated Authority File"
+     ]
+    },
+    {
+     "value": "entrepreneur",
+     "stated_in": []
+    }
+   ]
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q298184",
+   "wikidata_revision": 2578761594,
+   "name_en": "Gracia Mendes Nasi",
+   "names_own": {
+    "pt": "Gracia Mendes",
+    "he": "דונה גרציא",
+    "es": "Gracia Nasi"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Gracia Mendes Nasi (1510 – 1569) born Beatriz de Luna Miques, also known as Doña Gracia or La Señora \"The Lady\", was a Portuguese Sephardi Jewish philanthropist, businesswoman, and prominent member of the Mendes Benveniste family. She became one of the wealthiest and most influential women of Renaissance Europe.",
+    "source": "English Wikipedia, Gracia Mendes Nasi, revision 1393208585",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1393208585",
+    "licence": "CC BY-SA 4.0"
+   },
+   "born": [
+    {
+     "value": {
+      "time": "+1510-06-20T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": []
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1569-11-03T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": []
+    }
+   ],
+   "place_of_birth": [
+    {
+     "value": "Lisbon",
+     "stated_in": []
+    }
+   ],
+   "place_of_death": [
+    {
+     "value": "Istanbul",
+     "stated_in": [
+      "Biografisch Portaal"
+     ]
+    }
+   ],
+   "occupation": [
+    {
+     "value": "banker",
+     "stated_in": []
+    },
+    {
+     "value": "diplomat",
+     "stated_in": []
+    },
+    {
+     "value": "printer",
+     "stated_in": []
+    },
+    {
+     "value": "businessperson",
+     "stated_in": [
+      "Integrated Authority File"
+     ]
+    }
+   ],
+   "warning": "Wikipedia's sentence calls her 'Portuguese'; she lived under two names and in several lands."
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q107020051",
+   "wikidata_revision": 2568742158,
+   "name_en": "Gershom Soncino",
+   "names_own": {
+    "he": "גרשום בן משה שונצינו",
+    "it": "Gershom Soncino"
+   },
+   "names_missing": [],
+   "born": [
+    {
+     "value": {
+      "time": "+1460-01-01T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "https://opac.bibliothecaterraesanctae.org/cgi-bin/koha/opac-authoritiesdetail.pl?marc=1&authid=19954",
+      "Censimento nazionale delle edizioni italiane del XVI secolo"
+     ]
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1534-01-01T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "https://opac.bibliothecaterraesanctae.org/cgi-bin/koha/opac-authoritiesdetail.pl?marc=1&authid=19954",
+      "Censimento nazionale delle edizioni italiane del XVI secolo"
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "value": "Soncino",
+     "stated_in": [
+      "Censimento nazionale delle edizioni italiane del XVI secolo"
+     ]
+    }
+   ],
+   "place_of_death": [
+    {
+     "value": "Constantinople",
+     "stated_in": [
+      "Censimento nazionale delle edizioni italiane del XVI secolo"
+     ]
+    }
+   ],
+   "occupation": [
+    {
+     "value": "book printer",
+     "stated_in": [
+      "Catalog of the German National Library"
+     ]
+    },
+    {
+     "value": "printer",
+     "stated_in": [
+      "Catalog of the German National Library"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q318820",
+   "wikidata_revision": 2587714902,
+   "name_en": "Benjamin of Tudela",
+   "names_own": {
+    "he": "בנימין מטודלה",
+    "es": "Benjamín de Tudela"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Benjamin of Tudela (1130 – 1175), also known as Benjamin ben Jonah, was a medieval Tudelano Jewish traveler who visited Europe, Asia, and Africa in the twelfth century. His vivid descriptions of western Asia preceded those of Marco Polo by a hundred years.",
+    "source": "English Wikipedia, Benjamin of Tudela, revision 1392021410",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392021410",
+    "licence": "CC BY-SA 4.0"
+   },
+   "born": [
+    {
+     "value": {
+      "time": "+1130-00-00T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "datos.bne.es"
+     ]
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1174-00-00T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "Integrated Authority File",
+      "NUKAT",
+      "AlKindi",
+      "Royal Academy of History"
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "value": "Tudela",
+     "stated_in": [
+      "La Vanguardia",
+      "https://www.lavanguardia.com/historiayvida/edad-media/20200630/482013608705/benjamin-tudela-marco-polo-judio-libro-viajes-constantinopla-bagdad.html",
+      "Great Norwegian Encyclopedia"
+     ]
+    }
+   ],
+   "place_of_death": [
+    {
+     "value": "Kingdom of Pamplona",
+     "stated_in": [
+      "Chronicle of San Juan de la Peña"
+     ]
+    }
+   ],
+   "occupation": [
+    {
+     "value": "explorer",
+     "stated_in": []
+    },
+    {
+     "value": "traveler",
+     "stated_in": [
+      "Czech National Authority Database",
+      "Integrated Authority File"
+     ]
+    },
+    {
+     "value": "merchant",
+     "stated_in": []
+    },
+    {
+     "value": "writer",
+     "stated_in": []
+    }
+   ]
+  },
+  {
+   "kind": "festival",
+   "wikidata": "Q182242",
+   "wikidata_revision": 2587459857,
+   "name_en": "Sukkot",
+   "names_own": {
+    "he": "סוכות",
+    "yi": "סוכות",
+    "ar": "عيد العرش"
+   },
+   "names_missing": [
+    "lad"
+   ],
+   "statement": {
+    "text": "Sukkot, also known as the Feast of Tabernacles or Feast of Booths, is a Torah-commanded Jewish holiday celebrated for seven days, beginning on the 15th day of the month of Tishrei. It is one of the Three Pilgrimage Festivals on which Israelites were commanded to make a pilgrimage to the Temple in Jerusalem.",
+    "source": "English Wikipedia, Sukkot, revision 1383645755",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383645755",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": []
+  },
+  {
+   "kind": "place",
+   "wikidata": "Q188336",
+   "wikidata_revision": 2582801668,
+   "name_en": "Safed",
+   "names_own": {
+    "he": "צפת",
+    "ar": "صفد"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Safed ( SAH-fed; Arabic: صَفَد, romanized: Ṣafad), also known as Tzfat and officially as Zefat (Hebrew: צְפַת, romanized: Ṣəp̄aṯ), is a city in the Northern District of Israel. Located at an elevation of up to 937 m (3,074 ft), Safed is the highest city in the Galilee and in Israel.",
+    "source": "English Wikipedia, Safed, revision 1392686422",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392686422",
+    "licence": "CC BY-SA 4.0"
+   },
+   "coordinates": {
+    "lat": 32.965833333333,
+    "lon": 35.498333333333,
+    "precision": 0.00027777777777778,
+    "stated_in": [],
+    "licence": "CC0 (Wikidata)"
+   }
+  }
+ ]
+}

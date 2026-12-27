@@ -1,0 +1,792 @@
+[
+ {
+  "page": "/",
+  "what": "the name and the limits of this week’s Torah reading, and which communities read it this week",
+  "why": "we have no table of the weekly readings yet"
+ },
+ {
+  "page": "/",
+  "what": "the next festival, the days until it, and its date in the Hebrew calendar",
+  "why": "we have no table of the festivals yet, and the calendar arithmetic is not tested"
+ },
+ {
+  "page": "/about/method/",
+  "what": "a prayer in its own words",
+  "why": "this one is only an example"
+ },
+ {
+  "page": "/about/method/",
+  "what": "readers from the communities, who check the pages about them",
+  "why": "nobody has been asked yet"
+ },
+ {
+  "page": "/about/method/",
+  "what": "sound: chant, song and speech",
+  "why": "none has been listened to and checked for these pages"
+ },
+ {
+  "page": "/about/the-name/",
+  "what": "the answer of a rabbi, and of a Karaite teacher",
+  "why": "nobody has been asked yet"
+ },
+ {
+  "page": "/about/the-name/",
+  "what": "what Karaite teachers say on erasing and on putting away",
+  "why": "no Karaite source on this was found"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the other days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "the days of this month",
+  "why": "we have no source for them yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "why a month is added, and who made the rule",
+  "why": "we have no Jewish source on this yet"
+ },
+ {
+  "page": "/calendar/",
+  "what": "a Karaite calendar for this year",
+  "why": "we have no source for it yet"
+ },
+ {
+  "page": "/calendar/sukkot/",
+  "what": "its name in Ladino",
+  "why": "Wikidata has none"
+ },
+ {
+  "page": "/calendar/sukkot/",
+  "what": "the verses of the Torah on this festival, with their numbers",
+  "why": "we do not have these verses yet"
+ },
+ {
+  "page": "/calendar/sukkot/",
+  "what": "the verses in Hebrew, with a named translation",
+  "why": "we have only two passages of the Torah so far"
+ },
+ {
+  "page": "/calendar/sukkot/",
+  "what": "how communities keep the festival, each in its own words",
+  "why": "we have no source from any community yet"
+ },
+ {
+  "page": "/calendar/sukkot/",
+  "what": "whether every community counts the same number of days",
+  "why": "we have no source from any community yet"
+ },
+ {
+  "page": "/calendar/sukkot/",
+  "what": "what children, women and men do in these days, at home and in the synagogue",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/calendar/sukkot/",
+  "what": "its songs and readings, with sound",
+  "why": "we have no recording yet"
+ },
+ {
+  "page": "/calendar/sukkot/",
+  "what": "its dates in the civil calendar",
+  "why": "the calendar arithmetic is not compared with a printed calendar yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "a step through the centuries: which places were centres, and when",
+  "why": "our sources give no dates of Jewish life in these places"
+ },
+ {
+  "page": "/centres/",
+  "what": "centres in Ethiopia, Yemen, India, Central Asia, northern and eastern Europe, North Africa and the Americas",
+  "why": "we have no points for them yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "its name in Hebrew letters",
+  "why": "our source has none"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "its name in Hebrew letters",
+  "why": "our source has none"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "its name in Hebrew letters",
+  "why": "our source has none"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "its name in Hebrew letters",
+  "why": "our source has none"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "its name in Hebrew letters",
+  "why": "our source has none"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "its name in Hebrew letters",
+  "why": "our source has none"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "its name in Hebrew letters",
+  "why": "our source has none"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "its name in Hebrew letters",
+  "why": "our source has none"
+ },
+ {
+  "page": "/centres/",
+  "what": "Jewish life here, and in which centuries",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/",
+  "what": "Sura in Babylonia",
+  "why": "our gazetteer of ancient places does not have it, so it has no mark"
+ },
+ {
+  "page": "/centres/safed/",
+  "what": "questions about the town today, with the voices of all sides",
+  "why": "we have no sources yet; this museum will not settle them in half a sentence"
+ },
+ {
+  "page": "/centres/safed/",
+  "what": "when and why Safed became a centre of Jewish life",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/safed/",
+  "what": "the teachers, printers, poets and households of Safed, women among them",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/centres/safed/",
+  "what": "the other communities of the town, and what became of them",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/communities/",
+  "what": "the tradition as the community tells it",
+  "why": "we have no source from inside the community yet"
+ },
+ {
+  "page": "/communities/",
+  "what": "the name Juhuro in the letters they write it in",
+  "why": "we have no source from inside the community yet"
+ },
+ {
+  "page": "/communities/",
+  "what": "the many other communities and movements, each with its own names and its own words",
+  "why": "six stand here to show the pattern; a community that is missing is not less a community"
+ },
+ {
+  "page": "/communities/beta-israel/",
+  "what": "a teacher or an elder of Beta Israel, by name",
+  "why": "we have no source from inside the community yet"
+ },
+ {
+  "page": "/communities/beta-israel/",
+  "what": "how Beta Israel tell their own beginning, and what they hold",
+  "why": "we have no source from inside the community yet"
+ },
+ {
+  "page": "/communities/beta-israel/",
+  "what": "Beta Israel on these years, in their own words",
+  "why": "we have no testimony yet"
+ },
+ {
+  "page": "/communities/beta-israel/",
+  "what": "what the rabbinate asks today",
+  "why": "the report is from 1985, and we have no newer source yet"
+ },
+ {
+  "page": "/communities/beta-israel/",
+  "what": "the Orit, their scripture in Ge’ez",
+  "why": "we have no edition yet"
+ },
+ {
+  "page": "/communities/beta-israel/",
+  "what": "the kessim, and prayer in the community",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/communities/beta-israel/",
+  "what": "the days that the community keeps in its year",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/communities/beta-israel/",
+  "what": "life before and after the migrations, told by women, men and children who lived it",
+  "why": "we have no testimony yet"
+ },
+ {
+  "page": "/communities/beta-israel/",
+  "what": "names that outsiders used, explained as history",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/communities/karaites/",
+  "what": "the Karaites of Egypt and Israel, and the Karaim of Crimea and Lithuania, each in their own description",
+  "why": "we have no source from them yet"
+ },
+ {
+  "page": "/communities/karaites/",
+  "what": "where the community lives today",
+  "why": "Wikidata names no country"
+ },
+ {
+  "page": "/communities/karaites/",
+  "what": "rabbinic authorities, each by name, place and year",
+  "why": "we have no ruling yet"
+ },
+ {
+  "page": "/communities/karaites/",
+  "what": "what they hold about the standing of Karaites, and about marriage with them",
+  "why": "we have no ruling yet"
+ },
+ {
+  "page": "/communities/karaites/",
+  "what": "Karaite teachers, each by name, place and year",
+  "why": "we have no source on this from them yet"
+ },
+ {
+  "page": "/communities/karaites/",
+  "what": "what they answer",
+  "why": "we have no source on this from them yet"
+ },
+ {
+  "page": "/communities/romaniotes/",
+  "what": "the community in its own words, in Greek and in Hebrew",
+  "why": "we have no source from inside it yet"
+ },
+ {
+  "page": "/communities/romaniotes/",
+  "what": "its prayer book and its melodies",
+  "why": "we have no edition and no recording yet"
+ },
+ {
+  "page": "/communities/romaniotes/",
+  "what": "Ioannina and other towns, and what happened to their people",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/glossary/",
+  "what": "what each word means, in plain English",
+  "why": "we have no word list with an open licence yet"
+ },
+ {
+  "page": "/month/",
+  "what": "why some months have 29 days and some 30",
+  "why": "we have no Jewish source on this yet"
+ },
+ {
+  "page": "/people/",
+  "what": "a sentence on his life",
+  "why": "our source has none"
+ },
+ {
+  "page": "/people/",
+  "what": "many more people: women and men, scholars and workers, from every community",
+  "why": "four stand here to show the pattern"
+ },
+ {
+  "page": "/people/gershom-soncino/",
+  "what": "the books he printed, with the town and the year of each",
+  "why": "we have no catalogue of his books yet"
+ },
+ {
+  "page": "/people/gershom-soncino/",
+  "what": "a page from one of his books",
+  "why": "no picture is chosen and checked yet"
+ },
+ {
+  "page": "/people/gershom-soncino/",
+  "what": "his own words",
+  "why": "we have none yet"
+ },
+ {
+  "page": "/people/gershom-soncino/",
+  "what": "his family, and how his life led from Soncino to Constantinople",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/people/glikl/",
+  "what": "a passage in her own Yiddish, with a named translation",
+  "why": "we have no edition of her memoirs yet"
+ },
+ {
+  "page": "/people/glikl/",
+  "what": "the calendar in which the day of her death is given",
+  "why": "our source does not say"
+ },
+ {
+  "page": "/people/glikl/",
+  "what": "her family, her trade and her journeys",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/people/glikl/",
+  "what": "the story of her manuscript, and where it is now",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/questions/",
+  "what": "blood libel: a lie that killed",
+  "why": "we do not have the sources yet"
+ },
+ {
+  "page": "/questions/",
+  "what": "the massacres of 1096",
+  "why": "we do not have the sources yet"
+ },
+ {
+  "page": "/questions/",
+  "what": "Zionism, Israel and Palestine: Jewish and Palestinian voices, each labelled, without a verdict",
+  "why": "we do not have the sources yet"
+ },
+ {
+  "page": "/questions/",
+  "what": "how Jews left Arab lands, and why",
+  "why": "we do not have the sources yet"
+ },
+ {
+  "page": "/questions/",
+  "what": "women, leadership and divorce",
+  "why": "we do not have the sources yet"
+ },
+ {
+  "page": "/questions/",
+  "what": "abuse in communities, and what commissions found",
+  "why": "we do not have the sources yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on birth, on descent through mother or father, and on conversion",
+  "why": "we have no document of the movement yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on birth, on descent through mother or father, and on conversion",
+  "why": "we have no document of the movement yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on birth, on descent through mother or father, and on conversion",
+  "why": "we have no document of the movement yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on birth, on descent through mother or father, and on conversion",
+  "why": "we have no document of the movement yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on birth, on descent through mother or father, and on conversion",
+  "why": "we have no document of the movement yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on birth, on descent through mother or father, and on conversion",
+  "why": "we have no document of the movement yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on birth, on descent through mother or father, and on conversion",
+  "why": "we have no document of the movement yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on birth, on descent through mother or father, and on conversion",
+  "why": "we have no document of the movement yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on who belongs, and on who may decide it",
+  "why": "we have no document of the community on this yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on who belongs, and on who may decide it",
+  "why": "we have no document of the community on this yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on who belongs, and on who may decide it",
+  "why": "we have no document of the community on this yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "its own words on who belongs, and on who may decide it",
+  "why": "we have no document of the community on this yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "what the authorities of Israel have decided about Karaites",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "people who were asked to prove that they belong, in their own words",
+  "why": "we have no testimony yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "people who converted, in their own words",
+  "why": "we have no testimony yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "what the laws of states have said",
+  "why": "we have no text of a law yet"
+ },
+ {
+  "page": "/questions/who-belongs/",
+  "what": "other groups that some doubt: how each sees itself, and who disagrees",
+  "why": "we have no sources yet"
+ },
+ {
+  "page": "/remembrance/the-holocaust/",
+  "what": "the number for this region from research today",
+  "why": "we have no source on it yet"
+ },
+ {
+  "page": "/remembrance/the-holocaust/",
+  "what": "the names of the murdered: women, men and children, and their lives before",
+  "why": "we have no list of names yet"
+ },
+ {
+  "page": "/remembrance/the-holocaust/",
+  "what": "survivors in their own words",
+  "why": "we have no testimony yet"
+ },
+ {
+  "page": "/remembrance/the-holocaust/",
+  "what": "Sephardi and North African victims, from Salonica to Tunisia",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/remembrance/the-holocaust/",
+  "what": "resistance and rescue",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/remembrance/the-holocaust/",
+  "what": "how many people were murdered, land by land",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/remembrance/the-holocaust/",
+  "what": "how communities remember, and on which days",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/remembrance/the-holocaust/",
+  "what": "a link to its page",
+  "why": "that museum has no public address yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/",
+  "what": "a page of its own",
+  "why": "it is not built yet"
+ },
+ {
+  "page": "/shared/jerusalem/",
+  "what": "the Tanakh on Jerusalem, verse by verse",
+  "why": "we do not have these verses yet"
+ },
+ {
+  "page": "/shared/jerusalem/",
+  "what": "the verses in Hebrew, with a named translation",
+  "why": "we have only two passages of the Torah so far"
+ },
+ {
+  "page": "/shared/jerusalem/",
+  "what": "teachers, prayer books and poets, each by name",
+  "why": "we have none yet"
+ },
+ {
+  "page": "/shared/jerusalem/",
+  "what": "what they teach about the city, and how it stands in prayer and in the year",
+  "why": "we have no such text yet"
+ },
+ {
+  "page": "/shared/jerusalem/",
+  "what": "archaeologists and historians, each by name",
+  "why": "we have no study yet"
+ },
+ {
+  "page": "/shared/jerusalem/",
+  "what": "what excavation has found, kept apart from what the texts tell",
+  "why": "we have no study yet"
+ },
+ {
+  "page": "/shared/jerusalem/",
+  "what": "a link to its page",
+  "why": "that museum has no public address yet"
+ },
+ {
+  "page": "/shared/jerusalem/",
+  "what": "one list of dates that all the museums share, in neutral words",
+  "why": "it is planned for all of them together and is not written yet"
+ },
+ {
+  "page": "/shared/jerusalem/",
+  "what": "the Jewish people who live and have lived in the city",
+  "why": "we have no source yet"
+ },
+ {
+  "page": "/shared/jerusalem/",
+  "what": "questions about the city today, with the voices of all sides",
+  "why": "we have no sources yet"
+ },
+ {
+  "page": "/texts/",
+  "what": "the Mishnah, the two Talmuds, the prayer book, the commentaries, and texts in Judeo-Arabic, Ladino and Yiddish",
+  "why": "we do not have them yet"
+ },
+ {
+  "page": "/texts/genesis-the-seven-days/",
+  "what": "the commentator, with place and years",
+  "why": "we have no commentary yet"
+ },
+ {
+  "page": "/texts/genesis-the-seven-days/",
+  "what": "the comment on this verse, in its own language and in a named translation",
+  "why": "the commentaries of Rashi, Ibn Ezra, Nahmanides and others are on our list, with their editions and licences still to be checked"
+ },
+ {
+  "page": "/texts/genesis-the-seven-days/",
+  "what": "what the single letters at the end of some Hebrew verses mean",
+  "why": "they are marks of the edition; we have no source that explains them yet"
+ },
+ {
+  "page": "/texts/genesis-the-seven-days/",
+  "what": "where the weekly reading that begins here ends",
+  "why": "we have no table of the weekly readings yet"
+ },
+ {
+  "page": "/things/",
+  "what": "the place",
+  "why": "the museum gives none"
+ },
+ {
+  "page": "/things/",
+  "what": "the earlier owners of the other objects, and how each object left them",
+  "why": "the open data of the museums gives none"
+ },
+ {
+  "page": "/things/",
+  "what": "objects from Morocco, Iran, Ethiopia and the Ottoman lands",
+  "why": "we found none in the open catalogues that we searched"
+ },
+ {
+  "page": "/things/hebrew-bible-castile/",
+  "what": "what the words around the borders say, and what the small writing is",
+  "why": "no reader of Hebrew has read them for this museum yet"
+ },
+ {
+  "page": "/things/hebrew-bible-castile/",
+  "what": "who owned this book from its making until 2018, and how it left each of them",
+  "why": "the museum’s open data has no such line; this is the question to put to the museum, and it has not been sent yet"
+ },
+ {
+  "page": "/things/hebrew-bible-castile/",
+  "what": "who wrote it, for whom, and who read from it",
+  "why": "the museum does not say"
+ },
+ {
+  "page": "/things/hebrew-bible-castile/",
+  "what": "why the museum says “before 1366”",
+  "why": "it gives no reason"
+ },
+ {
+  "page": "/week/haazinu/",
+  "what": "in which week of the year this portion is read, and how each community reads it",
+  "why": "we have no table of the weekly readings yet"
+ },
+ {
+  "page": "/week/haazinu/",
+  "what": "the layout of the song in a Torah scroll, with a source",
+  "why": "the rule is to be cited before it is shown"
+ },
+ {
+  "page": "/week/haazinu/",
+  "what": "this reading chanted, in the ways of several communities, each with the reader’s name, the place and the year",
+  "why": "we have no recording of a reading of this length yet"
+ }
+]

@@ -1,0 +1,256 @@
+{
+ "budget": {
+  "english_only_bytes": 68964,
+  "all_bytes": 325112,
+  "files": 11
+ },
+ "fonts": [
+  {
+   "file": "gelasio-latin.woff2",
+   "family": "Gelasio",
+   "source": "gelasio/Gelasio[wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020-007E",
+    "U+00A0-00FF",
+    "U+0131",
+    "U+0152-0153",
+    "U+02BB-02BC",
+    "U+02C6",
+    "U+02DA",
+    "U+02DC",
+    "U+2010-2015",
+    "U+2018-201E",
+    "U+2020-2022",
+    "U+2026",
+    "U+2030",
+    "U+2032-2033",
+    "U+2039-203A",
+    "U+2044",
+    "U+20AC",
+    "U+2122",
+    "U+2190-2193",
+    "U+2212",
+    "U+2215"
+   ],
+   "bytes": 34496,
+   "licence_file": "OFL-gelasio.txt"
+  },
+  {
+   "file": "gelasio-latin-ext.woff2",
+   "family": "Gelasio",
+   "source": "gelasio/Gelasio[wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0100-024F",
+    "U+0259",
+    "U+02B9-02BF",
+    "U+0300-036F",
+    "U+1E00-1EFF",
+    "U+2C60-2C7F",
+    "U+A720-A7FF"
+   ],
+   "bytes": 37308,
+   "licence_file": "OFL-gelasio.txt"
+  },
+  {
+   "file": "gelasio-italic-latin.woff2",
+   "family": "Gelasio",
+   "source": "gelasio/Gelasio-Italic[wght].ttf",
+   "style": "italic",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020-007E",
+    "U+00A0-00FF",
+    "U+0131",
+    "U+0152-0153",
+    "U+02BB-02BC",
+    "U+02C6",
+    "U+02DA",
+    "U+02DC",
+    "U+2010-2015",
+    "U+2018-201E",
+    "U+2020-2022",
+    "U+2026",
+    "U+2030",
+    "U+2032-2033",
+    "U+2039-203A",
+    "U+2044",
+    "U+20AC",
+    "U+2122",
+    "U+2190-2193",
+    "U+2212",
+    "U+2215"
+   ],
+   "bytes": 39584,
+   "licence_file": "OFL-gelasio.txt"
+  },
+  {
+   "file": "gelasio-italic-latin-ext.woff2",
+   "family": "Gelasio",
+   "source": "gelasio/Gelasio-Italic[wght].ttf",
+   "style": "italic",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0100-024F",
+    "U+0259",
+    "U+02B9-02BF",
+    "U+0300-036F",
+    "U+1E00-1EFF",
+    "U+2C60-2C7F",
+    "U+A720-A7FF"
+   ],
+   "bytes": 42236,
+   "licence_file": "OFL-gelasio.txt"
+  },
+  {
+   "file": "redditsans-latin.woff2",
+   "family": "Reddit Sans",
+   "source": "redditsans/RedditSans[wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020-007E",
+    "U+00A0-00FF",
+    "U+0131",
+    "U+0152-0153",
+    "U+02BB-02BC",
+    "U+02C6",
+    "U+02DA",
+    "U+02DC",
+    "U+2010-2015",
+    "U+2018-201E",
+    "U+2020-2022",
+    "U+2026",
+    "U+2030",
+    "U+2032-2033",
+    "U+2039-203A",
+    "U+2044",
+    "U+20AC",
+    "U+2122",
+    "U+2190-2193",
+    "U+2212",
+    "U+2215"
+   ],
+   "bytes": 34468,
+   "licence_file": "OFL-redditsans.txt"
+  },
+  {
+   "file": "redditsans-latin-ext.woff2",
+   "family": "Reddit Sans",
+   "source": "redditsans/RedditSans[wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0100-024F",
+    "U+0259",
+    "U+02B9-02BF",
+    "U+0300-036F",
+    "U+1E00-1EFF"
+   ],
+   "bytes": 31464,
+   "licence_file": "OFL-redditsans.txt"
+  },
+  {
+   "file": "redditsans-italic-latin.woff2",
+   "family": "Reddit Sans",
+   "source": "redditsans/RedditSans-Italic[wght].ttf",
+   "style": "italic",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020-007E",
+    "U+00A0-00FF",
+    "U+0131",
+    "U+0152-0153",
+    "U+02BB-02BC",
+    "U+02C6",
+    "U+02DA",
+    "U+02DC",
+    "U+2010-2015",
+    "U+2018-201E",
+    "U+2020-2022",
+    "U+2026",
+    "U+2030",
+    "U+2032-2033",
+    "U+2039-203A",
+    "U+2044",
+    "U+20AC",
+    "U+2122",
+    "U+2190-2193",
+    "U+2212",
+    "U+2215"
+   ],
+   "bytes": 36568,
+   "licence_file": "OFL-redditsans.txt"
+  },
+  {
+   "file": "redditsans-italic-latin-ext.woff2",
+   "family": "Reddit Sans",
+   "source": "redditsans/RedditSans-Italic[wght].ttf",
+   "style": "italic",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0100-024F",
+    "U+0259",
+    "U+02B9-02BF",
+    "U+0300-036F",
+    "U+1E00-1EFF"
+   ],
+   "bytes": 30040,
+   "licence_file": "OFL-redditsans.txt"
+  },
+  {
+   "file": "frankruhllibre.woff2",
+   "family": "Frank Ruhl Libre",
+   "source": "frankruhllibre/FrankRuhlLibre[wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0591-05F4",
+    "U+200C-200F",
+    "U+FB1D-FB4F"
+   ],
+   "bytes": 14132,
+   "licence_file": "OFL-frankruhllibre.txt"
+  },
+  {
+   "file": "notoserifhebrew.woff2",
+   "family": "Noto Serif Hebrew",
+   "source": "notoserifhebrew/NotoSerifHebrew[wdth,wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0591-05F4",
+    "U+FB1D-FB4F",
+    "U+200C-200F",
+    "U+25CC",
+    "U+2010-2011",
+    "U+0020",
+    "U+00A0"
+   ],
+   "bytes": 12200,
+   "licence_file": "OFL-notoserifhebrew.txt"
+  },
+  {
+   "file": "notorashihebrew.woff2",
+   "family": "Noto Rashi Hebrew",
+   "source": "notorashihebrew/NotoRashiHebrew[wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0591-05F4",
+    "U+200C-200F",
+    "U+25CC",
+    "U+FB1D-FB4F"
+   ],
+   "bytes": 12616,
+   "licence_file": "OFL-notorashihebrew.txt"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "lekef",
+  "file": "le-kef-ghriba.jpg",
+  "w": 1400,
+  "h": 973,
+  "title": "Ghriba du Kef",
+  "alt": "A blue room without people. A wooden reading platform stands in the middle. Glass lamps hang from the ceiling, cloths hang over an opening in the wall, and small dark bags hang in rows on the walls.",
+  "kept": null,
+  "by": "Camille56",
+  "licence": "CC BY-SA 4.0",
+  "source": "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Ghriba_du_Kef.jpg; list of religions-ground-work, sources/design-pictures.json",
+  "care": [],
+  "first_screen": "yes",
+  "looked_at": "religions-build and the page maker (500 px): an empty room, no person; a soft scan",
+  "original": "/Volumes/LaCie/judaism-museum-raw/images/design/le-kef-ghriba.jpg",
+  "change": "made smaller; the same licence applies",
+  "note": "The title is the one its maker gave it. It is a scan of a print, so it is a little soft."
+ },
+ {
+  "id": "opening",
+  "file": "hebrew-bible-spain-opening.jpg",
+  "w": 1400,
+  "h": 824,
+  "title": "Hebrew Bible, two facing pages",
+  "alt": "An open book with thick pages. On each of the two facing pages a block of very small writing stands inside a coloured border, and one line of larger Hebrew letters runs around the border.",
+  "kept": "The Metropolitan Museum of Art, 2018.59 (The Cloisters Collection, 2018)",
+  "by": "The Metropolitan Museum of Art, Open Access",
+  "licence": "CC0 1.0",
+  "source": "https://www.metmuseum.org/art/collection/search/773026; list of religions-ground-work, sources/design-pictures.json",
+  "care": [
+   "divine-name"
+  ],
+  "first_screen": "no",
+  "looked_at": "religions-build and the page maker (500 px): no figure; the words around the borders were not read",
+  "original": "/Volumes/LaCie/judaism-museum-raw/images/design/hebrew-bible-spain-opening.jpg",
+  "change": "made smaller"
+ },
+ {
+  "id": "song",
+  "file": "hebrew-bible-spain-song-in-columns.jpg",
+  "w": 1079,
+  "h": 1400,
+  "title": "Hebrew Bible, a song set in broken lines",
+  "alt": "One leaf of a book. Hebrew writing in brown ink stands in broken lines with gaps between the words, inside a frame of knots drawn in tiny writing.",
+  "kept": "The Metropolitan Museum of Art, 2018.59 (The Cloisters Collection, 2018)",
+  "by": "The Metropolitan Museum of Art, Open Access",
+  "licence": "CC0 1.0",
+  "source": "https://www.metmuseum.org/art/collection/search/773026; list of religions-ground-work, sources/design-pictures.json",
+  "care": [
+   "divine-name"
+  ],
+  "first_screen": "no",
+  "looked_at": "religions-build and the page maker (500 px): no figure; the divine name is written on the leaf",
+  "original": "/Volumes/LaCie/judaism-museum-raw/images/design/hebrew-bible-spain-song-in-columns.jpg",
+  "change": "made smaller"
+ }
+]
