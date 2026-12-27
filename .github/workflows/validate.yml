@@ -10,11 +10,11 @@ permissions:
   contents: read
 jobs:
   guard:
-    uses: amado2k5/religions-engine/.github/workflows/guard.yml@70c6d6bc8cc29d50f630e9b2c45289f0a57d6861
+    uses: amado2k5/religions-engine/.github/workflows/guard.yml@39cebf1dc597ccce291ebfe269ca5f5a14ce635c
     with:
       max_bytes: 2500000
       pictures: |
         site/static/apple-touch-icon.png
         site/static/share.jpg
   validate:
-    uses: amado2k5/religions-engine/.github/workflows/museum-validate.yml@70c6d6bc8cc29d50f630e9b2c45289f0a57d6861
+    uses: amado2k5/religions-engine/.github/workflows/museum-validate.yml@39cebf1dc597ccce291ebfe269ca5f5a14ce635c
