@@ -74,8 +74,9 @@ ${table('Sources', 'What this prototype took, and from where.', ['Source', 'What
     ['The Avalon Project', 'The judgment of the International Military Tribunal', ctx.content('nuremberg').licence],
   ].map(([a, b, c]) => html`<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`))}
 <p class="note">Wikipedia and Wikidata can be edited by anyone. They are a first step, not the ground of a museum.</p></section>
+<section class="band mid" aria-labelledby="h-write"><h2 id="h-write">Write to us</h2><p><a href="mailto:judaism@islam.museum">judaism@islam.museum</a></p></section>
 <section class="band mid" aria-labelledby="h-not"><h2 id="h-not">Not here yet</h2>
-<p>${ph('sound: chant, song and speech', 'none has been listened to and checked for these pages')}</p></section>`;
+<p>${ph('sound that someone has listened to and checked', 'until then the sounds library only says where recordings can be heard')}</p></section>`;
 
   const notFound = () => html`
 <section class="band mid"><h1>There is no page here</h1>
