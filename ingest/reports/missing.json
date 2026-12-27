@@ -34,21 +34,29 @@
    "no_licence": 0,
    "no_second_source": 1
   },
+  "person": {
+   "records": 1,
+   "no_date": 1,
+   "no_place": 1,
+   "no_picture": 1,
+   "no_licence": 0,
+   "no_second_source": 1
+  },
   "place": {
-   "records": 3,
-   "no_date": 3,
+   "records": 91,
+   "no_date": 91,
    "no_place": 0,
-   "no_picture": 3,
+   "no_picture": 91,
    "no_licence": 0,
    "no_second_source": 3
   },
   "source": {
-   "records": 7,
-   "no_date": 7,
-   "no_place": 7,
-   "no_picture": 7,
+   "records": 34,
+   "no_date": 34,
+   "no_place": 34,
+   "no_picture": 34,
    "no_licence": 0,
-   "no_second_source": 7
+   "no_second_source": 34
   },
   "tradition": {
    "records": 3,

@@ -527,82 +527,205 @@
   {
    "id": "axis/regions/the-land-of-israel-and-palestine",
    "under": "Regions",
-   "name": "the Land of Israel and Palestine"
+   "name": "the Land of Israel and Palestine",
+   "has": [
+    "place/jerusalem",
+    "place/hebron",
+    "place/tiberias",
+    "place/safed",
+    "place/jaffa",
+    "place/acre",
+    "place/nablus"
+   ]
   },
   {
    "id": "axis/regions/babylonia-iran-central-asia",
    "under": "Regions",
-   "name": "Babylonia, Iran, Central Asia"
+   "name": "Babylonia, Iran, Central Asia",
+   "has": [
+    "place/babylon",
+    "place/baghdad",
+    "place/mosul",
+    "place/hamadan",
+    "place/isfahan",
+    "place/shiraz",
+    "place/samarkand"
+   ]
   },
   {
    "id": "axis/regions/arabia-and-yemen",
    "under": "Regions",
-   "name": "Arabia and Yemen"
+   "name": "Arabia and Yemen",
+   "has": [
+    "place/khaybar",
+    "place/sanaa",
+    "place/aden"
+   ]
   },
   {
    "id": "axis/regions/egypt-and-north-africa",
    "under": "Regions",
-   "name": "Egypt and North Africa"
+   "name": "Egypt and North Africa",
+   "has": [
+    "place/elephantine",
+    "place/cairo",
+    "place/alexandria",
+    "place/kairouan",
+    "place/tunis",
+    "place/algiers",
+    "place/fes",
+    "place/essaouira"
+   ]
   },
   {
    "id": "axis/regions/ethiopia-and-sub-saharan-africa",
    "under": "Regions",
-   "name": "Ethiopia and sub-Saharan Africa"
+   "name": "Ethiopia and sub-Saharan Africa",
+   "has": [
+    "place/gondar",
+    "place/addis-ababa",
+    "place/johannesburg"
+   ]
   },
   {
    "id": "axis/regions/iberia",
    "under": "Regions",
-   "name": "Iberia"
+   "name": "Iberia",
+   "has": [
+    "place/toledo",
+    "place/cordoba",
+    "place/granada",
+    "place/barcelona",
+    "place/girona",
+    "place/lisbon"
+   ]
   },
   {
    "id": "axis/regions/italy-and-greece",
    "under": "Regions",
-   "name": "Italy and Greece"
+   "name": "Italy and Greece",
+   "has": [
+    "place/rome",
+    "place/palermo",
+    "place/venice",
+    "place/livorno",
+    "place/corfu",
+    "place/thebes",
+    "place/rhodes"
+   ]
   },
   {
    "id": "axis/regions/the-ottoman-lands-and-the-balkans",
    "under": "Regions",
-   "name": "the Ottoman lands and the Balkans"
+   "name": "the Ottoman lands and the Balkans",
+   "has": [
+    "place/istanbul",
+    "place/thessaloniki",
+    "place/izmir",
+    "place/edirne",
+    "place/aleppo",
+    "place/damascus"
+   ]
   },
   {
    "id": "axis/regions/france-germany-britain-the-low-countries",
    "under": "Regions",
-   "name": "France, Germany, Britain, the Low Countries"
+   "name": "France, Germany, Britain, the Low Countries",
+   "has": [
+    "place/narbonne",
+    "place/lunel",
+    "place/marseille",
+    "place/troyes",
+    "place/worms",
+    "place/mainz",
+    "place/speyer",
+    "place/cologne",
+    "place/hamburg",
+    "place/berlin",
+    "place/amsterdam",
+    "place/london"
+   ]
   },
   {
    "id": "axis/regions/eastern-europe",
    "under": "Regions",
-   "name": "Eastern Europe"
+   "name": "Eastern Europe",
+   "has": [
+    "place/krakow",
+    "place/vilnius",
+    "place/odesa",
+    "place/medzhybizh",
+    "place/uman",
+    "place/trakai",
+    "place/feodosiya"
+   ]
   },
   {
    "id": "axis/regions/the-caucasus",
    "under": "Regions",
-   "name": "the Caucasus"
+   "name": "the Caucasus",
+   "has": [
+    "place/qirmizi-qesebe",
+    "place/oguz",
+    "place/baku",
+    "place/nalchik",
+    "place/akhaltsikhe"
+   ]
   },
   {
    "id": "axis/regions/india",
    "under": "Regions",
-   "name": "India"
+   "name": "India",
+   "has": [
+    "place/kochi",
+    "place/kodungallur",
+    "place/mumbai",
+    "place/kolkata"
+   ]
   },
   {
    "id": "axis/regions/china",
    "under": "Regions",
-   "name": "China"
+   "name": "China",
+   "has": [
+    "place/kaifeng",
+    "place/harbin",
+    "place/shanghai"
+   ]
   },
   {
    "id": "axis/regions/north-america",
    "under": "Regions",
-   "name": "North America"
+   "name": "North America",
+   "has": [
+    "place/new-york-city",
+    "place/newport",
+    "place/charleston",
+    "place/cincinnati",
+    "place/montreal"
+   ]
   },
   {
    "id": "axis/regions/latin-america-and-the-caribbean",
    "under": "Regions",
-   "name": "Latin America and the Caribbean"
+   "name": "Latin America and the Caribbean",
+   "has": [
+    "place/recife",
+    "place/willemstad",
+    "place/paramaribo",
+    "place/kingston",
+    "place/buenos-aires"
+   ]
   },
   {
    "id": "axis/regions/australia-and-new-zealand",
    "under": "Regions",
-   "name": "Australia and New Zealand"
+   "name": "Australia and New Zealand",
+   "has": [
+    "place/sydney",
+    "place/melbourne",
+    "place/perth"
+   ]
   },
   {
    "id": "axis/texts/the-tanakh-torah-neviim-ketuvim-masorah-cantillation",
