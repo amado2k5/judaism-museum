@@ -1,7 +1,8 @@
 """Shared parts of the scripts that write the lists of ingest/selected/.
 
 Nothing is typed from memory: a quotation is cut out of a file of the harvest between two groups of words and is written
-letter for letter; line ends inside it become one space. A group of words that stands twice, or not at all, stops the script.
+letter for letter; line ends inside it become one space, and the marks of the text file that are not of the
+book's words go: the underscores around words in italics, and the numbers of notes. A group of words that stands twice, or not at all, stops the script.
 The harvest is read from the folder in MUSEUM_HARVEST_COPY (a copy on the Mac's own disk), else from the folders of museum.json.
 """
 import csv, gzip, hashlib, io, json, os, re, zipfile
@@ -68,6 +69,7 @@ def quote(number, begin, end):
     for m in re.finditer(r'\[(?:p\. ?|Pg ?|Page )(\d+)\]', text[:a]):
         page = m.group(1)
     line = text.count('\n', 0, a) + 1
+    words = re.sub(r'\s?\[\d+\]|(?<=[\w.,;:”"])\(\d+\)', '', words).replace('_', '')
     return words, (f'p. {page}; ' if page else '') + f'line {line} of the text file'
 
 

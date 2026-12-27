@@ -209,7 +209,10 @@
    "desc": "Schechter, S. (Solomon), 1847-1915. The text of Project Gutenberg, book 48890",
    "lic": "pd",
    "url": "https://www.gutenberg.org/ebooks/48890",
-   "publisher": "Project Gutenberg"
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/conservative-judaism"
+   ]
   },
   {
    "id": "source/gutenberg-57911",
@@ -308,6 +311,611 @@
    "lic": "cc-by",
    "url": "https://www.geonames.org/",
    "publisher": "GeoNames"
+  },
+  {
+   "id": "source/gutenberg-20885",
+   "kind": "book",
+   "label": "The Promised Land",
+   "desc": "Antin, Mary, 1881-1949. The text of Project Gutenberg, book 20885",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/20885",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/lithuanian-jews",
+    "tradition/ashkenazi-jews"
+   ]
+  },
+  {
+   "id": "source/gutenberg-22300",
+   "kind": "book",
+   "label": "The Menorah Journal, Volume 1, 1915",
+   "desc": "Various. The text of Project Gutenberg, book 22300",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/22300",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/reconstructionist-judaism"
+   ]
+  },
+  {
+   "id": "source/gutenberg-2846",
+   "kind": "book",
+   "label": "The Life of Flavius Josephus",
+   "desc": "Josephus, Flavius, 38?-100?; Whiston, William, 1667-1752 (translator). The text of Project Gutenberg, book 2846",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/2846",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/pharisees"
+   ]
+  },
+  {
+   "id": "source/gutenberg-2848",
+   "kind": "book",
+   "label": "Antiquities of the Jews",
+   "desc": "Josephus, Flavius, 38?-100?; Whiston, William, 1667-1752 (translator). The text of Project Gutenberg, book 2848",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/2848",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-2850",
+   "kind": "book",
+   "label": "The Wars of the Jews; Or, The History of the Destruction of Jerusalem",
+   "desc": "Josephus, Flavius, 38?-100?; Whiston, William, 1667-1752 (translator). The text of Project Gutenberg, book 2850",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/2850",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-31960",
+   "kind": "book",
+   "label": "The Covenanters of Damascus; A Hitherto Unknown Jewish Sect",
+   "desc": "Moore, George Foot, 1851-1931. The text of Project Gutenberg, book 31960",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/31960",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-32722",
+   "kind": "book",
+   "label": "Jewish Theology, Systematically and Historically Considered",
+   "desc": "Kohler, Kaufmann, 1843-1926. The text of Project Gutenberg, book 32722",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/32722",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/reform-judaism"
+   ]
+  },
+  {
+   "id": "source/gutenberg-38327",
+   "kind": "book",
+   "label": "The History of Sabatai Sevi, the Suppos'd Messiah of the Jews",
+   "desc": "Evelyn, John, 1620-1706; Grose, Christopher, 1939- (editor). The text of Project Gutenberg, book 38327",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/38327",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-54045",
+   "kind": "book",
+   "label": "The Economical Jewish Cook: A Modern Orthodox Recipe Book for Young Housekeepers",
+   "desc": "Henry, May; Cohen, Edith B.. The text of Project Gutenberg, book 54045",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/54045",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/orthodox-judaism"
+   ]
+  },
+  {
+   "id": "source/gutenberg-56048",
+   "kind": "book",
+   "label": "Jewish Portraits",
+   "desc": "Magnus, Katie, Lady, 1844-1924. The text of Project Gutenberg, book 56048",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/56048",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-56444",
+   "kind": "book",
+   "label": "The Status of the Jews in Egypt The Fifth Arthur Davis Memorial Lecture",
+   "desc": "Petrie, W. M. Flinders (William Matthew Flinders), 1853-1942; Sassoon, Philip, Sir, 1888-1939 (author of introduction, etc.). The text of Project Gutenberg, book 56444",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/56444",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-62562",
+   "kind": "book",
+   "label": "Menasseh ben Israel's Mission to Oliver Cromwell Being a reprint of the pamphlets published by Menasseh ben Israel to promote the re-admission of the Jews to England, 1649-1656",
+   "desc": "Manasseh ben Israel, 1604-1657; Wolf, Lucien, 1857-1930 (editor). The text of Project Gutenberg, book 62562",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/62562",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/spanish-and-portuguese-jews",
+    "tradition/sephardi-jews"
+   ]
+  },
+  {
+   "id": "source/gutenberg-67667",
+   "kind": "book",
+   "label": "Ten Essays on Zionism and Judaism",
+   "desc": "Ahad Ha'am, 1856-1927; Simon, Leon, 1881-1965 (translator). The text of Project Gutenberg, book 67667",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/67667",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/secular-jews"
+   ]
+  },
+  {
+   "id": "source/gutenberg-70401",
+   "kind": "book",
+   "label": "By-paths in Hebraic bookland",
+   "desc": "Abrahams, Israel, 1858-1925. The text of Project Gutenberg, book 70401",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/70401",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-70865",
+   "kind": "book",
+   "label": "History of Zionism, 1600-1918, Vol. 2 (of 2)",
+   "desc": "Sokolow, Nahum, 1859-1936; Pichon, S. (Stephen), 1857-1933 (author of introduction, etc.); Solomons, Israel, 1860-1923 (contributor). The text of Project Gutenberg, book 70865",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/70865",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-73092",
+   "kind": "book",
+   "label": "The Jewish religion",
+   "desc": "Friedländer, M. (Michael), 1833-1910. The text of Project Gutenberg, book 73092",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/73092",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/gutenberg-15921",
+   "kind": "book",
+   "label": "The Haskalah Movement in Russia",
+   "desc": "Raisin, Jacob S. (Jacob Salmon), 1878-1946. The text of Project Gutenberg, book 15921",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/15921",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/article-005718ab0e8f",
+   "kind": "article",
+   "label": "Twisted Trajectories and Jewish-Muslim Interfaces: Bukharan Jews of Central Asia in Vienna",
+   "desc": "Vera Skvirskaja. The Copenhagen Journal of Asian Studies, 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.22439/cjas.v41i2.7107",
+   "publisher": "The Copenhagen Journal of Asian Studies"
+  },
+  {
+   "id": "source/article-04f202975e3a",
+   "kind": "article",
+   "label": "Karaites in the Ulus Jochi era and in the Crimean Kha­nate: The question of the origin of Karaite communities on the Crimean peninsula",
+   "desc": "Prokhorov D.A.. 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.22378/2313-6197.2024-12-1.211-236"
+  },
+  {
+   "id": "source/article-07b4102b385b",
+   "kind": "article",
+   "label": "Twentieth-Century Hasidic-Zionist Homiletics: The Case of Netivot Shalom by “the Rebbe Painter”, Avraham Ya‘akov Shapira of Drohobych",
+   "desc": "Leore Sachs-Shmueli. Religions, 2023",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel14050581",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-0e285d8624d1",
+   "kind": "article",
+   "label": "PORTUGUESE CRYPTO-JEWS: THE GENETIC HERITAGE OF A COMPLEX HISTORY",
+   "desc": "Inês Pires Nogueiro, João eTeixeira, Antonio eAmorim, Leonor eGusmão, Luis eAlvarez. Frontiers in Genetics, 2015",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3389/fgene.2015.00012",
+   "publisher": "Frontiers in Genetics"
+  },
+  {
+   "id": "source/article-161ccfe02d71",
+   "kind": "article",
+   "label": "From Religious to Cultural and Back Again: Tourism Development, Heritage Revitalization, and Religious Transnationalizations among the Samaritans",
+   "desc": "Fanny Urien-Lefranc. Religions, 2020",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel11020086",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-2403caf4fe67",
+   "kind": "article",
+   "label": "Monica S. Devens: The Liturgy of the Seventh Sabbath. A Betä Israel (Falasha) Text",
+   "desc": "David Appleyard. Aethiopica, 2013",
+   "lic": "link-only",
+   "url": "https://doi.org/10.15460/aethiopica.1.1.625",
+   "publisher": "Aethiopica"
+  },
+  {
+   "id": "source/article-3589c152858c",
+   "kind": "article",
+   "label": "Ritual Improvisation in the Face of Disability: Israeli Reform Rabbis and the Creation of Accessible Jewish Life-Cycle Ceremonies",
+   "desc": "Orna Benbenishty, Elazar Ben-Lulu. Societies, 2026",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/soc16100333",
+   "publisher": "Societies"
+  },
+  {
+   "id": "source/article-3e3ee8d0a389",
+   "kind": "article",
+   "label": "The Iranian Jewish Community in Search of Modern Social Life, 1848–1906",
+   "desc": "Nourddin Nemati, Cyrus Faizee, Mazhar Advay. Folia Orientalia, 2026",
+   "lic": "link-only",
+   "url": "https://doi.org/10.24425/for.2019.130720",
+   "publisher": "Folia Orientalia"
+  },
+  {
+   "id": "source/article-478b94ac4fc5",
+   "kind": "article",
+   "label": "Earthen Jewish Architecture of Southern Morocco: Documentation of Unfired Brick Synagogues and Mellahs in the Drâa-Tafilalet Region",
+   "desc": "Eva Matoušková, Karel Pavelka, Tobiáš Smolík, Karel Pavelka. Applied Sciences, 2021",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/app11041712",
+   "publisher": "Applied Sciences"
+  },
+  {
+   "id": "source/article-493c8fb0205b",
+   "kind": "article",
+   "label": "Sephardim and their language: Judeo-Spanish or Ladino?",
+   "desc": "Jakub de Chyży. Językoznawstwo, 2020",
+   "lic": "link-only",
+   "url": "https://doi.org/10.25312/2391-5137.13/2019_01jdc",
+   "publisher": "Językoznawstwo"
+  },
+  {
+   "id": "source/article-50dd4d33a2fe",
+   "kind": "article",
+   "label": "Beyond the Secular-Religion Divide: Judaism and the New Secularity",
+   "desc": "Randi Lynn Rashkover. Religions, 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel15040433",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-515d6b501a15",
+   "kind": "article",
+   "label": "Hungarian Jewish Stories of Origin: Samuel Kohn, the Khazar Connection and the Conquest of Hungary",
+   "desc": "Mari Réthelyi. Hungarian Cultural Studies, 2021",
+   "lic": "link-only",
+   "url": "https://doi.org/10.5195/ahea.2021.427",
+   "publisher": "Hungarian Cultural Studies"
+  },
+  {
+   "id": "source/article-53c3a78a45ea",
+   "kind": "article",
+   "label": "The Formation of Ḥaredism—Perspectives on Religion, Social Disciplining and Secularization in Modern Judaism",
+   "desc": "David Sorotzkin. Religions, 2022",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel13020175",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-5b7462feede9",
+   "kind": "article",
+   "label": "Spectrum of Response Styles in a Religious-Orthodox Community to Civilian Disasters: The Responses of the Haredi Community to the Meron Crowd Crush (2021) as a Case Study",
+   "desc": "Tehila Gado, David Fishof. Religions, 2023",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel14030294",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-6a9704866ad8",
+   "kind": "article",
+   "label": "From Local Community to Glocal Network: Place, Memory, and Identity Politics among the “Jews of Trikala” and Their Diaspora (Greece)",
+   "desc": "Theodoros A. Spyros. Colloquia Humanistica, 2019",
+   "lic": "link-only",
+   "url": "https://doi.org/10.11649/ch.2019.015",
+   "publisher": "Colloquia Humanistica"
+  },
+  {
+   "id": "source/article-6c873dea6116",
+   "kind": "article",
+   "label": "Secular Jewish Identity and Public Religious Participation within Australian Secular Multiculturalism",
+   "desc": "Jennifer Creese. Religions, 2019",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel10020069",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-6e7ea79abd10",
+   "kind": "article",
+   "label": "Religious and Folkloric Parallels in a Hebrew-Script Karaim Tale: The Golden Cup",
+   "desc": "Gülçin Tanrıbuyurdu, Tülay Çulha, Şerife Keskinel. Religions, 2026",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel17101209",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-79f180f6c679",
+   "kind": "article",
+   "label": "‘Where Are You, My Beloved Iraq?’: Arab-Jewish Identity and Culture Between Demise and Biased Scholarship",
+   "desc": "Reuven Snir. Folia Orientalia, 2026",
+   "lic": "link-only",
+   "url": "https://doi.org/10.24425/for.2022.143835",
+   "publisher": "Folia Orientalia"
+  },
+  {
+   "id": "source/article-8529def0bcc5",
+   "kind": "article",
+   "label": "Problems of Cultural Adaptation of European Jewish in Shanghai During World War II",
+   "desc": "K. O. Terentiev. 2020",
+   "lic": "link-only",
+   "url": "https://doi.org/10.24833/2541-8831-2020-1-13-172-180"
+  },
+  {
+   "id": "source/article-869e7fadf9cb",
+   "kind": "article",
+   "label": "The African Hebrew Israelites of Jerusalem and Ben Ammi’s Theology of Marginalisation and Reorientation",
+   "desc": "Michael  T Miller. Religions, 2020",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel11020087",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-8872f8639053",
+   "kind": "article",
+   "label": "Jewish Education in Algerian Jewish Communities—Multiple Identities in an Era of Change (1830–1939)",
+   "desc": "Yossef Charvit. Religions, 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel15020163",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-8dd1f969f6f3",
+   "kind": "article",
+   "label": "Identifying Phrase Boundaries in the Samaritan Pentateuch with Machine Learning",
+   "desc": "Saulo de Oliveira Cantanhêde, Martijn Naaijer, Christian Canu Højgaard, Oliver Glanz. Religions, 2026",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel17020192",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-a42434cd99e4",
+   "kind": "article",
+   "label": "Karaites: Their Names and Migration Routes",
+   "desc": "Alexander Beider. Genealogy, 2025",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/genealogy9030075",
+   "publisher": "Genealogy"
+  },
+  {
+   "id": "source/article-a7a3cb3a8bac",
+   "kind": "article",
+   "label": "Miracles, Media, Mezuzot: Storytelling among Chabad Hasidim",
+   "desc": "Simon Dein. Religions, 2016",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel7090119",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-aa0d59f0eba7",
+   "kind": "article",
+   "label": "Post-Holocaust Immigration and Hassidic Leadership: The Cases of Viznitz and Satmar",
+   "desc": "Menachem Keren-Kratz. Religions, 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel15091058",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-bdfed6b4bb50",
+   "kind": "article",
+   "label": "Disappearing Diaspora: Deterioration and Restoration of Marrakech’s Lazama Synagogue",
+   "desc": "Andre Levy. Religions, 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel15080945",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-bf10fee2622b",
+   "kind": "article",
+   "label": "The Emergence of Black Jews in France",
+   "desc": "Aurélien Mokoko Gampiot. Religions, 2025",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel16060788",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-c94c0a19a337",
+   "kind": "article",
+   "label": "Volver a los sitios fundantes para revitalizar lo Masortí. El caso del “templito” de una comunidad judía conservadora masortí de la Ciudad de Buenos Aires",
+   "desc": "Vanesa Cynthia Lerner. Religião e Sociedade, 2025",
+   "lic": "link-only",
+   "url": "https://doi.org/10.1590/1984-04382025e450108",
+   "publisher": "Religião e Sociedade"
+  },
+  {
+   "id": "source/article-d1e30b0e973b",
+   "kind": "article",
+   "label": "Kurds, Jews, and Kurdistani Jews: Historic Homelands, Perceptions of Parallels in Persecution, and Allies by Analogy",
+   "desc": "Haidar Khezri. Religions, 2022",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel13030253",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-d494dc6028a0",
+   "kind": "article",
+   "label": "Discovering the Stream in the Desert: Toward Homosexual Inclusion in the American Conservative Jewish Movement",
+   "desc": "Elazar Ben-Lulu. Social Sciences, 2025",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/socsci14050315",
+   "publisher": "Social Sciences"
+  },
+  {
+   "id": "source/article-d74578f83d21",
+   "kind": "article",
+   "label": "The Ideal of Simplicity in Rabbi Nachman of Breslov: The Origins and Meaning of “The Clever Man and the Simple Man”",
+   "desc": "Avishar Har-Shefi. Religions, 2026",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel17010095",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-ddb65c5744b9",
+   "kind": "article",
+   "label": "Yah’s Exemplary Soldiers: African Hebrew Israelites in the Israel Defense Forces",
+   "desc": "Andrew Esensten. Religions, 2019",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel10110614",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-e0a21c8fa364",
+   "kind": "article",
+   "label": "The Policy of Italy Toward Jewish of Libya 1929-1933",
+   "desc": "2023",
+   "lic": "link-only",
+   "url": "https://doi.org/10.32792/tqartj.v2i44.491"
+  },
+  {
+   "id": "source/article-e8f1ffbdef4e",
+   "kind": "article",
+   "label": "Whence Orthodox Jewish Feminism? Cognitive Dissonance and Religious Change in the United States",
+   "desc": "Michelle Shain. Religions, 2018",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel9110332",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-fa0552092db1",
+   "kind": "article",
+   "label": "From Diaspora to Religious Pluralism: African American Judaism in the 20th-Century United States",
+   "desc": "Edith Bruder. Religions, 2025",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel16030386",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-fb923214b259",
+   "kind": "article",
+   "label": "Rebranding God: The Jewish Revival Movement between Homeland and Diaspora",
+   "desc": "Rachel Werczberger, Daniel Monterescu. Religions, 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel15101255",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-fd6ee018b1fe",
+   "kind": "article",
+   "label": "Contrasting Conceptions of Teshuvah: Between “Repentance” and “Atonement”—A Case Study of the Beta Israel Community (Ethiopian Jews)",
+   "desc": "Sharon Z. Shalom. Religions, 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel15030381",
+   "publisher": "Religions",
+   "inside": [
+    "tradition/beta-israel"
+   ]
+  },
+  {
+   "id": "source/article-fd6f0a55323d",
+   "kind": "article",
+   "label": "Surnames of Georgian Jews: Historical and Linguistic Aspects",
+   "desc": "Alexander Beider. Genealogy, 2023",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/genealogy7030068",
+   "publisher": "Genealogy"
+  },
+  {
+   "id": "source/opensiddur-30274",
+   "kind": "web-page",
+   "label": "קדיש שלם | Ḳaddish Shalem (extended), according to the nusaḥ of the Cochin Jews",
+   "desc": "A page of the Open Siddur Project",
+   "lic": "cc-by-sa",
+   "url": "https://opensiddur.org/?p=30274",
+   "publisher": "The Open Siddur Project",
+   "inside": [
+    "tradition/cochin-jews"
+   ]
+  },
+  {
+   "id": "source/opensiddur-33113",
+   "kind": "web-page",
+   "label": "(מנהג הספרדים)‎‏ Prayers for Shabbath, Rosh-Hashanah, and [Yom] Kippur (translated by Isaac Pinto, 1766)",
+   "desc": "A page of the Open Siddur Project",
+   "lic": "cc0",
+   "url": "https://opensiddur.org/?p=33113",
+   "publisher": "The Open Siddur Project",
+   "inside": [
+    "tradition/spanish-and-portuguese-jews"
+   ]
+  },
+  {
+   "id": "source/opensiddur-50717",
+   "kind": "web-page",
+   "label": "Wednesday's Prayer, by Lilian Helen Montagu (1895)",
+   "desc": "A page of the Open Siddur Project",
+   "lic": "cc0",
+   "url": "https://opensiddur.org/?p=50717",
+   "publisher": "The Open Siddur Project",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/opensiddur-68587",
+   "kind": "web-page",
+   "label": "בָּרוּךְ שֶׁאָמַר | Barukh shèAmar, alphabetic acrostic per the Old Romaniote Rite",
+   "desc": "A page of the Open Siddur Project",
+   "lic": "cc-by-sa",
+   "url": "https://opensiddur.org/?p=68587",
+   "publisher": "The Open Siddur Project",
+   "inside": [
+    "tradition/romaniote-jews"
+   ]
+  },
+  {
+   "id": "source/opensiddur-69791",
+   "kind": "web-page",
+   "label": "Meṣḥafe Se‘atāt, a horologion of Beta Israel, translated by Joseph Halévy (1875)",
+   "desc": "A page of the Open Siddur Project",
+   "lic": "cc0",
+   "url": "https://opensiddur.org/?p=69791",
+   "publisher": "The Open Siddur Project",
+   "inside": [
+    "tradition/beta-israel"
+   ]
+  },
+  {
+   "id": "source/karaite-haggadah-2014",
+   "kind": "book",
+   "label": "Passover Haggadah According to the Custom of the Karaite Jews",
+   "desc": "The Karaite Jews of America, Daly City, 2014",
+   "lic": "link-only",
+   "url": "https://www.karaites.org/uploads/7/4/1/3/7413835/new_haggadah_kja-_no_pic.pdf",
+   "publisher": "The Karaite Jews of America",
+   "inside": [
+    "tradition/karaite-judaism"
+   ]
+  },
+  {
+   "id": "source/karaite-calendar-2026",
+   "kind": "document",
+   "label": "Karaite calendar for 2026 and 2027",
+   "desc": "The Religious Council of Universal Karaite Judaism, Ramla",
+   "lic": "link-only",
+   "url": "https://www.kjuonline.ch/post/karaite-jewish-calendar-2026-2027",
+   "publisher": "Universal Karaite Judaism",
+   "inside": [
+    "tradition/karaite-judaism"
+   ]
   }
  ]
 }

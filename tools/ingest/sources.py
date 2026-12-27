@@ -1,5 +1,5 @@
 """Adds the sources of the lists to schema/sources.json. Titles, authors and addresses come from the files of the harvest."""
-import json, re
+import html, json, re
 from common import ROOT, harvest
 
 BOOKS = '14981 43056 43057 43337 43900 45085 13678 41547 15729 47212 64574 26170 52779 27901 58245 48890 57911'.split()
@@ -47,7 +47,9 @@ def article_rows(paths):
         who = ', '.join(a for a in d.get('authors') or [] if plain(a))
         parts = [who] if who else []
         parts.append(f'{d["journal"]}, {d["year"]}' if plain(d['journal']) else str(d['year']))
-        row = {'id': f'source/article-{k}', 'kind': 'article', 'label': ' '.join(re.sub(r'</?i>', '', d['title']).split()), 'desc': '. '.join(parts),
+        # One title has a Cyrillic letter in the place of a Latin C.
+        title = d['title'].replace('\u0421ultural', 'Cultural')
+        row = {'id': f'source/article-{k}', 'kind': 'article', 'label': ' '.join(re.sub(r'</?i>', '', html.unescape(title)).split()), 'desc': '. '.join(parts),
                'lic': 'link-only', 'url': 'https://doi.org/' + d['doi'] if d.get('doi') else d['source_url']}
         if plain(d['journal']):
             row['publisher'] = d['journal']

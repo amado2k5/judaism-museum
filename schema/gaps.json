@@ -6,147 +6,260 @@
   {
    "id": "family/ashkenazi",
    "under": "Families",
-   "name": "Ashkenazi"
+   "name": "Ashkenazi",
+   "has": [
+    "tradition/ashkenazi-jews",
+    "tradition/lithuanian-jews"
+   ]
   },
   {
    "id": "family/ashkenazi/the-rhineland-worms-speyer-mainz",
    "under": "Ashkenazi",
-   "name": "the Rhineland (Worms, Speyer, Mainz)"
+   "name": "the Rhineland (Worms, Speyer, Mainz)",
+   "has": [
+    "tradition/ashkenazi-jews",
+    "place/worms",
+    "place/speyer",
+    "place/mainz"
+   ]
   },
   {
    "id": "family/ashkenazi/poland-and-lithuania",
    "under": "Ashkenazi",
-   "name": "Poland and Lithuania"
+   "name": "Poland and Lithuania",
+   "has": [
+    "tradition/lithuanian-jews",
+    "place/krakow",
+    "place/vilnius"
+   ]
   },
   {
    "id": "family/ashkenazi/germany-bohemia-austria-hungary",
    "under": "Ashkenazi",
-   "name": "Germany, Bohemia, Austria, Hungary"
+   "name": "Germany, Bohemia, Austria, Hungary",
+   "left": "Not chosen in this order: the small communities came first. The books of Graetz on the disk carry it."
   },
   {
    "id": "family/ashkenazi/romania-ukraine-russia",
    "under": "Ashkenazi",
-   "name": "Romania, Ukraine, Russia"
+   "name": "Romania, Ukraine, Russia",
+   "left": "Not chosen in this order: the small communities came first. The books of Dubnow on the disk carry it."
   },
   {
    "id": "family/ashkenazi/western-yiddish-and-eastern-yiddish-worlds",
    "under": "Ashkenazi",
-   "name": "Western Yiddish and Eastern Yiddish worlds"
+   "name": "Western Yiddish and Eastern Yiddish worlds",
+   "left": "Not chosen in this order. A history of Yiddish literature by Leo Wiener stands in the harvest."
   },
   {
    "id": "family/sephardi",
    "under": "Families",
-   "name": "Sephardi"
+   "name": "Sephardi",
+   "has": [
+    "tradition/sephardi-jews",
+    "tradition/spanish-and-portuguese-jews",
+    "tradition/crypto-jews"
+   ]
   },
   {
    "id": "family/sephardi/jews-of-medieval-spain-and-portugal",
    "under": "Sephardi",
-   "name": "Jews of medieval Spain and Portugal"
+   "name": "Jews of medieval Spain and Portugal",
+   "has": [
+    "tradition/sephardi-jews",
+    "place/toledo",
+    "place/cordoba",
+    "place/granada",
+    "place/barcelona",
+    "place/girona",
+    "place/lisbon"
+   ]
   },
   {
    "id": "family/sephardi/the-expulsions-and-after",
    "under": "Sephardi",
-   "name": "the expulsions and after"
+   "name": "the expulsions and after",
+   "left": "It is an event and needs a page of the hard subjects, with its documents. The Decree of Granada stands in the harvest."
   },
   {
    "id": "family/sephardi/the-ottoman-lands-salonica-istanbul-izmir-sarajevo",
    "under": "Sephardi",
-   "name": "the Ottoman lands (Salonica, Istanbul, Izmir, Sarajevo, Rhodes)"
+   "name": "the Ottoman lands (Salonica, Istanbul, Izmir, Sarajevo, Rhodes)",
+   "has": [
+    "tradition/sephardi-jews",
+    "place/thessaloniki",
+    "place/istanbul"
+   ]
   },
   {
    "id": "family/sephardi/the-western-sephardim-amsterdam-london-hamburg-curacao",
    "under": "Sephardi",
-   "name": "the Western Sephardim (Amsterdam, London, Hamburg, Curaçao)"
+   "name": "the Western Sephardim (Amsterdam, London, Hamburg, Curaçao)",
+   "has": [
+    "tradition/spanish-and-portuguese-jews",
+    "place/amsterdam"
+   ]
   },
   {
    "id": "family/sephardi/conversos-and-crypto-jews-belmonte",
    "under": "Sephardi",
-   "name": "conversos and crypto-Jews (Belmonte)"
+   "name": "conversos and crypto-Jews (Belmonte)",
+   "has": [
+    "tradition/crypto-jews"
+   ]
   },
   {
    "id": "family/mizrahi-and-other-communities-of-the-middle",
    "under": "Families",
-   "name": "Mizrahi and other communities of the Middle East and Central Asia"
+   "name": "Mizrahi and other communities of the Middle East and Central Asia",
+   "has": [
+    "tradition/iraqi-jews",
+    "tradition/kurdistani-jews",
+    "tradition/iranian-jews",
+    "tradition/syrian-jews",
+    "tradition/yemenite-jews",
+    "tradition/bukharan-jews",
+    "tradition/mountain-jews",
+    "tradition/georgian-jews"
+   ]
   },
   {
    "id": "family/mizrahi-and-other-communities-of-the-middle/iraq-and-kurdistan",
    "under": "Mizrahi and other communities of the Middle East and Central Asia",
-   "name": "Iraq and Kurdistan"
+   "name": "Iraq and Kurdistan",
+   "has": [
+    "tradition/iraqi-jews",
+    "tradition/kurdistani-jews"
+   ]
   },
   {
    "id": "family/mizrahi-and-other-communities-of-the-middle/iran",
    "under": "Mizrahi and other communities of the Middle East and Central Asia",
-   "name": "Iran"
+   "name": "Iran",
+   "has": [
+    "tradition/iranian-jews"
+   ]
   },
   {
    "id": "family/mizrahi-and-other-communities-of-the-middle/syria-and-aleppo",
    "under": "Mizrahi and other communities of the Middle East and Central Asia",
-   "name": "Syria and Aleppo"
+   "name": "Syria and Aleppo",
+   "has": [
+    "tradition/syrian-jews"
+   ]
   },
   {
    "id": "family/mizrahi-and-other-communities-of-the-middle/yemen-and-aden",
    "under": "Mizrahi and other communities of the Middle East and Central Asia",
-   "name": "Yemen and Aden"
+   "name": "Yemen and Aden",
+   "has": [
+    "tradition/yemenite-jews"
+   ]
   },
   {
    "id": "family/mizrahi-and-other-communities-of-the-middle/bukhara",
    "under": "Mizrahi and other communities of the Middle East and Central Asia",
-   "name": "Bukhara"
+   "name": "Bukhara",
+   "has": [
+    "tradition/bukharan-jews"
+   ]
   },
   {
    "id": "family/mizrahi-and-other-communities-of-the-middle/mountain-jews-of-the-caucasus",
    "under": "Mizrahi and other communities of the Middle East and Central Asia",
-   "name": "Mountain Jews of the Caucasus"
+   "name": "Mountain Jews of the Caucasus",
+   "has": [
+    "tradition/mountain-jews"
+   ]
   },
   {
    "id": "family/mizrahi-and-other-communities-of-the-middle/georgia",
    "under": "Mizrahi and other communities of the Middle East and Central Asia",
-   "name": "Georgia"
+   "name": "Georgia",
+   "has": [
+    "tradition/georgian-jews"
+   ]
   },
   {
    "id": "family/mizrahi-and-other-communities-of-the-middle/afghanistan",
    "under": "Mizrahi and other communities of the Middle East and Central Asia",
-   "name": "Afghanistan"
+   "name": "Afghanistan",
+   "left": "No source of the harvest that was opened tells of these communities; Wikidata holds only the name."
   },
   {
    "id": "family/north-africa-and-egypt",
    "under": "Families",
-   "name": "North Africa and Egypt"
+   "name": "North Africa and Egypt",
+   "has": [
+    "tradition/moroccan-jews",
+    "tradition/algerian-jews",
+    "tradition/tunisian-jews",
+    "tradition/libyan-jews",
+    "tradition/egyptian-jews",
+    "tradition/amazigh-speaking-jews"
+   ]
   },
   {
    "id": "family/north-africa-and-egypt/morocco-algeria-tunisia-djerba-libya",
    "under": "North Africa and Egypt",
-   "name": "Morocco, Algeria, Tunisia (Djerba), Libya"
+   "name": "Morocco, Algeria, Tunisia (Djerba), Libya",
+   "has": [
+    "tradition/moroccan-jews",
+    "tradition/algerian-jews",
+    "tradition/tunisian-jews",
+    "tradition/libyan-jews"
+   ]
   },
   {
    "id": "family/north-africa-and-egypt/egypt-and-the-cairo-geniza",
    "under": "North Africa and Egypt",
-   "name": "Egypt and the Cairo Geniza"
+   "name": "Egypt and the Cairo Geniza",
+   "has": [
+    "tradition/egyptian-jews",
+    "tradition/damascus-covenant"
+   ]
   },
   {
    "id": "family/north-africa-and-egypt/amazigh-speaking-jews",
    "under": "North Africa and Egypt",
-   "name": "Amazigh-speaking Jews"
+   "name": "Amazigh-speaking Jews",
+   "has": [
+    "tradition/amazigh-speaking-jews"
+   ]
   },
   {
    "id": "family/italkim-and-romaniote",
    "under": "Families",
-   "name": "Italkim and Romaniote"
+   "name": "Italkim and Romaniote",
+   "has": [
+    "tradition/italian-jews",
+    "tradition/romaniote-jews"
+   ]
   },
   {
    "id": "family/italkim-and-romaniote/rome-and-the-italian-rite",
    "under": "Italkim and Romaniote",
-   "name": "Rome and the Italian rite"
+   "name": "Rome and the Italian rite",
+   "has": [
+    "tradition/italian-jews",
+    "place/rome"
+   ]
   },
   {
    "id": "family/italkim-and-romaniote/venice-and-its-ghetto",
    "under": "Italkim and Romaniote",
-   "name": "Venice and its ghetto"
+   "name": "Venice and its ghetto",
+   "has": [
+    "place/venice"
+   ]
   },
   {
    "id": "family/italkim-and-romaniote/the-romaniotes-of-greece-ioannina",
    "under": "Italkim and Romaniote",
-   "name": "the Romaniotes of Greece (Ioannina)"
+   "name": "the Romaniotes of Greece (Ioannina)",
+   "has": [
+    "tradition/romaniote-jews"
+   ]
   },
   {
    "id": "family/beta-israel",
@@ -159,265 +272,441 @@
   {
    "id": "family/beta-israel/ethiopia-before-the-migrations-the-orit-in",
    "under": "Beta Israel",
-   "name": "Ethiopia before the migrations, the Orit in Ge'ez, the kessim"
+   "name": "Ethiopia before the migrations, the Orit in Ge'ez, the kessim",
+   "left": "The page of Beta Israel names their book of hours. No text of the Orit in Geez with a settled licence stands in the harvest."
   },
   {
    "id": "family/beta-israel/in-israel-today",
    "under": "Beta Israel",
-   "name": "in Israel today"
+   "name": "in Israel today",
+   "left": "Not chosen in this order. Studies on it stand in the harvest and may be cited."
   },
   {
    "id": "family/india-and-east-asia",
    "under": "Families",
-   "name": "India and East Asia"
+   "name": "India and East Asia",
+   "has": [
+    "tradition/cochin-jews",
+    "tradition/bene-israel",
+    "tradition/baghdadi-jews",
+    "tradition/kaifeng-jews",
+    "group/jewish-refugees-in-shanghai"
+   ]
   },
   {
    "id": "family/india-and-east-asia/cochin",
    "under": "India and East Asia",
-   "name": "Cochin"
+   "name": "Cochin",
+   "has": [
+    "tradition/cochin-jews"
+   ]
   },
   {
    "id": "family/india-and-east-asia/bene-israel",
    "under": "India and East Asia",
-   "name": "Bene Israel"
+   "name": "Bene Israel",
+   "has": [
+    "tradition/bene-israel"
+   ]
   },
   {
    "id": "family/india-and-east-asia/baghdadi-jews-of-bombay-calcutta-rangoon-and",
    "under": "India and East Asia",
-   "name": "Baghdadi Jews of Bombay, Calcutta, Rangoon and Shanghai"
+   "name": "Baghdadi Jews of Bombay, Calcutta, Rangoon and Shanghai",
+   "has": [
+    "tradition/baghdadi-jews"
+   ]
   },
   {
    "id": "family/india-and-east-asia/kaifeng",
    "under": "India and East Asia",
-   "name": "Kaifeng"
+   "name": "Kaifeng",
+   "has": [
+    "tradition/kaifeng-jews"
+   ]
   },
   {
    "id": "family/india-and-east-asia/refugees-in-shanghai",
    "under": "India and East Asia",
-   "name": "refugees in Shanghai"
+   "name": "refugees in Shanghai",
+   "has": [
+    "group/jewish-refugees-in-shanghai"
+   ]
   },
   {
    "id": "family/karaites",
    "under": "Families",
    "name": "Karaites",
    "has": [
-    "tradition/karaite-judaism"
+    "tradition/karaite-judaism",
+    "tradition/crimean-karaites"
    ]
   },
   {
    "id": "family/karaites/karaites-of-egypt-israel-and-america",
    "under": "Karaites",
-   "name": "Karaites of Egypt, Israel and America"
+   "name": "Karaites of Egypt, Israel and America",
+   "has": [
+    "tradition/karaite-judaism"
+   ]
   },
   {
    "id": "family/karaites/the-karaim-of-crimea-and-lithuania-in",
    "under": "Karaites",
-   "name": "the Karaim of Crimea and Lithuania, in their own description"
+   "name": "the Karaim of Crimea and Lithuania, in their own description",
+   "has": [
+    "tradition/crimean-karaites"
+   ]
   },
   {
    "id": "family/samaritans",
    "under": "Families",
-   "name": "Samaritans"
+   "name": "Samaritans",
+   "has": [
+    "tradition/samaritans"
+   ]
   },
   {
    "id": "family/samaritans/mount-gerizim-and-holon-their-torah-and",
    "under": "Samaritans",
-   "name": "Mount Gerizim and Holon, their Torah and their own account of their descent"
+   "name": "Mount Gerizim and Holon, their Torah and their own account of their descent",
+   "has": [
+    "tradition/samaritans",
+    "place/nablus"
+   ]
   },
   {
    "id": "family/orthodox-and-haredi",
    "under": "Families",
-   "name": "Orthodox and Haredi"
+   "name": "Orthodox and Haredi",
+   "has": [
+    "tradition/orthodox-judaism",
+    "tradition/haredi-judaism"
+   ]
   },
   {
    "id": "family/orthodox-and-haredi/modern-orthodox",
    "under": "Orthodox and Haredi",
-   "name": "Modern Orthodox"
+   "name": "Modern Orthodox",
+   "has": [
+    "tradition/modern-orthodox-judaism"
+   ]
   },
   {
    "id": "family/orthodox-and-haredi/the-lithuanian-yeshiva-world",
    "under": "Orthodox and Haredi",
-   "name": "the Lithuanian yeshiva world"
+   "name": "the Lithuanian yeshiva world",
+   "has": [
+    "tradition/lithuanian-jews"
+   ]
   },
   {
    "id": "family/orthodox-and-haredi/mussar",
    "under": "Orthodox and Haredi",
-   "name": "Mussar"
+   "name": "Mussar",
+   "has": [
+    "tradition/musar-movement"
+   ]
   },
   {
    "id": "family/orthodox-and-haredi/religious-zionists",
    "under": "Orthodox and Haredi",
-   "name": "religious Zionists"
+   "name": "religious Zionists",
+   "has": [
+    "tradition/religious-zionism"
+   ]
   },
   {
    "id": "family/orthodox-and-haredi/sephardi-haredim",
    "under": "Orthodox and Haredi",
-   "name": "Sephardi Haredim"
+   "name": "Sephardi Haredim",
+   "left": "The studies of the harvest name this group only in passing."
   },
   {
    "id": "family/hasidism",
    "under": "Families",
-   "name": "Hasidism"
+   "name": "Hasidism",
+   "has": [
+    "tradition/hasidism"
+   ]
   },
   {
    "id": "family/hasidism/the-baal-shem-tov-and-the-early",
    "under": "Hasidism",
-   "name": "the Baal Shem Tov and the early masters"
+   "name": "the Baal Shem Tov and the early masters",
+   "has": [
+    "tradition/hasidism",
+    "person/baal-shem-tov"
+   ]
   },
   {
    "id": "family/hasidism/chabad-breslov-satmar-ger-belz-and-other",
    "under": "Hasidism",
-   "name": "Chabad, Breslov, Satmar, Ger, Belz and other courts"
+   "name": "Chabad, Breslov, Satmar, Ger, Belz and other courts",
+   "has": [
+    "tradition/chabad",
+    "tradition/breslov",
+    "tradition/satmar"
+   ]
   },
   {
    "id": "family/hasidism/its-opponents-in-their-own-words",
    "under": "Hasidism",
-   "name": "its opponents, in their own words"
+   "name": "its opponents, in their own words",
+   "has": [
+    "tradition/mitnagdim"
+   ]
   },
   {
    "id": "family/reform-liberal-and-progressive",
    "under": "Families",
-   "name": "Reform, Liberal and Progressive"
+   "name": "Reform, Liberal and Progressive",
+   "has": [
+    "tradition/reform-judaism"
+   ]
   },
   {
    "id": "family/reform-liberal-and-progressive/germany-britain-the-united-states-and-the",
    "under": "Reform, Liberal and Progressive",
-   "name": "Germany, Britain, the United States and the world union"
+   "name": "Germany, Britain, the United States and the world union",
+   "has": [
+    "tradition/reform-judaism"
+   ]
   },
   {
    "id": "family/conservative-and-masorti",
    "under": "Families",
-   "name": "Conservative and Masorti"
+   "name": "Conservative and Masorti",
+   "has": [
+    "tradition/conservative-judaism"
+   ]
   },
   {
    "id": "family/conservative-and-masorti/the-historical-school-the-united-states-israel",
    "under": "Conservative and Masorti",
-   "name": "the historical school, the United States, Israel, Latin America"
+   "name": "the historical school, the United States, Israel, Latin America",
+   "has": [
+    "tradition/conservative-judaism",
+    "person/solomon-schechter"
+   ]
   },
   {
    "id": "family/reconstructionist-renewal-and-humanistic",
    "under": "Families",
-   "name": "Reconstructionist, Renewal and Humanistic"
+   "name": "Reconstructionist, Renewal and Humanistic",
+   "has": [
+    "tradition/reconstructionist-judaism",
+    "tradition/jewish-renewal",
+    "tradition/humanistic-judaism"
+   ]
   },
   {
    "id": "family/reconstructionist-renewal-and-humanistic/kaplans-circle",
    "under": "Reconstructionist, Renewal and Humanistic",
-   "name": "Kaplan's circle"
+   "name": "Kaplan's circle",
+   "has": [
+    "tradition/reconstructionist-judaism",
+    "person/mordecai-kaplan"
+   ]
   },
   {
    "id": "family/reconstructionist-renewal-and-humanistic/havurot-and-renewal",
    "under": "Reconstructionist, Renewal and Humanistic",
-   "name": "havurot and Renewal"
+   "name": "havurot and Renewal",
+   "has": [
+    "tradition/jewish-renewal"
+   ]
   },
   {
    "id": "family/reconstructionist-renewal-and-humanistic/secular-humanistic-judaism",
    "under": "Reconstructionist, Renewal and Humanistic",
-   "name": "secular humanistic Judaism"
+   "name": "secular humanistic Judaism",
+   "has": [
+    "tradition/humanistic-judaism"
+   ]
   },
   {
    "id": "family/secular-and-cultural-jews",
    "under": "Families",
-   "name": "Secular and cultural Jews"
+   "name": "Secular and cultural Jews",
+   "has": [
+    "tradition/secular-jews"
+   ]
   },
   {
    "id": "family/secular-and-cultural-jews/the-bund-and-yiddish-culture",
    "under": "Secular and cultural Jews",
-   "name": "the Bund and Yiddish culture"
+   "name": "the Bund and Yiddish culture",
+   "has": [
+    "group/jewish-labour-bund"
+   ]
   },
   {
    "id": "family/secular-and-cultural-jews/hebrew-culture",
    "under": "Secular and cultural Jews",
-   "name": "Hebrew culture"
+   "name": "Hebrew culture",
+   "has": [
+    "person/ahad-haam"
+   ]
   },
   {
    "id": "family/secular-and-cultural-jews/people-of-jewish-descent-without-belief",
    "under": "Secular and cultural Jews",
-   "name": "people of Jewish descent without belief"
+   "name": "people of Jewish descent without belief",
+   "has": [
+    "tradition/secular-jews"
+   ]
   },
   {
    "id": "family/emerging-and-returning-communities",
    "under": "Families",
-   "name": "Emerging and returning communities"
+   "name": "Emerging and returning communities",
+   "has": [
+    "tradition/abayudaya",
+    "tradition/igbo-jews",
+    "tradition/lemba",
+    "tradition/bnei-menashe"
+   ]
   },
   {
    "id": "family/emerging-and-returning-communities/abayudaya-of-uganda",
    "under": "Emerging and returning communities",
-   "name": "Abayudaya of Uganda"
+   "name": "Abayudaya of Uganda",
+   "has": [
+    "tradition/abayudaya"
+   ]
   },
   {
    "id": "family/emerging-and-returning-communities/lemba",
    "under": "Emerging and returning communities",
-   "name": "Lemba"
+   "name": "Lemba",
+   "has": [
+    "tradition/lemba"
+   ]
   },
   {
    "id": "family/emerging-and-returning-communities/igbo-jews",
    "under": "Emerging and returning communities",
-   "name": "Igbo Jews"
+   "name": "Igbo Jews",
+   "has": [
+    "tradition/igbo-jews"
+   ]
   },
   {
    "id": "family/emerging-and-returning-communities/bnei-menashe",
    "under": "Emerging and returning communities",
-   "name": "Bnei Menashe"
+   "name": "Bnei Menashe",
+   "has": [
+    "tradition/bnei-menashe"
+   ]
   },
   {
    "id": "family/emerging-and-returning-communities/descendants-of-conversos-in-latin-america",
    "under": "Emerging and returning communities",
-   "name": "descendants of conversos in Latin America"
+   "name": "descendants of conversos in Latin America",
+   "left": "No source of the harvest that was opened tells of them."
   },
   {
    "id": "family/membership-disputed",
    "under": "Families",
-   "name": "Membership disputed"
+   "name": "Membership disputed",
+   "has": [
+    "tradition/black-hebrew-israelites",
+    "tradition/african-hebrew-israelites"
+   ]
   },
   {
    "id": "family/membership-disputed/messianic-jews-each-its-own-page-with",
    "under": "Membership disputed",
-   "name": "Messianic Jews (each its own page, with Christianity)"
+   "name": "Messianic Jews (each its own page, with Christianity)",
+   "left": "The page has to give the words of both sides. The one study of the harvest gives only the words of Messianic Jews in Jerusalem."
   },
   {
    "id": "family/membership-disputed/black-hebrew-israelites-and-the-african-hebrew",
    "under": "Membership disputed",
-   "name": "Black Hebrew Israelites and the African Hebrew Israelites of Dimona"
+   "name": "Black Hebrew Israelites and the African Hebrew Israelites of Dimona",
+   "has": [
+    "tradition/black-hebrew-israelites",
+    "tradition/african-hebrew-israelites"
+   ]
   },
   {
    "id": "family/membership-disputed/patrilineal-descent-and-conversion-each-movement-in",
    "under": "Membership disputed",
-   "name": "patrilineal descent and conversion, each movement in its own words"
+   "name": "patrilineal descent and conversion, each movement in its own words",
+   "left": "No text of the movements on this question stands in the harvest."
   },
   {
    "id": "family/groups-of-the-past",
    "under": "Families",
-   "name": "Groups of the past"
+   "name": "Groups of the past",
+   "has": [
+    "tradition/pharisees",
+    "tradition/sadducees",
+    "tradition/essenes",
+    "tradition/therapeutae",
+    "tradition/damascus-covenant",
+    "tradition/jews-of-elephantine",
+    "tradition/hellenistic-jews-of-alexandria",
+    "tradition/jews-of-himyar",
+    "tradition/khazars",
+    "tradition/sabbatians",
+    "tradition/frankists"
+   ]
   },
   {
    "id": "family/groups-of-the-past/pharisees-sadducees-essenes-the-qumran-community-the",
    "under": "Groups of the past",
-   "name": "Pharisees, Sadducees, Essenes, the Qumran community, the Therapeutae"
+   "name": "Pharisees, Sadducees, Essenes, the Qumran community, the Therapeutae",
+   "has": [
+    "tradition/pharisees",
+    "tradition/sadducees",
+    "tradition/essenes",
+    "tradition/therapeutae",
+    "tradition/damascus-covenant"
+   ]
   },
   {
    "id": "family/groups-of-the-past/elephantine-and-leontopolis",
    "under": "Groups of the past",
-   "name": "Elephantine and Leontopolis"
+   "name": "Elephantine and Leontopolis",
+   "has": [
+    "tradition/jews-of-elephantine",
+    "place/elephantine"
+   ]
   },
   {
    "id": "family/groups-of-the-past/himyar",
    "under": "Groups of the past",
-   "name": "Himyar"
+   "name": "Himyar",
+   "has": [
+    "tradition/jews-of-himyar"
+   ]
   },
   {
    "id": "family/groups-of-the-past/the-khazars-with-the-dispute-about-the",
    "under": "Groups of the past",
-   "name": "the Khazars (with the dispute about the evidence)"
+   "name": "the Khazars (with the dispute about the evidence)",
+   "has": [
+    "tradition/khazars"
+   ]
   },
   {
    "id": "family/groups-of-the-past/the-sabbatians-and-frankists",
    "under": "Groups of the past",
-   "name": "the Sabbatians and Frankists"
+   "name": "the Sabbatians and Frankists",
+   "has": [
+    "tradition/sabbatians",
+    "tradition/frankists"
+   ]
   },
   {
    "id": "family/groups-of-the-past/hellenistic-jews-of-alexandria",
    "under": "Groups of the past",
-   "name": "Hellenistic Jews of Alexandria"
+   "name": "Hellenistic Jews of Alexandria",
+   "has": [
+    "tradition/hellenistic-jews-of-alexandria"
+   ]
   },
   {
    "id": "axis/time/ancient-israel-and-judah-what-the-texts",

@@ -17,6 +17,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "places"
+  },
+  {
+   "name": "communities",
+   "run": "selected",
+   "stage": "objects",
+   "list": "communities"
   }
  ]
 }

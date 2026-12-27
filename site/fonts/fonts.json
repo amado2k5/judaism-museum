@@ -4,9 +4,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/gelasio-var-latin-1b7b8c6f0a.woff2",
-  "bytes": 20100,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E4, U+00E7, U+00E9, U+00F3, U+00FC, U+0131, U+2013-2015, U+2019, U+201C-201D, U+2212",
+  "file": "text/gelasio-var-latin-2759744cc7.woff2",
+  "bytes": 20848,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9, U+00D7, U+00E1-00E4, U+00E6-00EA, U+00ED, U+00F3, U+00F8, U+00FC, U+0131, U+2013-2015, U+2018-2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -19,9 +19,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/gelasio-var-latin-ext-a6ee4f474b.woff2",
-  "bytes": 1976,
-  "range": "U+0101, U+011F, U+02BD",
+  "file": "text/gelasio-var-latin-ext-8e4b3d2850.woff2",
+  "bytes": 4556,
+  "range": "U+0101, U+0119, U+011F, U+015E, U+0161, U+017C, U+02BD, U+1E24-1E25, U+1E32, U+1E63",
   "scripts": [
    "latn"
   ],
@@ -49,9 +49,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin",
-  "file": "text/gelasio-var-italic-latin-aeb718373d.woff2",
-  "bytes": 23592,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E4, U+00E7, U+00E9, U+00F3, U+00FC, U+0131, U+2013-2015, U+2019, U+201C-201D, U+2212",
+  "file": "text/gelasio-var-italic-latin-b4a3208722.woff2",
+  "bytes": 24456,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9, U+00D7, U+00E1-00E4, U+00E6-00EA, U+00ED, U+00F3, U+00F8, U+00FC, U+0131, U+2013-2015, U+2018-2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -64,9 +64,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/gelasio-var-italic-latin-ext-0ee03de1ca.woff2",
-  "bytes": 2116,
-  "range": "U+0101, U+011F, U+02BD",
+  "file": "text/gelasio-var-italic-latin-ext-dfd689f59b.woff2",
+  "bytes": 4924,
+  "range": "U+0101, U+0119, U+011F, U+015E, U+0161, U+017C, U+02BD, U+1E24-1E25, U+1E32, U+1E63",
   "scripts": [
    "latn"
   ],
@@ -94,9 +94,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/reddit-sans-var-latin-69cd299f80.woff2",
-  "bytes": 18424,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E4, U+00E7, U+00E9, U+00F3, U+00FC, U+0131, U+2013-2015, U+2019, U+201C-201D, U+2212",
+  "file": "text/reddit-sans-var-latin-d1616676c9.woff2",
+  "bytes": 19208,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9, U+00D7, U+00E1-00E4, U+00E6-00EA, U+00ED, U+00F3, U+00F8, U+00FC, U+0131, U+2013-2015, U+2018-2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -109,9 +109,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/reddit-sans-var-latin-ext-779cdb9671.woff2",
-  "bytes": 1748,
-  "range": "U+0101, U+011F",
+  "file": "text/reddit-sans-var-latin-ext-a73d875b28.woff2",
+  "bytes": 3352,
+  "range": "U+0101, U+0119, U+011F, U+015E, U+0161, U+017C, U+1E24-1E25, U+1E63",
   "scripts": [
    "latn"
   ],
@@ -138,10 +138,26 @@
   "family": "Noto Serif Hebrew",
   "weight": "400 700",
   "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-serif-hebrew-var-latin-cf0ee00c99.woff2",
+  "bytes": 932,
+  "range": "U+0020, U+0027, U+002D",
+  "scripts": [
+   "arab",
+   "hebr"
+  ],
+  "source": "43e52a82eb53d26c",
+  "licence": "text/OFL-notoserifhebrew.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)"
+ },
+ {
+  "family": "Noto Serif Hebrew",
+  "weight": "400 700",
+  "style": "normal",
   "subset": "hebr",
-  "file": "text/noto-serif-hebrew-var-hebr-2d6db51c64.woff2",
-  "bytes": 9472,
-  "range": "U+0020, U+0591-0592, U+0594-0597, U+0599-059C, U+059E, U+05A0-05A1, U+05A3-05A5, U+05A7-05A9, U+05AE, U+05B0-05B2, U+05B4-05B9, U+05BB-05BE, U+05C0-05C3, U+05D0-05EA, U+05F3, U+200C-200F",
+  "file": "text/noto-serif-hebrew-var-hebr-2ae9ab86da.woff2",
+  "bytes": 9496,
+  "range": "U+0591-0592, U+0594-0597, U+0599-059C, U+059E, U+05A0-05A1, U+05A3-05A5, U+05A7-05A9, U+05AE, U+05B0-05B2, U+05B4-05B9, U+05BB-05BE, U+05C0-05C3, U+05D0-05EA, U+05F3, U+200C-200F",
   "script": "hebr",
   "scripts": [
    "arab",
