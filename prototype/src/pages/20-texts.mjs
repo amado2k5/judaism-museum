@@ -48,6 +48,7 @@ ${voice('record', html`<b>Our own notes</b>`, html`<p>${haz.title}.</p><p>${haz.
 
 <p class="note">Notes of the Hebrew edition on these verses: ${haz.notes_of_the_hebrew_edition.map(([r, n], i) => html`${i ? ' ' : ''}<b>${r}</b> <bdi lang="he" dir="rtl">${n}</bdi>`)}</p>
 <h2>Sound</h2>
+<p>The <a href="/sounds/">sounds library</a> says where you can hear a short example of Torah chant.</p>
 <p>${ph('this reading chanted, in the ways of several communities, each with the reader’s name, the place and the year', 'we have no recording of a reading of this length yet')}</p>
 ${editions(haz)}${moves('')}</section>` }),
     },

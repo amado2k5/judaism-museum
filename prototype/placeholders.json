@@ -16,8 +16,8 @@
  },
  {
   "page": "/about/method/",
-  "what": "sound: chant, song and speech",
-  "why": "none has been listened to and checked for these pages"
+  "what": "sound that someone has listened to and checked",
+  "why": "until then the sounds library only says where recordings can be heard"
  },
  {
   "page": "/about/the-name/",
@@ -703,6 +703,11 @@
   "page": "/shared/jerusalem/",
   "what": "questions about the city today, with the voices of all sides",
   "why": "we have no sources yet"
+ },
+ {
+  "page": "/sounds/",
+  "what": "readings and songs of several communities, each with the reader’s name, the place and the year",
+  "why": "we have found no page to send you to yet"
  },
  {
   "page": "/texts/",

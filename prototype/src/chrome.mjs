@@ -76,6 +76,7 @@ ${gaps.all ? html`<section class="gaps band mid" aria-labelledby="gaps"><h2 id="
 <p>AI agents built this museum. No person has checked its texts, dates or pictures. <a href="/about/method/">How it was made</a></p>
 <p><a href="/about/the-name/">How the divine name is treated here</a>, on the screen and on paper</p>
 <p><a href="/glossary/">Every page by name</a></p>
+<p><a href="/sounds/">Sounds library</a> · <a href="/about/support/">Support the museum</a> · <a href="mailto:judaism@islam.museum">judaism@islam.museum</a></p>
 <p>Its sister museums are Buddhism, Christianity, Hinduism and <a href="https://islam.museum/">Islam</a>.</p>
 <button class="theme" type="button" data-ui="theme" hidden>Theme</button>
 </footer>
