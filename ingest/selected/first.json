@@ -37,28 +37,6 @@
    ]
   },
   {
-   "id": "feast/passover",
-   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and no copied words.",
-   "kind": "feast",
-   "label": "Passover",
-   "names": [
-    {
-     "t": "פֶּסַח",
-     "lang": "he"
-    },
-    {
-     "t": "Pesach",
-     "lang": "he-Latn"
-    }
-   ],
-   "src": [
-    {
-     "id": "source/hebcal",
-     "loc": "the festivals named Pesach"
-    }
-   ]
-  },
-  {
    "id": "place/jerusalem",
    "file": "datasets/places/pleiades-places.csv.gz",
    "kind": "ancient-city",

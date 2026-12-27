@@ -126,6 +126,17 @@ LEFT |= {
  A + 'nusach-cantillation-piyyut-hazzanut-niggunim-klezmer-ladino': 'The tables of the museums hold shofars and no recordings. No recording with a settled licence was opened.',
 }
 
+# --- R-06: the feasts
+B = 'axis/practice/'
+FE = lambda *n: ['feast/' + x for x in n]
+HAS |= {
+ B + 'shabbat': FE('shabbat') + ['practice/weekly-torah-reading'],
+ B + 'the-year-rosh-hashanah-yom-kippur-sukkot': FE('rosh-hashanah', 'yom-kippur', 'sukkot', 'hanukkah', 'purim', 'passover', 'shavuot', 'tisha-bav', 'sigd'),
+}
+LEFT |= {
+ B + 'the-hebrew-calendar-and-its-computation': 'The tables of the feasts stand and were compared with other code. No source on the computation was written up in this order.',
+}
+
 
 def main():
     f = ROOT / 'schema' / 'gaps.json'

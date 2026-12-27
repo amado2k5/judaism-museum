@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "id": "tu-bishvat",
+ "calendar": "hebrew",
+ "title": "Tu BiShvat, 2027 to 2036",
+ "rule": "Tu BiShvat is 15 Shevat of the rabbinic calendar. A day begins at sunset on the evening before the date given.",
+ "source": "source/hebcal",
+ "maker": {
+  "name": "Hebcal",
+  "url": "https://github.com/hebcal",
+  "terms": "BSD-2-Clause and GPL-2.0-or-later; run to make the table, no code copied"
+ },
+ "tested": [
+  "The Hebrew calendar of ICU, the Unicode library, which is other code: 20 dates compared, 0 differ"
+ ],
+ "limits": [
+  "Karaites and Samaritans count differently. Their days are not in this table.",
+  "The table was not compared with a printed calendar."
+ ],
+ "days": [
+  {
+   "feast": "feast/tu-bishvat",
+   "on": "2027-01-23",
+   "local": "15 Sh'vat 5787"
+  },
+  {
+   "feast": "feast/tu-bishvat",
+   "on": "2028-02-12",
+   "local": "15 Sh'vat 5788"
+  },
+  {
+   "feast": "feast/tu-bishvat",
+   "on": "2029-01-31",
+   "local": "15 Sh'vat 5789"
+  },
+  {
+   "feast": "feast/tu-bishvat",
+   "on": "2030-01-19",
+   "local": "15 Sh'vat 5790"
+  },
+  {
+   "feast": "feast/tu-bishvat",
+   "on": "2031-02-08",
+   "local": "15 Sh'vat 5791"
+  },
+  {
+   "feast": "feast/tu-bishvat",
+   "on": "2032-01-28",
+   "local": "15 Sh'vat 5792"
+  },
+  {
+   "feast": "feast/tu-bishvat",
+   "on": "2033-01-15",
+   "local": "15 Sh'vat 5793"
+  },
+  {
+   "feast": "feast/tu-bishvat",
+   "on": "2034-02-04",
+   "local": "15 Sh'vat 5794"
+  },
+  {
+   "feast": "feast/tu-bishvat",
+   "on": "2035-01-25",
+   "local": "15 Sh'vat 5795"
+  },
+  {
+   "feast": "feast/tu-bishvat",
+   "on": "2036-02-13",
+   "local": "15 Sh'vat 5796"
+  }
+ ]
+}

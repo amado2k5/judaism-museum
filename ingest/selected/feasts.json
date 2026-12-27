@@ -1,0 +1,1290 @@
+{
+ "v": 1,
+ "about": "Order R-06: the feasts of the table of the harvest, two feasts without a table, and the 54 portions of the Torah.",
+ "by": "The session religions-build, an AI. No person has checked it.",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "feast/rosh-hashanah",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Rosh Hashanah",
+   "names": [
+    {
+     "t": "רֹאשׁ הַשָּׁנָה",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Rosh Hashana",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "The new year, on the first two days of Tishri",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Rosh Hashana"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11697 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "we devote the first ten days of the year as an offering to the Lord; they are days of increased devotion, earnest self-examination, and new efforts to lead a good, virtuous, and godly life.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 calls the day Yom Teruah and sets it on 13 September 2026.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/fast-of-gedaliah",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "fast",
+   "label": "Fast of Gedaliah",
+   "names": [
+    {
+     "t": "צוֹם גְּדַלְיָה",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Tzom Gedaliah",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "A fast in memory of the murder of Gedaliah",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Tzom Gedaliah"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11946 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "There are four days kept as fast-days in commemoration of events connected with the fall of Jerusalem. They are called in the Bible (Zech. viii. 19) “the fast of the fourth month and the fast of the fifth, and the fast of the seventh and the fast of the tenth.” These days are the anniversaries of the commencement of the siege of Jerusalem (10th of Tebeth), of the breach made in the wall (17th of Tammuz), of the destruction of the Temple (9th of Ab), and of the murder of Gedaliah (3rd of Tishri).",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 sets the fast of the seventh month on 6 October 2026, which is 24 Tishri.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/yom-kippur",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "fast",
+   "label": "Yom Kippur",
+   "names": [
+    {
+     "t": "יוֹם כִּפּוּר",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "The Day of Atonement, a day of rest, fasting and prayer",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Yom Kippur"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11785 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "The Day of Atonement is therefore a day of resting, fasting, prayer, and spiritual improvement.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 sets the day on 22 September 2026.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/sukkot",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Sukkot",
+   "names": [
+    {
+     "t": "סֻכּוֹת",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "The Feast of Tabernacles, seven days in booths",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Sukkot"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11591 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "During the Festival the succah is our dwelling-house, in which we take our meals, study, receive our friends, and, if possible, enjoy rest and sleep.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 lets the feast begin on 27 September 2026.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/shemini-atzeret",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Shemini Atzeret and Simchat Torah",
+   "names": [
+    {
+     "t": "שְׁמִינִי עֲצֶרֶת",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Shmini Atzeret",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "The feast of the eighth day, and the end and new beginning of the Torah readings",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Shmini Atzeret"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11638 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "The second day is, in addition, called “Rejoicing of the Law,” ‏שמחת תורה‎ because on this day the reading of the Pentateuch is completed and recommenced.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 sets Shemini Atzeret on 4 October 2026.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/hanukkah",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Hanukkah",
+   "names": [
+    {
+     "t": "חֲנוּכָּה",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Chanukah",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "The Feast of Dedication, eight days with lights",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Chanukah"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11866 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "Only a small cruse of pure oil was found, which was believed to be sufficient for one night; but it sufficed for eight days, by which time a fresh supply could be procured.",
+     "s": 1
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/tenth-of-tevet",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "fast",
+   "label": "Fast of the Tenth of Tevet",
+   "names": [
+    {
+     "t": "עֲשָׂרָה בְּטֵבֵת",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Asara B’Tevet",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "A fast in memory of the day when the siege of Jerusalem began",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Asara B’Tevet"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11946 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "There are four days kept as fast-days in commemoration of events connected with the fall of Jerusalem. They are called in the Bible (Zech. viii. 19) “the fast of the fourth month and the fast of the fifth, and the fast of the seventh and the fast of the tenth.” These days are the anniversaries of the commencement of the siege of Jerusalem (10th of Tebeth), of the breach made in the wall (17th of Tammuz), of the destruction of the Temple (9th of Ab), and of the murder of Gedaliah (3rd of Tishri).",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 sets its fast of 10 Tevet on 20 December 2026, the same day.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/tu-bishvat",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Tu BiShvat",
+   "names": [
+    {
+     "t": "ט״וּ בִּשְׁבָט",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "The new year for trees, on 15 Shevat",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Tu BiShvat"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 14425 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "The calendar of Michael Friedländer, of 1900, lists the day as the new year for trees.",
+     "s": 1
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/fast-of-esther",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "fast",
+   "label": "Fast of Esther",
+   "names": [
+    {
+     "t": "תַּעֲנִית אֶסְתֵּר",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Ta’anit Esther",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "A fast before Purim",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Ta’anit Esther"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11938 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "The 13th of Adar, being the day appointed for the slaughter of the Jews, is now kept as a fast-day, and is called ‏תענית אסתר‎ “the Fast of Esther.”",
+     "s": 1
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/purim",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Purim",
+   "names": [
+    {
+     "t": "פּוּרִים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "The Feast of Lots, with the reading of the Book of Esther",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Purim"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11914 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "The Feast is called Purim, that is, “lots,” because Haman had cast lots in order to discover the day most favourable to his plans.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 gives the first day of Purim as 22 March 2027 for Israel, and as 21 March for San Francisco.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/shushan-purim",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Shushan Purim",
+   "names": [
+    {
+     "t": "שׁוּשָׁן פּוּרִים",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "The day after Purim, named after the town of Shushan",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Shushan Purim"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11936 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "The 15th of Adar is called Shushan Purim, because the Jews in Shushan continued to fight against the enemy on the 14th of Adar, and kept Purim on the 15th.",
+     "s": 1
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/purim-katan",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "commemoration",
+   "label": "Purim Katan",
+   "names": [
+    {
+     "t": "פּוּרִים קָטָן",
+     "lang": "he"
+    }
+   ],
+   "desc": "A small Purim in the first Adar of a leap year",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Purim Katan"
+    }
+   ]
+  },
+  {
+   "id": "feast/fast-of-the-firstborn",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "fast",
+   "label": "Fast of the Firstborn",
+   "names": [
+    {
+     "t": "תַּעֲנִית בְּכוֹרוֹת",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Ta’anit Bechorot",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "A fast before Passover",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Ta’anit Bechorot"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 14368 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "The calendar of Michael Friedländer, of 1900, sets it on the eve of Passover.",
+     "s": 1
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/passover",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Passover",
+   "names": [
+    {
+     "t": "פֶּסַח",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Pesach",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "The feast of unleavened bread, in memory of the way out of Egypt",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Pesach"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11111 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "The name Pesach, “Passover,” reminds us of the way in which the Israelites enjoyed the Divine protection before they left Egypt.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 sets the first day on 23 April 2027 for Israel, and on 22 April for San Francisco.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/second-passover",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "commemoration",
+   "label": "Second Passover",
+   "names": [
+    {
+     "t": "פֶּסַח שֵׁנִי",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Pesach Sheni",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "A day one month after the eve of Passover",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Pesach Sheni"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 14374 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "The calendar of Michael Friedländer, of 1900, points to Numbers 9:9 for this day.",
+     "s": 1
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/lag-baomer",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Lag BaOmer",
+   "names": [
+    {
+     "t": "ל״ג בָּעוֹמֶר",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "The thirty-third day of the counting of the Omer",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Lag BaOmer"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 14376 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "The calendar of Michael Friedländer, of 1900, calls it the feast of the scholars.",
+     "s": 1
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/shavuot",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Shavuot",
+   "names": [
+    {
+     "t": "שָׁבוּעוֹת",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "The Feast of Weeks, seven weeks after Passover",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Shavuot"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11535 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "The Feast of Weeks, the 6th and the 7th of Sivan, commemorates also an historical event: the Law-giving on Mount Sinai.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 sets the feast on a Sunday, 13 June 2027.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/seventeenth-of-tammuz",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "fast",
+   "label": "Fast of the Seventeenth of Tammuz",
+   "names": [
+    {
+     "t": "צוֹם י״ז בְּתַמּוּז",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Tzom Tammuz",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "A fast in memory of the breach in the wall of Jerusalem",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Tzom Tammuz"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11946 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "There are four days kept as fast-days in commemoration of events connected with the fall of Jerusalem. They are called in the Bible (Zech. viii. 19) “the fast of the fourth month and the fast of the fifth, and the fast of the seventh and the fast of the tenth.” These days are the anniversaries of the commencement of the siege of Jerusalem (10th of Tebeth), of the breach made in the wall (17th of Tammuz), of the destruction of the Temple (9th of Ab), and of the murder of Gedaliah (3rd of Tishri).",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 sets the fast of the fourth month on 9 Tammuz, 14 July 2027 for Israel.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/tisha-bav",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "fast",
+   "label": "Tisha b’Av",
+   "names": [
+    {
+     "t": "תִּשְׁעָה בְּאָב",
+     "lang": "he",
+     "s": 0
+    },
+    {
+     "t": "Tish’a B’Av",
+     "lang": "he-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "A day of fasting and mourning for the destruction of the Temple",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Tish’a B’Av"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 11953 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
+    }
+   ],
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "The 9th of Ab is kept as a day of fasting and mourning for the destruction of the Temple.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Karaite calendar of 2026–27 has two fasts in this month, on 7 Av and on 10 Av: 10 and 13 August 2027.",
+     "s": 2
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/tu-bav",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Tu B’Av",
+   "names": [
+    {
+     "t": "ט״וּ בְּאָב",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "The fifteenth day of Av",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Tu B’Av"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 14394 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "The calendar of Michael Friedländer, of 1900, links the day to the peace between Benjamin and the other tribes in Judges 21.",
+     "s": 1
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/new-year-of-animals",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "commemoration",
+   "label": "New Year for the Tithe of Animals",
+   "names": [
+    {
+     "t": "רֹאשׁ הַשָּׁנָה לְמַעְשַׂר בְּהֵמָה",
+     "lang": "he"
+    },
+    {
+     "t": "Rosh Hashana LaBehemot",
+     "lang": "he-Latn"
+    }
+   ],
+   "desc": "The first day of Elul in the table of Hebcal",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Rosh Hashana LaBehemot"
+    }
+   ]
+  },
+  {
+   "id": "feast/selichot",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "commemoration",
+   "label": "Selichot",
+   "names": [
+    {
+     "t": "סְלִיחוֹת",
+     "lang": "he",
+     "s": 0
+    }
+   ],
+   "desc": "Nights of prayers for forgiveness before the new year",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Selichot"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "line": "texts/gutenberg/gutenberg-books.zip",
+     "loc": "line 14397 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "The calendar of Michael Friedländer, of 1900, says that the Spanish rite begins on the first day of Elul, and the German rite on a Sunday before the new year.",
+     "s": 1
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "feast/chag-habanot",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "feast",
+   "label": "Chag HaBanot",
+   "names": [
+    {
+     "t": "חַג הַבָּנוֹת",
+     "lang": "he"
+    }
+   ],
+   "desc": "The Festival of the Daughters, during Hanukkah",
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the lines named Chag HaBanot"
+    }
+   ]
+  },
+  {
+   "id": "feast/shabbat",
+   "kind": "day-of-rest",
+   "label": "Shabbat",
+   "desc": "The seventh day of the week, a day of rest",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/michael-friedlander",
+     "t": "We keep it as a day of rest by not doing on it any kind of work; we keep it as a holy day by devoting the greater part of it, since we are free from our ordinary occupation, to prayer and to reading the Bible.",
+     "s": 0
+    }
+   ],
+   "src": [
+    {
+     "id": "source/gutenberg-73092",
+     "loc": "line 7781 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "file": "texts/gutenberg/gutenberg-books.zip"
+  },
+  {
+   "id": "feast/sigd",
+   "kind": "feast",
+   "label": "Sigd",
+   "desc": "A feast of Beta Israel, fifty days after Yom Kippur",
+   "said": [
+    {
+     "k": "found",
+     "t": "In Ethiopia the community met on a mountain, fasted, prayed and renewed the covenant with God and the Torah.",
+     "s": 0
+    },
+    {
+     "k": "found",
+     "t": "In Israel the day is kept on 29 Heshvan.",
+     "s": 1
+    }
+   ],
+   "src": [
+    {
+     "id": "source/article-73c8da00f3db",
+     "loc": "p. 5"
+    },
+    {
+     "id": "source/article-78f9a554ace1",
+     "loc": "p. 1"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "unfiled": "The page cites two articles whose licence has no version. No words of them are copied."
+  },
+  {
+   "id": "practice/weekly-torah-reading",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and dates and no copied words.",
+   "kind": "worship",
+   "label": "The weekly reading of the Torah",
+   "desc": "The Torah is read in 54 portions in the course of a year",
+   "facts": [
+    {
+     "k": "1 · Bereshit",
+     "v": "Genesis 1:1–6:8"
+    },
+    {
+     "k": "2 · Noach",
+     "v": "Genesis 6:9–11:32"
+    },
+    {
+     "k": "3 · Lech-Lecha",
+     "v": "Genesis 12:1–17:27"
+    },
+    {
+     "k": "4 · Vayera",
+     "v": "Genesis 18:1–22:24"
+    },
+    {
+     "k": "5 · Chayei Sara",
+     "v": "Genesis 23:1–25:18"
+    },
+    {
+     "k": "6 · Toldot",
+     "v": "Genesis 25:19–28:9"
+    },
+    {
+     "k": "7 · Vayetzei",
+     "v": "Genesis 28:10–32:3"
+    },
+    {
+     "k": "8 · Vayishlach",
+     "v": "Genesis 32:4–36:43"
+    },
+    {
+     "k": "9 · Vayeshev",
+     "v": "Genesis 37:1–40:23"
+    },
+    {
+     "k": "10 · Miketz",
+     "v": "Genesis 41:1–44:17"
+    },
+    {
+     "k": "11 · Vayigash",
+     "v": "Genesis 44:18–47:27"
+    },
+    {
+     "k": "12 · Vayechi",
+     "v": "Genesis 47:28–50:26"
+    },
+    {
+     "k": "13 · Shemot",
+     "v": "Exodus 1:1–6:1"
+    },
+    {
+     "k": "14 · Vaera",
+     "v": "Exodus 6:2–9:35"
+    },
+    {
+     "k": "15 · Bo",
+     "v": "Exodus 10:1–13:16"
+    },
+    {
+     "k": "16 · Beshalach",
+     "v": "Exodus 13:17–17:16"
+    },
+    {
+     "k": "17 · Yitro",
+     "v": "Exodus 18:1–20:23"
+    },
+    {
+     "k": "18 · Mishpatim",
+     "v": "Exodus 21:1–24:18"
+    },
+    {
+     "k": "19 · Terumah",
+     "v": "Exodus 25:1–27:19"
+    },
+    {
+     "k": "20 · Tetzaveh",
+     "v": "Exodus 27:20–30:10"
+    },
+    {
+     "k": "21 · Ki Tisa",
+     "v": "Exodus 30:11–34:35"
+    },
+    {
+     "k": "22 · Vayakhel",
+     "v": "Exodus 35:1–38:20"
+    },
+    {
+     "k": "23 · Pekudei",
+     "v": "Exodus 38:21–40:38"
+    },
+    {
+     "k": "24 · Vayikra",
+     "v": "Leviticus 1:1–5:26"
+    },
+    {
+     "k": "25 · Tzav",
+     "v": "Leviticus 6:1–8:36"
+    },
+    {
+     "k": "26 · Shmini",
+     "v": "Leviticus 9:1–11:47"
+    },
+    {
+     "k": "27 · Tazria",
+     "v": "Leviticus 12:1–13:59"
+    },
+    {
+     "k": "28 · Metzora",
+     "v": "Leviticus 14:1–15:33"
+    },
+    {
+     "k": "29 · Achrei Mot",
+     "v": "Leviticus 16:1–18:30"
+    },
+    {
+     "k": "30 · Kedoshim",
+     "v": "Leviticus 19:1–20:27"
+    },
+    {
+     "k": "31 · Emor",
+     "v": "Leviticus 21:1–24:23"
+    },
+    {
+     "k": "32 · Behar",
+     "v": "Leviticus 25:1–26:2"
+    },
+    {
+     "k": "33 · Bechukotai",
+     "v": "Leviticus 26:3–27:34"
+    },
+    {
+     "k": "34 · Bamidbar",
+     "v": "Numbers 1:1–4:20"
+    },
+    {
+     "k": "35 · Nasso",
+     "v": "Numbers 4:21–7:89"
+    },
+    {
+     "k": "36 · Beha'alotcha",
+     "v": "Numbers 8:1–12:16"
+    },
+    {
+     "k": "37 · Sh'lach",
+     "v": "Numbers 13:1–15:41"
+    },
+    {
+     "k": "38 · Korach",
+     "v": "Numbers 16:1–18:32"
+    },
+    {
+     "k": "39 · Chukat",
+     "v": "Numbers 19:1–22:1"
+    },
+    {
+     "k": "40 · Balak",
+     "v": "Numbers 22:2–25:9"
+    },
+    {
+     "k": "41 · Pinchas",
+     "v": "Numbers 25:10–30:1"
+    },
+    {
+     "k": "42 · Matot",
+     "v": "Numbers 30:2–32:42"
+    },
+    {
+     "k": "43 · Masei",
+     "v": "Numbers 33:1–36:13"
+    },
+    {
+     "k": "44 · Devarim",
+     "v": "Deuteronomy 1:1–3:22"
+    },
+    {
+     "k": "45 · Vaetchanan",
+     "v": "Deuteronomy 3:23–7:11"
+    },
+    {
+     "k": "46 · Eikev",
+     "v": "Deuteronomy 7:12–11:25"
+    },
+    {
+     "k": "47 · Re'eh",
+     "v": "Deuteronomy 11:26–16:17"
+    },
+    {
+     "k": "48 · Shoftim",
+     "v": "Deuteronomy 16:18–21:9"
+    },
+    {
+     "k": "49 · Ki Teitzei",
+     "v": "Deuteronomy 21:10–25:19"
+    },
+    {
+     "k": "50 · Ki Tavo",
+     "v": "Deuteronomy 26:1–29:8"
+    },
+    {
+     "k": "51 · Nitzavim",
+     "v": "Deuteronomy 29:9–30:20"
+    },
+    {
+     "k": "52 · Vayeilech",
+     "v": "Deuteronomy 31:1–31:30"
+    },
+    {
+     "k": "53 · Ha'azinu",
+     "v": "Deuteronomy 32:1–32:52"
+    },
+    {
+     "k": "54 · Vezot Haberakhah",
+     "v": "Deuteronomy 33:1–34:12"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "feast/shabbat"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/hebcal",
+     "loc": "the 54 portions"
+    }
+   ]
+  }
+ ]
+}
