@@ -1134,32 +1134,70 @@
   {
    "id": "axis/arts/synagogues-from-dura-and-beth-alpha-to",
    "under": "Arts",
-   "name": "synagogues from Dura and Beth Alpha to Kerala, Toledo, the wooden synagogues, Djerba, Curaçao and today"
+   "name": "synagogues from Dura and Beth Alpha to Kerala, Toledo, the wooden synagogues, Djerba, Curaçao and today",
+   "has": [
+    "object/regensburg-synagogue-met-336256",
+    "object/the-synagogue-met-371737",
+    "object/synagogue-in-jerusalem-met-679878",
+    "object/synagogue-in-london-met-744859",
+    "object/purim-in-the-portuguese-synagogue-met-848465",
+    "object/portuguese-synagogue-at-amsterdam-walters-13459",
+    "object/interior-of-a-synagogue-cleveland-111691",
+    "object/synagogue-courtyard-vilnius-cleveland-290521",
+    "object/synagogue-in-new-york-nga-56983"
+   ]
   },
   {
    "id": "axis/arts/mosaics-micrography-illuminated-haggadot-and-ketubot",
    "under": "Arts",
-   "name": "mosaics, micrography, illuminated Haggadot and ketubot"
+   "name": "mosaics, micrography, illuminated Haggadot and ketubot",
+   "has": [
+    "object/hebrew-bible-castile-met-773026",
+    "object/ketubah-kashan-met-921046"
+   ]
   },
   {
    "id": "axis/arts/torah-scrolls-crowns-pointers-ark-curtains-wimpels",
    "under": "Arts",
-   "name": "Torah scrolls, crowns, pointers, ark curtains, wimpels"
+   "name": "Torah scrolls, crowns, pointers, ark curtains, wimpels",
+   "has": [
+    "object/torah-crown-met-239512",
+    "object/torah-finials-tiflis-met-239519",
+    "object/torah-binder-met-633650",
+    "object/torah-finials-venice-met-666301",
+    "object/torah-ark-curtain-mantua-met-849457",
+    "object/torah-finials-galicia-met-903518",
+    "object/torah-pointer-met-921045",
+    "object/torah-ark-curtain-chios-met-931405",
+    "object/door-of-a-torah-ark-walters-18422",
+    "object/torah-scroll-walters-37519"
+   ]
   },
   {
    "id": "axis/arts/cemeteries-and-tombstones",
    "under": "Arts",
-   "name": "cemeteries and tombstones"
+   "name": "cemeteries and tombstones",
+   "has": [
+    "object/ossuary-walters-22346",
+    "object/jewish-cemetery-outside-amsterdam-nga-109791"
+   ]
   },
   {
    "id": "axis/arts/nusach-cantillation-piyyut-hazzanut-niggunim-klezmer-ladino",
    "under": "Arts",
-   "name": "nusach, cantillation, piyyut, hazzanut, niggunim, klezmer, Ladino song"
+   "name": "nusach, cantillation, piyyut, hazzanut, niggunim, klezmer, Ladino song",
+   "left": "The tables of the museums hold shofars and no recordings. No recording with a settled licence was opened."
   },
   {
    "id": "axis/arts/theatre-film-painting-photography",
    "under": "Arts",
-   "name": "theatre, film, painting, photography"
+   "name": "theatre, film, painting, photography",
+   "has": [
+    "object/the-jewish-boy-cleveland-145159",
+    "object/synagogue-courtyard-vilnius-cleveland-290521",
+    "object/grandmother-at-ellis-island-artic-118849",
+    "object/sketch-of-a-polish-jew-nga-178000"
+   ]
   },
   {
    "id": "axis/life/childhood-women-rabbis-and-lay-leaders-cantors",

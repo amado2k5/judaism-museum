@@ -19,20 +19,20 @@
    "no_second_source": 0
   },
   "holder": {
-   "records": 1,
-   "no_date": 1,
-   "no_place": 1,
-   "no_picture": 1,
+   "records": 5,
+   "no_date": 5,
+   "no_place": 5,
+   "no_picture": 5,
    "no_licence": 0,
-   "no_second_source": 1
+   "no_second_source": 5
   },
   "object": {
-   "records": 1,
+   "records": 100,
    "no_date": 0,
-   "no_place": 1,
-   "no_picture": 1,
+   "no_place": 74,
+   "no_picture": 100,
    "no_licence": 0,
-   "no_second_source": 1
+   "no_second_source": 100
   },
   "passage": {
    "records": 1,
@@ -59,12 +59,12 @@
    "no_second_source": 3
   },
   "source": {
-   "records": 96,
-   "no_date": 96,
-   "no_place": 96,
-   "no_picture": 96,
+   "records": 100,
+   "no_date": 100,
+   "no_place": 100,
+   "no_picture": 100,
    "no_licence": 0,
-   "no_second_source": 96
+   "no_second_source": 100
   },
   "tradition": {
    "records": 63,

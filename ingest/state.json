@@ -5,6 +5,7 @@
   "schema": "base",
   "selected-communities": "communities",
   "selected-first": "first",
+  "selected-objects": "objects",
   "selected-places": "places"
  },
  "heirs": {},
