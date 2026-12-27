@@ -1,0 +1,111 @@
+[
+ {
+  "family": "Gelasio",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/gelasio-var-latin-8874275ac0.woff2",
+  "bytes": 19464,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+2013-2014, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "dda4c3394b341418",
+  "licence": "text/OFL-gelasio.txt",
+  "copyright": "Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio)"
+ },
+ {
+  "family": "Gelasio",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/gelasio-var-latin-ext-1d0b14155f.woff2",
+  "bytes": 1004,
+  "range": "U+02BD",
+  "scripts": [
+   "latn"
+  ],
+  "source": "dda4c3394b341418",
+  "licence": "text/OFL-gelasio.txt",
+  "copyright": "Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio)"
+ },
+ {
+  "family": "Gelasio",
+  "weight": "400 700",
+  "style": "italic",
+  "subset": "latin",
+  "file": "text/gelasio-var-italic-latin-8017868756.woff2",
+  "bytes": 22992,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+2013-2014, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "2e341bd324338520",
+  "licence": "text/OFL-gelasio.txt",
+  "copyright": "Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio)"
+ },
+ {
+  "family": "Gelasio",
+  "weight": "400 700",
+  "style": "italic",
+  "subset": "latin-ext",
+  "file": "text/gelasio-var-italic-latin-ext-6207d1a49f.woff2",
+  "bytes": 1100,
+  "range": "U+02BD",
+  "scripts": [
+   "latn"
+  ],
+  "source": "2e341bd324338520",
+  "licence": "text/OFL-gelasio.txt",
+  "copyright": "Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio)"
+ },
+ {
+  "family": "Reddit Sans",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/reddit-sans-var-latin-4985c55105.woff2",
+  "bytes": 17992,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+2013-2014, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "8ef92320f886eeaa",
+  "licence": "text/OFL-redditsans.txt",
+  "copyright": ""
+ },
+ {
+  "family": "Noto Serif Hebrew",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "hebr",
+  "file": "text/noto-serif-hebrew-var-hebr-81aa99ec08.woff2",
+  "bytes": 9388,
+  "range": "U+0020, U+0591-0592, U+0594-0597, U+0599-059C, U+059E, U+05A0-05A1, U+05A3-05A5, U+05A7-05A9, U+05AE, U+05B0-05B2, U+05B4-05B9, U+05BB-05BE, U+05C0-05C3, U+05D0-05EA, U+200C-200F",
+  "script": "hebr",
+  "scripts": [
+   "arab",
+   "hebr"
+  ],
+  "source": "43e52a82eb53d26c",
+  "licence": "text/OFL-notoserifhebrew.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)"
+ },
+ {
+  "family": "Noto Serif Ethiopic",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "ethi",
+  "file": "text/noto-serif-ethiopic-var-ethi-dc5ca8bf46.woff2",
+  "bytes": 2716,
+  "range": "U+0020, U+120D, U+122B, U+1235, U+1264, U+1270, U+12A4-12A5",
+  "script": "ethi",
+  "scripts": [
+   "arab",
+   "ethi"
+  ],
+  "source": "4b8781113a75eb0c",
+  "licence": "text/OFL-notoserifethiopic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/ethiopic)"
+ }
+]

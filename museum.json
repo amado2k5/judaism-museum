@@ -1,0 +1,56 @@
+{
+ "country": {
+  "slug": "judaism",
+  "name": "Judaism",
+  "wikidata": "Q9268"
+ },
+ "engine": {
+  "ref": "e220443afaac31f5a539d1da43826cf0fe82b90b",
+  "sha": "e220443afaac31f5a539d1da43826cf0fe82b90b"
+ },
+ "lang": "en",
+ "title": "Judaism in Time",
+ "short_title": "Judaism",
+ "tagline": "A museum of Judaism: its texts, its year, its communities.",
+ "themes": {
+  "dark": "After dusk",
+  "light": "Before dusk"
+ },
+ "scripts": [
+  {
+   "id": "hebr",
+   "lang": "he"
+  },
+  {
+   "id": "ethi",
+   "lang": "am"
+  }
+ ],
+ "map": {
+  "frame": [
+   20,
+   10,
+   50,
+   45
+  ],
+  "known": {
+   "north_of": [
+    "place/jerusalem",
+    "place/elephantine"
+   ],
+   "east_of": [
+    "place/babylon",
+    "place/jerusalem"
+   ]
+  }
+ },
+ "floors": {
+  "connections": 1,
+  "same_point": 1,
+  "min_nodes": 5
+ },
+ "budgets": {
+  "scripts": 50000,
+  "fonts": 160000
+ }
+}

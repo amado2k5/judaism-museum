@@ -1,0 +1,107 @@
+{
+ "about": "The typefaces of the museum, from Google Fonts, each under the SIL Open Font License.",
+ "faces": [
+  {
+   "family": "Gelasio",
+   "file": "Gelasio[wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ]
+   },
+   "regular": {
+    "wght": 400
+   },
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ],
+   "licence": "OFL-gelasio.txt"
+  },
+  {
+   "family": "Gelasio",
+   "file": "Gelasio-Italic[wght].ttf",
+   "weight": "400 700",
+   "style": "italic",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ]
+   },
+   "regular": {
+    "wght": 400
+   },
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ],
+   "licence": "OFL-gelasio.txt"
+  },
+  {
+   "family": "Reddit Sans",
+   "file": "RedditSans[wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ]
+   },
+   "regular": {
+    "wght": 400
+   },
+   "fallback": [
+    "Arial",
+    "/System/Library/Fonts/Supplemental/Arial.ttf"
+   ],
+   "licence": "OFL-redditsans.txt"
+  },
+  {
+   "family": "Noto Serif Hebrew",
+   "file": "NotoSerifHebrew[wdth,wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "subsets": [
+    "hebr"
+   ],
+   "axes": {
+    "wght": [
+     400,
+     700
+    ],
+    "wdth": 100
+   },
+   "regular": {
+    "wght": 400,
+    "wdth": 100
+   },
+   "licence": "OFL-notoserifhebrew.txt"
+  },
+  {
+   "family": "Noto Serif Ethiopic",
+   "file": "NotoSerifEthiopic[wdth,wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "subsets": [
+    "ethi"
+   ],
+   "axes": {
+    "wght": [
+     400,
+     700
+    ],
+    "wdth": 100
+   },
+   "regular": {
+    "wght": 400,
+    "wdth": 100
+   },
+   "licence": "OFL-notoserifethiopic.txt"
+  }
+ ]
+}

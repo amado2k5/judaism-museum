@@ -9,3 +9,8 @@
 .env*
 .dev.vars*
 node_modules/
+# The engine is fetched by tools/engine.mjs
+/.engine
+/.venv/
+/dist/
+.wrangler/

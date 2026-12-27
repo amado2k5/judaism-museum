@@ -1,0 +1,29 @@
+{
+ "about": "One address of every page family of the first piece, and the parts that a script fills.",
+ "families": {
+  "home": "/",
+  "record": "/passage/genesis-1-1-to-2-3/",
+  "timeline": "/time/",
+  "index": "/all/place/",
+  "stories": "/stories/",
+  "about": "/about/",
+  "method": "/about/method/",
+  "search": "/search/"
+ },
+ "also": [
+  "/tradition/judaism/",
+  "/tradition/beta-israel/",
+  "/tradition/karaite-judaism/",
+  "/feast/passover/"
+ ],
+ "scripted": [
+  {
+   "fills": "search",
+   "page": "/search/#q=genesis",
+   "service": "search",
+   "ready": "[data-answered]",
+   "region": "#results",
+   "empty": "/search/#q=zzzz+qqqq"
+  }
+ ]
+}

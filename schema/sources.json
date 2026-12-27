@@ -1,0 +1,71 @@
+{
+ "about": "The sources of the first small piece.",
+ "sources": [
+  {
+   "id": "source/judaism-museum",
+   "kind": "reference",
+   "label": "Judaism in Time",
+   "desc": "The choices of this museum itself",
+   "lic": "cc0",
+   "url": "https://judaism.islam.museum/",
+   "publisher": "Judaism in Time"
+  },
+  {
+   "id": "source/wikidata",
+   "kind": "database",
+   "label": "Wikidata",
+   "desc": "The free knowledge base. Anyone can edit it; the museum takes names from it and no more",
+   "lic": "cc0",
+   "url": "https://www.wikidata.org/",
+   "publisher": "Wikimedia Foundation"
+  },
+  {
+   "id": "source/pleiades",
+   "kind": "gazetteer",
+   "label": "Pleiades",
+   "desc": "A gazetteer of ancient places",
+   "lic": "cc-by",
+   "url": "https://pleiades.stoa.org/downloads",
+   "publisher": "Pleiades"
+  },
+  {
+   "id": "source/met-open-access",
+   "kind": "museum-collection",
+   "label": "The Metropolitan Museum of Art, Open Access data",
+   "lic": "cc0",
+   "url": "https://github.com/metmuseum/openaccess",
+   "publisher": "The Metropolitan Museum of Art"
+  },
+  {
+   "id": "source/wlc",
+   "kind": "scripture",
+   "label": "Westminster Leningrad Codex, Open Scriptures Hebrew Bible",
+   "lic": "pd",
+   "url": "https://github.com/openscriptures/morphhb",
+   "publisher": "Open Scriptures",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/jps-1917",
+   "kind": "scripture",
+   "label": "The Holy Scriptures According to the Masoretic Text",
+   "lic": "pd",
+   "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+   "publisher": "Jewish Publication Society",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/hebcal",
+   "kind": "dataset",
+   "label": "Hebcal, the packages leyning 10.1.1 and core 6.17.2",
+   "desc": "Programs that compute the Hebrew calendar and its readings",
+   "lic": "read-only",
+   "url": "https://github.com/hebcal",
+   "publisher": "Hebcal"
+  }
+ ]
+}

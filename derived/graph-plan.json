@@ -1,0 +1,68 @@
+{
+ "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
+ "museum": "judaism",
+ "rev": "8bedf552598f1707",
+ "limits": {
+  "nodes": 200000,
+  "relationships": 400000,
+  "share": 0.85
+ },
+ "budget": {
+  "nodes": 170000,
+  "relationships": 340000
+ },
+ "records": 18,
+ "nodes": 10,
+ "relationships": 1,
+ "used_percent": {
+  "nodes": 0.01,
+  "relationships": 0
+ },
+ "labels": {
+  "Feast": 1,
+  "Object": 1,
+  "Passage": 1,
+  "Place": 3,
+  "Tradition": 3,
+  "Work": 1
+ },
+ "types": {
+  "PASSAGE_OF": 1
+ },
+ "steps": [
+  {
+   "name": "traditions, texts and feasts",
+   "records": 6,
+   "loaded": 6,
+   "left_out": 0
+  },
+  {
+   "name": "people and events",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  },
+  {
+   "name": "places",
+   "records": 3,
+   "loaded": 3,
+   "left_out": 0
+  },
+  {
+   "name": "objects",
+   "records": 1,
+   "loaded": 1,
+   "left_out": 0
+  }
+ ],
+ "left_out": {
+  "never": {
+   "source": 7
+  },
+  "no_step": 1,
+  "cut": 0,
+  "cut_by": null,
+  "relationships": 1
+ },
+ "properties": {}
+}

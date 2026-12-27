@@ -1,0 +1,1 @@
+{"id":"feast/passover","kind":"feast","label":"Passover","names":[{"t":"פֶּסַח","lang":"he"},{"t":"Pesach","lang":"he-Latn"}],"src":[{"id":"source/hebcal","loc":"the festivals named Pesach"}],"prov":{"by":"ingest/selected-first","v":2,"model":"claude-opus-5-6"}}

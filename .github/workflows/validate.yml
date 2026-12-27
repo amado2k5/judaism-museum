@@ -1,14 +1,20 @@
-# Runs on every pull request. No secret. It refuses books, scans, pictures, OCR text, macOS leftovers and large
-# files. The work is written once, in religions-engine.
+# Runs on every pull request and on main. No secret. The first job refuses books, scans, pictures, OCR text, macOS leftovers and large
+# files; the second runs the checks of the engine and builds the pages. The commit is the one that museum.json names.
 name: Validate
 on:
   pull_request:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
-concurrency:
-  group: validate-${{ github.ref }}
-  cancel-in-progress: true
 jobs:
   guard:
-    uses: amado2k5/religions-engine/.github/workflows/guard.yml@main
+    uses: amado2k5/religions-engine/.github/workflows/guard.yml@e220443afaac31f5a539d1da43826cf0fe82b90b
+    with:
+      max_bytes: 2500000
+      pictures: |
+        site/static/apple-touch-icon.png
+        site/static/share.jpg
+  validate:
+    uses: amado2k5/religions-engine/.github/workflows/museum-validate.yml@e220443afaac31f5a539d1da43826cf0fe82b90b
