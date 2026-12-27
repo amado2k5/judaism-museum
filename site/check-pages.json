@@ -1,22 +1,26 @@
 {
- "about": "One address of every page family of the first piece, and the parts that a script fills.",
+ "about": "One address of every page family, and the parts that a script fills.",
  "families": {
   "home": "/",
-  "record": "/passage/genesis-1-1-to-2-3/",
-  "timeline": "/time/",
-  "index": "/all/place/",
-  "letter": "/all/place/b/",
-  "kind": "/all/source/kind/gazetteer/",
-  "stories": "/stories/",
+  "feast": "/calendar/passover/",
+  "passage": "/texts/genesis-1-1-to-2-3/",
+  "tradition": "/communities/beta-israel/",
+  "place": "/centres/babylon/",
+  "object": "/things/torah-crown-met-239512/",
+  "record": "/work/genesis/",
+  "list-feast": "/calendar/",
+  "list-passage": "/texts/",
+  "list-tradition": "/communities/",
+  "list-place": "/centres/",
+  "list-object": "/things/",
+  "names": "/glossary/",
+  "letter": "/glossary/b/",
+  "sounds": "/sounds/",
   "about": "/about/",
   "method": "/about/method/",
   "search": "/search/"
  },
  "also": [
-  "/tradition/judaism/",
-  "/tradition/beta-israel/",
-  "/tradition/karaite-judaism/",
-  "/feast/passover/",
   "/about/support/"
  ],
  "scripted": [

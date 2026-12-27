@@ -180,7 +180,10 @@
     "mark": "#FBEFC2",
     "on_accent": "#FFFFFF",
     "focus_on_accent": "#FFFFFF"
-   }
+   },
+   "decor": [
+    "#C9B9D2"
+   ]
   },
   "dark": {
    "ground": "#2A1533",
@@ -264,7 +267,10 @@
     "mark": "#55461F",
     "on_accent": "#2A1533",
     "focus_on_accent": "#2A1533"
-   }
+   },
+   "decor": [
+    "#5A4168"
+   ]
   }
  },
  "map": {
