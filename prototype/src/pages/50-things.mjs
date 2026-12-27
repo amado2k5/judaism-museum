@@ -12,7 +12,7 @@ export default function (ctx) {
   const place = (o) => { const c = o.culture_place; return !c ? null : typeof c === 'string' ? c : Array.isArray(c) ? c.join('; ') : Object.values(c).join(', '); };
   const id = (o) => slug(`${o.title}-${o.catalogue_id}`);
   const link = (o) => o.object_url_web_constructed || o.object_url;
-  const noted = (o) => o.accession === '23.240' ? html`<p class="note">An ossuary is a box for bones. The record does not say that remains are in it.</p>` : o.accession === '89.4.372' ? html`<p class="note">The question mark is the museum’s own. The record does not say which community used it.</p>` : '';
+  const noted = (o) => o.accession === '23.240' ? html`<p class="note">An ossuary is a box for bones. The museum does not say that bones are in it.</p>` : o.accession === '89.4.372' ? html`<p class="note">The question mark is the museum’s own. The museum does not say which community used it.</p>` : '';
 
   /** Exact pieces of the owners' line, without private people who may be living. */
   const PIECES = { '23.240': ['given to the  Walters Art Museum, 1987.'], '64.181': ['Ben Ezra Synagogue, Cairo [removed during renovation, ca. 1900]', 'Walters Art Museum, 2000, by purchase [in conjunction with Yeshiva University Museum, New York City].'] };
@@ -27,12 +27,12 @@ export default function (ctx) {
 <p><a class="btn go" href="${BIBLE}">Open its page</a></p></section>
 <section class="band" aria-labelledby="h-list"><h2 id="h-list">The other objects</h2>
 ${table('The other objects', `${rest.length} objects, the oldest first. Titles, dates and places are in the words of the museums. No picture is shown, because nobody has looked at them for this museum yet.`, ['Object', 'Date', 'Culture or place, as the museum states', 'Material', 'Where it is now, and the source'],
-    rest.map((o) => html`<tr id="${id(o)}"><th scope="row">${o.title}</th><td>${o.date_text}</td><td>${place(o) || ph('place', 'the record gives none')}${noted(o)}</td><td>${o.medium}</td><td>${o.museum}, ${o.accession}${src({ title: link(o), licence: LIC[o.museum], checked: false })}</td></tr>`))}</section>
+    rest.map((o) => html`<tr id="${id(o)}"><th scope="row">${o.title}</th><td>${o.date_text}</td><td>${place(o) || ph('the place', 'the museum gives none')}${noted(o)}</td><td>${o.medium}</td><td>${o.museum}, ${o.accession}${src({ title: link(o), licence: LIC[o.museum], checked: false })}</td></tr>`))}</section>
 <section class="band mid" aria-labelledby="h-came"><h2 id="h-came">How they came there</h2>
-<p>Three of these records, all of the Walters Art Museum, say something about earlier owners. Names of private people who may be living are left out, and […] shows where.</p>
+<p>The Walters Art Museum says something about earlier owners of three objects. Names of private owners and dealers who may be living are left out, and […] shows where.</p>
 ${rest.filter((o) => o.provenance).map((o) => voice('record', html`<b>${o.museum}, on ${o.title}</b>`, html`<p>“${owners(o)}”</p>${src({ title: o.object_url, licence: LIC[o.museum], checked: false })}`))}
-<p>${ph('the earlier owners of the other objects, and how each object left them', 'the open records of the museums give none')}</p>
-<p>${ph('objects from Morocco, Iran, Ethiopia and the Ottoman lands', 'none was found in the open catalogues that were searched')}</p>
+<p>${ph('the earlier owners of the other objects, and how each object left them', 'the open data of the museums gives none')}</p>
+<p>${ph('objects from Morocco, Iran, Ethiopia and the Ottoman lands', 'we found none in the open catalogues that we searched')}</p>
 ${moves()}</section>`;
 
   const bible = () => html`
@@ -50,10 +50,10 @@ ${figure(ctx.pictures.song)}<p class="note">An AI agent read the lower lines as 
 ${voice('record', html`<b>${B.museum}</b>`, html`<dl class="facts"><dt>Title</dt><dd>${B.title}</dd><dt>Date</dt><dd>${B.date_text}</dd><dt>Made in</dt><dd>${B.culture_place.County}, ${B.culture_place.Country}</dd><dt>Material</dt><dd>${B.medium}</dd><dt>Size</dt><dd>${B.dimensions.split('\n').map((l) => html`<p>${l}</p>`)}</dd><dt>Number</dt><dd>${B.accession}</dd><dt>Credit</dt><dd>${B.credit_line}</dd></dl>
 ${src({ title: `The Metropolitan Museum of Art, open data, object ${B.catalogue_id}`, where: B.object_url, licence: LIC[B.museum], checked: false })}`)}</section>
 <section class="band mid" aria-labelledby="h-own"><h2 id="h-own">Who owned it</h2>
-<p>The open record names no earlier owner.</p>
+<p>The open data of the museum names no earlier owner.</p>
 <p>${ph('who owned this book from its making until 2018, and how it left each of them', 'the museum’s open data has no such line; this is the question to put to the museum, and it has not been sent yet')}</p></section>
 <section class="band mid" aria-labelledby="h-come"><h2 id="h-come">Still to come</h2>
-${list(ph('who wrote it, for whom, and who read from it', 'the record does not say'), ph('why the record says “before 1366”', 'the record gives no reason'))}
+${list(ph('who wrote it, for whom, and who read from it', 'the museum does not say'), ph('why the museum says “before 1366”', 'it gives no reason'))}
 <p>A leaf that its picture list gives to the same book stands on the page of <a href="/week/haazinu/">Ha’azinu</a>, also behind a choice.</p>
 ${moves()}</section>`;
 

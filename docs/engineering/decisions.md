@@ -12,9 +12,12 @@ One line each, with the reason. Decisions for all four museums are in `religions
 | 6 | 2026-12-26 | A printed copy leaves the Hebrew out unless the visitor asks for it. | Paper brings back the duty to put a text away with respect. |
 | 7 | 2026-12-26 | The museum writes "God". | It is a neutral museum text. "G-d" stays where an author writes it. |
 | 8 | 2026-12-26 | Noto Serif Hebrew for biblical text, Frank Ruhl Libre for other Hebrew. | It carries the full set of accents, and its licence text is complete. |
-| 9 | 2026-12-26 | The Hebrew date is computed by the browser and says so. | No tested calendar rule is harvested. It is not compared with a printed calendar yet. |
-| 10 | 2026-12-26 | The first hard page quotes the Tribunal of 1946 and nobody else yet. | It is a fact established by a court, and no testimony is harvested. |
+| 9 | 2026-12-26 | The Hebrew date is computed by the browser and says so. | No tested calendar rule is there yet. It is not compared with a printed calendar yet. |
+| 10 | 2026-12-26 | The first hard page quotes the Tribunal of 1946 and nobody else yet. | It is a fact established by a court, and no testimony is there yet. |
 | 11 | 2026-12-26 | Pictures that show or may show the divine name stand behind a note, and are never a preview. | Care flag `divine-name`. |
 | 12 | 2026-12-26 | The synagogue picture with recognisable visitors (Kochi) is not used; the empty room of Le Kef is. | Private living people are left out. |
 | 13 | 2026-12-26 | The leaf with a song in broken lines stands with its book, not beside Ha'azinu. | It reads as Exodus 15. No reader of Hebrew has confirmed that. |
 | 14 | 2026-12-26 | Miller projection, from Rome to Babylon in the prototype. | The points on file lie there. The map in step 2 must reach Ethiopia, Yemen, India, Central Asia and the Americas. |
+| 15 | 2026-12-26 | The week of seven stands only on the pages about time. Other pages have one line with today. | On every page it was furniture, and it looked like the numbered boxes of time at egypt.islam.museum. |
+| 16 | 2026-12-26 | The seventh cell keeps its double frame on every day; today is the filled cell. | Before, a today on Shabbat took the frame away from the one cell that has it for a reason. |
+| 17 | 2026-12-26 | The page on the Holocaust stands at `/remembrance/`, not under "Ask". | It is not a question. |

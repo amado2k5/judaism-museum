@@ -33,10 +33,9 @@ ${voice('teaching', html`<span><b>The Mishnah</b>, on the priests’ blessing</s
 <h2>Is a screen writing?</h2>
 <p>Teachers of several movements have answered. Most say that letters on a screen are not writing in this sense. Some ask for more care.</p>
 ${voice('view', html`<span><b>Orthodox</b>, Rabbi Jonathan Blass</span>`, html`<p>${S.get(24).says}</p>${cite(24)}`)}
-${voice('view', html`<span><b>Orthodox</b>, a stricter answer</span>`, html`<p>${S.get(28).says}</p>${cite(28)}`)}
 ${voice('view', html`<span><b>Conservative</b>, Rabbi Avram Israel Reisner</span>`, html`<p>Letters on a screen are shifting light, and a disk holds no letters. Once the text is printed, the question returns.</p>${cite(30)}<p>${S.get(17).says}</p>${cite(17)}`)}
 ${voice('view', html`<span><b>Reform</b>, the responsa committee of the American rabbis</span>`, html`<p>${S.get(31).says}</p>${cite(31)}<p>${S.get(15).says}</p>${cite(15)}`)}
-<p class="note">These four answers are told in our own words, not quoted.</p>
+<p class="note">These three answers are told in our own words, not quoted.</p>
 <h2>“God” or “G-d”</h2>
 ${voice('view', html`<span><b>For the hyphen</b>, Rabbi David Sperling</span>`, html`<p>${S.get(39).says.replace(/^FOR writing G-d: o/, 'O')}</p>${cite(39)}`)}
 ${voice('view', html`<span><b>Not needed</b>, Rabbi Ari Enkin</span>`, html`<p>${S.get(41).says}</p>${cite(41)}`)}

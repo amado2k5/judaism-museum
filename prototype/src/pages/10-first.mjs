@@ -19,7 +19,7 @@ export default function (ctx) {
 
 <section class="band mid" aria-labelledby="h-reading">
 <h2 id="h-reading">The reading of this week</h2>
-<p>${ph('the name and the limits of this week’s Torah reading, and which communities read it this week', 'the table of the weekly readings is not harvested yet')}</p>
+<p>${ph('the name and the limits of this week’s Torah reading, and which communities read it this week', 'we have no table of the weekly readings yet')}</p>
 <p class="note">Until it is, here are the first words of the book of Genesis, and the seven days that follow them.</p>
 ${facing(gen, { from: 0, to: 0, one: true, book: 'Genesis' })}
 ${printNote()}
@@ -32,7 +32,7 @@ ${days.map((d) => html`<li><a href="/texts/genesis-the-seven-days/#${d.id}"><bdi
 
 <section class="band mid" aria-labelledby="h-next">
 <h2 id="h-next">The next festival</h2>
-<p>${ph('the next festival, the days until it, and its date in the Hebrew calendar', 'no table of the festivals is harvested yet, and the calendar arithmetic is not tested')}</p>
+<p>${ph('the next festival, the days until it, and its date in the Hebrew calendar', 'we have no table of the festivals yet, and the calendar arithmetic is not tested')}</p>
 <p><a class="btn" href="/calendar/">The calendar</a> <a class="btn" href="/calendar/sukkot/">One festival: Sukkot</a></p>
 </section>
 

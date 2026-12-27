@@ -39,7 +39,7 @@ A record without a day leaves "To its day" out; it gets no invented one. Text pa
 ## A page with little material
 
 1. It opens by saying that little is on file, and that the gap is in our collecting. See `/communities/romaniotes/`.
-2. What is missing stands in brackets with its reason.
+2. What is missing is named where it is missing. The reasons stand together at the end of the page.
 3. A name, a source and one fact make an entry with its own anchor (`/communities/#cochin-jews`), not a page.
 4. Proposal for step 2: a page needs a voice from inside, a text, a dated object, or a place with a source for Jewish life there.
 

@@ -9,9 +9,9 @@ visitor has tried them. "Not there" is what would stop this person now.
 | **A child of about ten** | A festival heard of at school | `/calendar/` → `/calendar/sukkot/` → "To its day" | One festival, its names, its month | What children do then, a picture, a sound. No child has read a page. |
 | **Someone Jewish, religious or not** | "Are my people here?" | Search `קראים` → `/communities/karaites/` → "Ask": `/questions/who-belongs/` | Self-description has the first place, those who disagree the last | The voices. "Ashkenazi" finds nothing; no Sephardi, Moroccan or Iraqi entry. |
 | **A scholar** | A verse | `/texts/` → `/week/haazinu/#at=32:4` → vowels or accents → copy the reference → `/things/hebrew-bible-castile/` | Edition, translator, licence, a manuscript with its number | Commentaries, Targum, a second translation. The address keeps the verse, not the way it is shown. |
-| **A teacher** | A lesson, paper | `/questions/` → `/questions/the-holocaust/`; or `/texts/genesis-the-seven-days/` → print | A court's words, no picture. A sheet that says why the Hebrew is left out; a box brings it back. | Testimony; questions for pupils. `/questions/who-belongs/` is only a frame. |
+| **A teacher** | A lesson, paper | `/shared/` → `/remembrance/the-holocaust/`; or `/texts/genesis-the-seven-days/` → print | A court's words, no picture. A sheet that says why the Hebrew is left out; a box brings it back. | Testimony; questions for pupils. `/questions/who-belongs/` is only a frame. |
 | **Someone with one town in mind** | "Tzfat", "Djerba", "Ioannina" | Search `Tzfat` or `צפת` → `/centres/safed/` → the list of centres | The town in several spellings, and its point | The other two find nothing. All 11 places lie between Rome and Babylon. Safed has no Jewish history yet. |
-| **Someone sent by a search engine** | "Glückel of Hameln" | `/people/glikl/` → `/people/` → `/people/gershom-soncino/` | Who she was; each date with who states it, or that nobody does | Her own words. No link to Hamburg, Metz or Yiddish. |
+| **Someone sent by a search engine** | "Glikl of Hameln" | `/people/glikl/` → `/people/` → `/people/gershom-soncino/` | Who she was; each date with who states it, or that nobody does | Her own words. No link to Hamburg, Metz or Yiddish. |
 
 ## What walking them showed
 

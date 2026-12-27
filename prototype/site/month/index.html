@@ -19,11 +19,13 @@
 <header>
 <div class="top">
 <a class="name" href="/"><b>Judaism in Time</b> <span>a museum of Judaism</span></a>
-<nav aria-label="Parts of the museum"><ul><li><a href="/calendar/">Calendar</a></li><li><a href="/texts/">Texts</a></li><li><a href="/communities/">Communities</a></li><li><a href="/centres/">Centres</a></li><li><a href="/people/">People</a></li><li><a href="/questions/">Ask</a></li><li class="s"><a href="/search/">Search</a></li></ul></nav>
-<form class="find" role="search" action="/search/" data-ui="search" data-index="/search-index.json"><label class="vh" for="q">Search a name, a word, a day</label> <input id="q" name="q" type="search" placeholder="Search a name, a word, a day" autocomplete="off"><button type="submit">Search</button></form>
-<button class="theme" type="button" data-ui="theme" hidden>Theme</button>
+<nav aria-label="Parts of the museum"><ul><li><a href="/calendar/">Calendar</a></li><li><a href="/texts/">Texts</a></li><li><a href="/communities/">Communities</a></li></ul><ul><li><a href="/centres/">Centres</a></li><li><a href="/people/">People</a></li><li><a href="/questions/">Ask</a></li></ul></nav>
 </div>
-<ol class="week slim" data-week aria-label="The seven days of the week">
+<div class="under">
+
+<form class="find" role="search" action="/search/" data-ui="search" data-index="/search-index.json"><label class="vh" for="q">Search a name, a word, a day</label> <input id="q" name="q" type="search" placeholder="A name, a word, a day" autocomplete="off"><button type="submit">Search</button></form>
+</div>
+<ol class="week" data-week aria-label="The seven days of the week">
 <li data-day="0"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום ראשון</span> <span class="sm" aria-hidden="true">א׳</span></span> <span class="d-en">Sunday</span> <span class="d-date" data-d></span></li><li data-day="1"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום שני</span> <span class="sm" aria-hidden="true">ב׳</span></span> <span class="d-en">Monday</span> <span class="d-date" data-d></span></li><li data-day="2"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום שלישי</span> <span class="sm" aria-hidden="true">ג׳</span></span> <span class="d-en">Tuesday</span> <span class="d-date" data-d></span></li><li data-day="3"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום רביעי</span> <span class="sm" aria-hidden="true">ד׳</span></span> <span class="d-en">Wednesday</span> <span class="d-date" data-d></span></li><li data-day="4"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום חמישי</span> <span class="sm" aria-hidden="true">ה׳</span></span> <span class="d-en">Thursday</span> <span class="d-date" data-d></span></li><li data-day="5"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום שישי</span> <span class="sm" aria-hidden="true">ו׳</span></span> <span class="d-en">Friday</span> <span class="d-date" data-d></span></li><li data-day="6"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום שבת</span> <span class="sm" aria-hidden="true">ש׳</span></span> <span class="d-en">Saturday</span> <span class="d-date" data-d></span></li>
 </ol>
 <p class="weeknote" data-weeknote hidden></p>
@@ -33,18 +35,23 @@
 
 <section class="band mid"><p class="kick">The calendar</p><h1>The month of today</h1>
 <p class="today" data-ui="calendars" data-cals="hebrew,gregorian" data-names='{"hebrew":"Hebrew calendar","gregorian":"Civil calendar"}'>With scripts on, today’s date in the Hebrew calendar stands here. Without them, the names of the months stand below.</p>
-<p class="note">Your browser computes this date from the clock of your device. Nobody has compared it with a printed Jewish calendar yet. <span class="ph" data-placeholder role="note">[from what hour the Jewish day is counted, with its source: no source for the reckoning of the day is harvested yet]</span></p></section>
+<p class="note">Your browser computes this date from the clock of your device. Nobody has compared it with a printed Jewish calendar yet.</p>
+<p>The Jewish day begins in the evening, and lasts until the next evening.<cite class="src" data-unchecked>“Day”, Jewish Encyclopedia, vol. 4, p. 475 · https://www.jewishencyclopedia.com/articles/5007-day · told in our own words</cite></p><p>Your browser changes the date at midnight. So after sunset the Jewish day is already the next one.</p>
+<p>This is the calculated calendar. <a href="/calendar/#h-seen">Many Karaites begin the month when they see the new moon</a>.</p></section>
 <section class="band mid" aria-labelledby="h-names"><h2 id="h-names">The months by name</h2>
 <div class="scroll" role="region" aria-label="Table: The months in two years" tabindex="0"><table class="fit"><caption>The months in two years, one after the other, with the days that the calendar data gives to each. A dash means that the year has no month of that name.</caption>
 <thead><tr><th scope="col">Month</th><th scope="col">In Hebrew</th><th scope="col">Days in 5786</th><th scope="col">Days in 5787</th></tr></thead><tbody><tr><th scope="row"><a href="/calendar/#tishri">Tishri</a></th><td><bdi lang="he" dir="rtl">תשרי</bdi></td><td>30</td><td>30</td></tr><tr><th scope="row"><a href="/calendar/#heshvan">Heshvan</a></th><td><bdi lang="he" dir="rtl">חשוון</bdi></td><td>29</td><td>30</td></tr><tr><th scope="row"><a href="/calendar/#kislev">Kislev</a></th><td><bdi lang="he" dir="rtl">כסלו</bdi></td><td>30</td><td>30</td></tr><tr><th scope="row"><a href="/calendar/#tevet">Tevet</a></th><td><bdi lang="he" dir="rtl">טבת</bdi></td><td>29</td><td>29</td></tr><tr><th scope="row"><a href="/calendar/#shevat">Shevat</a></th><td><bdi lang="he" dir="rtl">שבט</bdi></td><td>30</td><td>30</td></tr><tr><th scope="row"><a href="/calendar/#adar">Adar</a></th><td><bdi lang="he" dir="rtl">אדר</bdi></td><td>29</td><td>–</td></tr><tr><th scope="row"><a href="/calendar/#adar">Adar I</a></th><td><bdi lang="he" dir="rtl">אדר א׳</bdi></td><td>–</td><td>30</td></tr><tr><th scope="row"><a href="/calendar/#adar">Adar II</a></th><td><bdi lang="he" dir="rtl">אדר ב׳</bdi></td><td>–</td><td>29</td></tr><tr><th scope="row"><a href="/calendar/#nisan">Nisan</a></th><td><bdi lang="he" dir="rtl">ניסן</bdi></td><td>30</td><td>30</td></tr><tr><th scope="row"><a href="/calendar/#iyar">Iyar</a></th><td><bdi lang="he" dir="rtl">אייר</bdi></td><td>29</td><td>29</td></tr><tr><th scope="row"><a href="/calendar/#sivan">Sivan</a></th><td><bdi lang="he" dir="rtl">סיוון</bdi></td><td>30</td><td>30</td></tr><tr><th scope="row"><a href="/calendar/#tamuz">Tamuz</a></th><td><bdi lang="he" dir="rtl">תמוז</bdi></td><td>29</td><td>29</td></tr><tr><th scope="row"><a href="/calendar/#av">Av</a></th><td><bdi lang="he" dir="rtl">אב</bdi></td><td>30</td><td>30</td></tr><tr><th scope="row"><a href="/calendar/#elul">Elul</a></th><td><bdi lang="he" dir="rtl">אלול</bdi></td><td>29</td><td>29</td></tr></tbody></table></div>
 <cite class="src" data-unchecked>Names and lengths of the months: Unicode CLDR 47.0, read through Intl in Node 25.4.0</cite>
-<p><span class="ph" data-placeholder role="note">[what begins and ends a month, and why some have 29 days and some 30: no source on the reckoning of the calendar is harvested yet]</span></p>
+<p><span class="ph" data-placeholder="79" data-why="we have no Jewish source on this yet"><span class="ph-w">To come:</span> why some months have 29 days and some 30</span></p>
 <p class="moves"><a class="btn" href="/">To its day</a> <a class="btn" href="/calendar/">Around the year</a> <a class="btn" href="/questions/">Ask</a></p></section>
+<section class="gaps band mid" aria-labelledby="gaps"><h2 id="gaps">Still to come on this page</h2><ul><li>we have no Jewish source on this yet</li></ul></section>
 </main>
 <footer class="foot">
-<div><p><b>Built by AI agents.</b> No person has yet checked the texts, the dates or the pictures of this prototype. <a href="/about/method/">How it was made, and what is not checked</a>.</p></div>
-<div><p><a href="/about/the-name/">How this museum treats the divine name</a>, on the screen and on paper.</p><p><a href="/glossary/">Every page by name</a> · <a href="/search/">Search</a></p></div>
-<div><p>One of five sister museums. Islam is told at <a href="https://islam.museum/">islam.museum</a>, in its own words.</p></div>
+<p>AI agents built this museum. No person has yet checked its texts, dates or pictures. <a href="/about/method/">How it was made</a></p>
+<p><a href="/about/the-name/">How the divine name is treated here</a>, on the screen and on paper</p>
+<p><a href="/glossary/">Every page by name</a></p>
+<p>Its sister museums are Buddhism, Christianity, Hinduism and <a href="https://islam.museum/">Islam</a>.</p>
+<button class="theme" type="button" data-ui="theme" hidden>Theme</button>
 </footer>
 <script type="module" src="/ui/boot.js"></script>
 <script type="module" src="/assets/judaism.js"></script>

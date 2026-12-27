@@ -22,11 +22,11 @@ export const wikiSrc = (s) => src({ title: s.source, where: s.url, licence: s.li
 /** The sentence of a record, whole, as Wikipedia has it. */
 export const sentence = (r, { hebrewIs, big = false } = {}) => voice('record', html`<b>Wikipedia, in English</b>`,
   html`${big ? html`<blockquote>“${marked(r.statement.text, hebrewIs)}”</blockquote>` : html`<p>“${marked(r.statement.text, hebrewIs)}”</p>`}${wikiSrc(r.statement)}`);
-export const leads = () => html`<p class="note">The sentences in quotation marks are from Wikipedia, and the names are from Wikidata. Anyone can edit both. They are leads for this prototype. The museum’s own records will rest on better sources.</p>`;
+export const leads = () => html`<p class="note">The sentences in quotation marks are from Wikipedia, and the names are from Wikidata. Anyone can edit both. They are a first step. The museum itself will rest on better sources.</p>`;
 export const fromFile = (text) => voice('record', html`<b>The file of the harvest</b>`, html`<p>${text}</p>`);
 
 /** The names of a record in their own scripts, for the right side of an entry or the head of a page. */
-export const ownNames = (r) => html`<ul class="own" aria-label="Names in the languages of the record">${Object.entries(r.names_own).map(([l, n]) => html`<li>${tt(n, l)} <small>${langName(l)}</small></li>`)}${(r.names_missing || []).map((l) => html`<li>${ph(`its name in ${langName(l)}`, 'the record has none')}</li>`)}</ul>`;
+export const ownNames = (r) => html`<ul class="own" aria-label="Names in the languages of the record">${Object.entries(r.names_own).map(([l, n]) => html`<li>${tt(n, l)} <small>${langName(l)}</small></li>`)}${(r.names_missing || []).map((l) => html`<li>${ph(`its name in ${langName(l)}`, 'Wikidata has none')}</li>`)}</ul>`;
 /** One entry of a list: the name, the names in their own scripts on the right, the text on the left. */
 export const entry = ({ id, title, url, own, body, place }) => html`<li class="entry" id="${id}"${raw(place ? ` data-place="${esc(place)}"` : '')}><h2>${url ? html`<a href="${url}">${title}</a>` : title}</h2>${own}<div class="body">${body}</div></li>`;
 

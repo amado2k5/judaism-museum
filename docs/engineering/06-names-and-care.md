@@ -28,7 +28,7 @@ The first four rows rest on the ground work's scope, the others on general knowl
 | Flag | What the design shows | The visitor's choice | State |
 |---|---|---|---|
 | `divine-name` | see below | short form; printing; opening a picture | **on a page:** `/week/haazinu/`, `/things/hebrew-bible-castile/` |
-| `victims` | A note first. No picture of the dead or of prisoners. | to go back, or to read on | **on a page:** `/questions/the-holocaust/` |
+| `victims` | A note first. No picture of the dead or of prisoners. | to go back, or to read on | **on a page:** `/remembrance/the-holocaust/` |
 | `living` | Only what a person made public in a role. Private people are cut, with "[…]". | none | **in part:** owners' names on `/things/` |
 | `human-remains` | No picture; a line on what is known. | none | **in part:** the ossuary on `/things/` |
 | `holy-figure` | Moses, David and others in Jewish art: inside pages only, with who made it and for whom; never in a preview. | to keep them closed | planned |

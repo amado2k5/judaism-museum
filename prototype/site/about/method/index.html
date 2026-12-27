@@ -19,14 +19,13 @@
 <header>
 <div class="top">
 <a class="name" href="/"><b>Judaism in Time</b> <span>a museum of Judaism</span></a>
-<nav aria-label="Parts of the museum"><ul><li><a href="/calendar/">Calendar</a></li><li><a href="/texts/">Texts</a></li><li><a href="/communities/">Communities</a></li><li><a href="/centres/">Centres</a></li><li><a href="/people/">People</a></li><li><a href="/questions/">Ask</a></li><li class="s"><a href="/search/">Search</a></li></ul></nav>
-<form class="find" role="search" action="/search/" data-ui="search" data-index="/search-index.json"><label class="vh" for="q">Search a name, a word, a day</label> <input id="q" name="q" type="search" placeholder="Search a name, a word, a day" autocomplete="off"><button type="submit">Search</button></form>
-<button class="theme" type="button" data-ui="theme" hidden>Theme</button>
+<nav aria-label="Parts of the museum"><ul><li><a href="/calendar/">Calendar</a></li><li><a href="/texts/">Texts</a></li><li><a href="/communities/">Communities</a></li></ul><ul><li><a href="/centres/">Centres</a></li><li><a href="/people/">People</a></li><li><a href="/questions/">Ask</a></li></ul></nav>
 </div>
-<ol class="week slim" data-week aria-label="The seven days of the week">
-<li data-day="0"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום ראשון</span> <span class="sm" aria-hidden="true">א׳</span></span> <span class="d-en">Sunday</span> <span class="d-date" data-d></span></li><li data-day="1"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום שני</span> <span class="sm" aria-hidden="true">ב׳</span></span> <span class="d-en">Monday</span> <span class="d-date" data-d></span></li><li data-day="2"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום שלישי</span> <span class="sm" aria-hidden="true">ג׳</span></span> <span class="d-en">Tuesday</span> <span class="d-date" data-d></span></li><li data-day="3"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום רביעי</span> <span class="sm" aria-hidden="true">ד׳</span></span> <span class="d-en">Wednesday</span> <span class="d-date" data-d></span></li><li data-day="4"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום חמישי</span> <span class="sm" aria-hidden="true">ה׳</span></span> <span class="d-en">Thursday</span> <span class="d-date" data-d></span></li><li data-day="5"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום שישי</span> <span class="sm" aria-hidden="true">ו׳</span></span> <span class="d-en">Friday</span> <span class="d-date" data-d></span></li><li data-day="6"><span class="d-he" lang="he" dir="rtl"><span class="lg">יום שבת</span> <span class="sm" aria-hidden="true">ש׳</span></span> <span class="d-en">Saturday</span> <span class="d-date" data-d></span></li>
-</ol>
-<p class="weeknote" data-weeknote hidden></p>
+<div class="under">
+<p class="todayline"><a href="/month/">Today</a> <span data-ui="calendars" data-cals="hebrew" data-names='{"hebrew":""}'>in the Hebrew calendar</span></p>
+<form class="find" role="search" action="/search/" data-ui="search" data-index="/search-index.json"><label class="vh" for="q">Search a name, a word, a day</label> <input id="q" name="q" type="search" placeholder="A name, a word, a day" autocomplete="off"><button type="submit">Search</button></form>
+</div>
+
 </header>
 <main id="main">
 <p class="crumb"><a href="/">This week</a> › <a href="/about/method/">How this museum was made</a></p>
@@ -38,14 +37,16 @@
 <p>No person has yet checked the texts, the names, the dates or the pictures. No member of any community has read the page about it. Where such a reader finds a fault, the museum is wrong, not the community.</p>
 <p>Nothing that you do here calls an AI model.</p></div></section>
 <section class="band mid" aria-labelledby="h-real"><h2 id="h-real">Real or marked</h2>
-<p>Every date, name, number and picture comes from a file with a named source, and the source stands beside it. What is missing shows as words in square brackets inside a dashed line, like this: <span class="ph" data-placeholder role="note">[what is to come: why it is not here yet]</span>. Nothing stands between the two.</p></section>
+<p>Every date, name, number and picture comes from a file with a named source, and the source stands beside it. What is missing is named, like this: <span class="ph" data-placeholder="8" data-why="this one is only an example"><span class="ph-w">To come:</span> a prayer in its own words</span>. The reasons stand together at the end of each page. Nothing stands between the two.</p></section>
 <section class="band mid" aria-labelledby="h-kinds"><h2 id="h-kinds">Kinds of sentence</h2>
 <p>A word and the shape of its frame say what kind of sentence follows. Colour is never the only sign.</p>
 <div class="voice" data-kind="tells"><div class="who"><span class="kind">The text tells</span> <b>a named text</b></div><p>What a text itself says. It is not a finding about the past.</p></div>
 <div class="voice" data-kind="teaching"><div class="who"><span class="kind">Teaching</span> <b>a named teacher or community</b></div><p>What a community or a teacher teaches.</p></div>
 <div class="voice" data-kind="finding"><div class="who"><span class="kind">Finding</span> <b>named researchers</b></div><p>What research or excavation has found.</p></div>
 <div class="voice" data-kind="view"><div class="who"><span class="kind">One view</span> <b>one side</b></div><p>What one side holds where people differ. The other sides stand beside it.</p></div>
-<div class="voice" data-kind="record"><div class="who"><span class="kind">A record states</span> <b>a named record, report or court</b></div><p>What a record states. What courts and commissions have established is stated as fact, never as one view among others.</p></div></section>
+<div class="voice" data-kind="witness"><div class="who"><span class="kind">A witness tells</span> <b>a person who was there</b></div><p>What a person who lived through something says about it. It is never set down as one view among others.</p></div>
+<div class="voice" data-kind="court"><div class="who"><span class="kind">A court found</span> <b>a named court or commission</b></div><p>What a court or a commission has established. It is a fact, never one view among others.</p></div>
+<div class="voice" data-kind="record"><div class="who"><span class="kind">A record states</span> <b>a named record or report</b></div><p>What a record states.</p></div></section>
 <section class="band mid" aria-labelledby="h-texts"><h2 id="h-texts">Texts</h2>
 <p>No verse was typed, completed or corrected from memory. A program copied each one from a named edition. The page of a text names its edition, its translator and its licence.</p>
 <p><a href="/about/the-name/">How this museum treats the divine name</a>, on the screen and on paper.</p></section>
@@ -58,15 +59,18 @@
 <section class="band" aria-labelledby="h-src"><h2 id="h-src">Sources</h2>
 <div class="scroll" role="region" aria-label="Table: Sources" tabindex="0"><table class="fit"><caption>What this prototype took, and from where.</caption>
 <thead><tr><th scope="col">Source</th><th scope="col">What was taken</th><th scope="col">Licence</th></tr></thead><tbody><tr><th scope="row">Westminster Leningrad Codex, Open Scriptures Hebrew Bible</th><td>The Hebrew of the texts</td><td>Public domain (text); CC BY 4.0 (its lemma and morphology, not used here)</td></tr><tr><th scope="row">The Holy Scriptures According to the Masoretic Text, Jewish Publication Society, 1917 (eBible engjps)</th><td>The English of the texts</td><td>Public domain (stated by eBible.org)</td></tr><tr><th scope="row">Wikidata</th><td>Names, dates and one point on the map</td><td>CC0</td></tr><tr><th scope="row">Wikipedia, in English</th><td>One sentence or two for each record, quoted exactly</td><td>CC BY-SA 4.0</td></tr><tr><th scope="row">Pleiades</th><td>Places of the ancient world</td><td>CC BY 3.0</td></tr><tr><th scope="row">Natural Earth</th><td>The land on the map</td><td>public domain</td></tr><tr><th scope="row">Four museums: the Met, the Walters, Chicago, Cleveland</th><td>The records of the objects</td><td>open data; the licence stands with each object</td></tr><tr><th scope="row">The Avalon Project</th><td>The judgment of the International Military Tribunal</td><td>Public domain by our reading (judgment of an international court); the Avalon Project claims rights in its own edition</td></tr></tbody></table></div>
-<p class="note">Wikipedia and Wikidata can be edited by anyone. They are leads for a prototype, not the ground of a museum.</p></section>
+<p class="note">Wikipedia and Wikidata can be edited by anyone. They are a first step, not the ground of a museum.</p></section>
 <section class="band mid" aria-labelledby="h-not"><h2 id="h-not">Not here yet</h2>
-<p><span class="ph" data-placeholder role="note">[readers from the communities, who check the pages about them: nobody has been asked yet]</span></p>
-<p><span class="ph" data-placeholder role="note">[sound: chant, song and speech: none has been listened to and checked for these pages]</span></p></section>
+<p><span class="ph" data-placeholder="9" data-why="nobody has been asked yet"><span class="ph-w">To come:</span> readers from the communities, who check the pages about them</span></p>
+<p><span class="ph" data-placeholder="10" data-why="none has been listened to and checked for these pages"><span class="ph-w">To come:</span> sound: chant, song and speech</span></p></section>
+<section class="gaps band mid" aria-labelledby="gaps"><h2 id="gaps">Still to come on this page</h2><ul><li>this one is only an example</li><li>nobody has been asked yet</li><li>none has been listened to and checked for these pages</li></ul></section>
 </main>
 <footer class="foot">
-<div><p><b>Built by AI agents.</b> No person has yet checked the texts, the dates or the pictures of this prototype. <a href="/about/method/">How it was made, and what is not checked</a>.</p></div>
-<div><p><a href="/about/the-name/">How this museum treats the divine name</a>, on the screen and on paper.</p><p><a href="/glossary/">Every page by name</a> · <a href="/search/">Search</a></p></div>
-<div><p>One of five sister museums. Islam is told at <a href="https://islam.museum/">islam.museum</a>, in its own words.</p></div>
+<p>AI agents built this museum. No person has yet checked its texts, dates or pictures. <a href="/about/method/">How it was made</a></p>
+<p><a href="/about/the-name/">How the divine name is treated here</a>, on the screen and on paper</p>
+<p><a href="/glossary/">Every page by name</a></p>
+<p>Its sister museums are Buddhism, Christianity, Hinduism and <a href="https://islam.museum/">Islam</a>.</p>
+<button class="theme" type="button" data-ui="theme" hidden>Theme</button>
 </footer>
 <script type="module" src="/ui/boot.js"></script>
 <script type="module" src="/assets/judaism.js"></script>

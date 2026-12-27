@@ -10,16 +10,16 @@ import { moves } from '../words.mjs';
 
 export default function (ctx) {
   const gen = ctx.content('genesis-1'), haz = ctx.content('haazinu'); const days = sevenDays(gen);
-  const commentary = voice('teaching', html`<b>${ph('the commentator, with place and years', 'no commentary is harvested yet')}</b>`, html`<p>${ph('the comment on this verse, in its own language and in a named translation', 'the commentaries of Rashi, Ibn Ezra, Nahmanides and others are on the list of the harvest, with their editions and licences still to be checked')}</p>`);
+  const commentary = voice('teaching', html`<b>${ph('the commentator, with place and years', 'we have no commentary yet')}</b>`, html`<p>${ph('the comment on this verse, in its own language and in a named translation', 'the commentaries of Rashi, Ibn Ezra, Nahmanides and others are on our list, with their editions and licences still to be checked')}</p>`);
   return {
     pages: {
       '/texts/': () => page({ path: '/texts/', title: 'Texts', desc: 'The texts of this prototype: Hebrew on the right, a named translation on the left.', crumb: [['/', 'This week'], ['/texts/', 'Texts']],
         body: html`<section class="band mid"><h1>Texts</h1><p class="lede">Hebrew on the right, a named translation on the left, the number between them.</p></section>
 <section class="band"><ul class="cells">
 <li><h2 class="h3"><a href="/texts/genesis-the-seven-days/">Genesis 1:1–2:3: the seven days</a></h2><p>${gen.versions[0].lines.length} verses in Hebrew and in the English of ${gen.versions[1].translator}.</p></li>
-<li><h2 class="h3"><a href="/week/haazinu/">Ha’azinu: Deuteronomy 32</a></h2><p>${haz.versions[0].lines.length} verses. The file of the harvest calls it one whole weekly portion.</p></li>
+<li><h2 class="h3"><a href="/week/haazinu/">Ha’azinu: Deuteronomy 32</a></h2><p>${haz.versions[0].lines.length} verses. Our own notes call it one whole weekly portion.</p></li>
 </ul>
-<p class="note">${ph('the Mishnah, the two Talmuds, the prayer book, the commentaries, and texts in Judeo-Arabic, Ladino and Yiddish', 'not harvested yet')}</p></section>` }),
+<p class="note">${ph('the Mishnah, the two Talmuds, the prayer book, the commentaries, and texts in Judeo-Arabic, Ladino and Yiddish', 'we do not have them yet')}</p></section>` }),
 
       '/texts/genesis-the-seven-days/': () => page({ path: '/texts/genesis-the-seven-days/', title: 'Genesis 1:1–2:3: the seven days', desc: 'The first 34 verses of Genesis in Hebrew and English, set as facing pages.', crumb: [['/', 'This week'], ['/texts/', 'Texts'], ['/texts/genesis-the-seven-days/', 'Genesis 1:1–2:3']],
         body: html`<section class="band mid"><p class="kick">${gen.reference_system}</p><h1>Genesis 1:1–2:3</h1>
@@ -29,8 +29,8 @@ ${choices(gen)}${printChoice()}</section>
 <section class="band">${facing(gen, { parts: days, book: 'Genesis', voices: { '1:1': commentary } })}</section>
 <section class="band" aria-labelledby="h-how"><h2 id="h-how">How to read this page</h2>
 ${voice('record', html`<b>This museum</b>`, html`<p>The Hebrew is the text of one named edition, copied by a program, letter for letter. The headings of the seven days are this museum’s; their words are taken from the verses themselves. “Letters only” and “with vowels” are made by leaving marks of the edition out; they do not show the spelling of any one scroll.</p>`)}
-${voice('record', html`<b>The file of the harvest</b>`, html`<p>${gen.warnings[1]}</p>`)}
-<p class="note">${ph('what the single letters at the end of some Hebrew verses mean', 'they are marks of the edition; a source that explains them is not harvested yet')} ${ph('where the weekly reading that begins here ends', 'the table of the weekly readings is not harvested yet')}</p>
+${voice('record', html`<b>Our own notes</b>`, html`<p>${gen.warnings[1]}</p>`)}
+<p class="note">${ph('what the single letters at the end of some Hebrew verses mean', 'they are marks of the edition; we have no source that explains them yet')} ${ph('where the weekly reading that begins here ends', 'we have no table of the weekly readings yet')}</p>
 <p class="note">Notes of the Hebrew edition on these verses: ${gen.notes_of_the_hebrew_edition.map(([r, n], i) => html`${i ? ' ' : ''}<b>${r}</b> ${n}`)}</p>
 ${editions(gen)}${moves('')}</section>` }),
 
@@ -38,17 +38,17 @@ ${editions(gen)}${moves('')}</section>` }),
         body: html`<section class="band mid"><p class="kick">A weekly reading · ${haz.reference_system}</p><h1>Ha’azinu <bdi lang="he" dir="rtl">${raw(haz.versions[0].lines[0][1].split(/\s+/)[0].replace(/[\u0591-\u05AF\u05BD]/g, ''))}</bdi></h1>
 <p class="lede">Deuteronomy 32:1–52.</p>
 <div class="warn"><b>This text holds the divine name.</b> The Hebrew shows it as the edition writes it. You can choose another way below. The English writes “the LORD”, as its translators did. <a href="/about/the-name/">How this museum treats the name</a>.</div>
-<p>${ph('in which week of the year this portion is read, and how each community reads it', 'the table of the weekly readings is not harvested yet')}</p>
+<p>${ph('in which week of the year this portion is read, and how each community reads it', 'we have no table of the weekly readings yet')}</p>
 ${choices(haz)}${printChoice()}</section>
 <section class="band">${facing(haz, { book: 'Deuteronomy' })}</section>
 <section class="band" aria-labelledby="h-song"><h2 id="h-song">A song on the page</h2>
-${voice('record', html`<b>The file of the harvest</b>`, html`<p>${haz.title}.</p><p>${haz.warnings[0]}</p>`)}
+${voice('record', html`<b>Our own notes</b>`, html`<p>${haz.title}.</p><p>${haz.warnings[0]}</p>`)}
 <p class="note">So this page does not yet set the song in two columns: ${ph('the layout of the song in a Torah scroll, with a source', 'the rule is to be cited before it is shown')}</p>
 <p class="note"><a href="/things/hebrew-bible-castile/">A medieval leaf with another song set in broken lines</a>.</p>
 
 <p class="note">Notes of the Hebrew edition on these verses: ${haz.notes_of_the_hebrew_edition.map(([r, n], i) => html`${i ? ' ' : ''}<b>${r}</b> <bdi lang="he" dir="rtl">${n}</bdi>`)}</p>
 <h2>Sound</h2>
-<p>${ph('this reading chanted, in the ways of several communities, each with the reader’s name, the place and the year', 'no recording of a reading of this length is harvested yet')}</p>
+<p>${ph('this reading chanted, in the ways of several communities, each with the reader’s name, the place and the year', 'we have no recording of a reading of this length yet')}</p>
 ${editions(haz)}${moves('')}</section>` }),
     },
     records: [

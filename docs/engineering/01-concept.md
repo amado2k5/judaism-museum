@@ -15,7 +15,7 @@ Sabbath, even where they keep it differently or not at all. A country, a languag
 
 | In time | In the museum |
 |---|---|
-| The seventh day stands apart | At the head of every page: a week of seven, its seventh cell apart |
+| The seventh day stands apart | On the pages about time: a week of seven, its seventh cell apart |
 | The day begins at evening | The colours are those of dusk |
 | A reading for each week | `/week/…`: a portion on facing pages, Hebrew right, English left |
 | The year | The calendar holds festivals, fasts and days of memory, with the communities that keep each |

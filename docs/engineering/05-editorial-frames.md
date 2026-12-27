@@ -44,7 +44,7 @@ source before a page says it.
 
 ## In the prototype
 
-- `/questions/the-holocaust/` states the fact first and quotes the judgment of 1946, and nobody else yet. The places for victims, survivors, resistance and
+- `/remembrance/the-holocaust/` states the fact first and quotes the judgment of 1946, and nobody else yet. The places for victims, survivors, resistance and
   rescue are marked and empty: without them the page is not ready for the public.
 - `/questions/who-belongs/` is only a frame.
 - `/centres/safed/` leaves one half-sentence of its source out, because it settles a present dispute in passing. It says so.
