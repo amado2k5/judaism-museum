@@ -1,0 +1,50 @@
+{
+ "about": "The order in which the records are loaded into the graph, the first ones first.",
+ "steps": [
+  {
+   "name": "traditions, texts and feasts",
+   "where": {
+    "cls": [
+     "tradition",
+     "passage",
+     "work",
+     "feast",
+     "practice"
+    ]
+   }
+  },
+  {
+   "name": "people and events",
+   "where": {
+    "cls": [
+     "person",
+     "event",
+     "state",
+     "group",
+     "topic",
+     "monument"
+    ]
+   }
+  },
+  {
+   "name": "places",
+   "where": {
+    "cls": [
+     "place"
+    ]
+   }
+  },
+  {
+   "name": "objects",
+   "where": {
+    "cls": [
+     "object"
+    ]
+   }
+  }
+ ],
+ "never": [
+  "media",
+  "source"
+ ]
+}

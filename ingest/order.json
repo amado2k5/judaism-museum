@@ -1,0 +1,16 @@
+{
+ "about": "The steps of the import, in their order.",
+ "steps": [
+  {
+   "name": "base",
+   "run": "base",
+   "stage": "base"
+  },
+  {
+   "name": "first",
+   "run": "selected",
+   "stage": "objects",
+   "list": "first"
+  }
+ ]
+}

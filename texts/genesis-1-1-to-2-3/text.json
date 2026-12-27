@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "passage": "passage/genesis-1-1-to-2-3",
+ "title": "Genesis 1:1–2:3",
+ "system": "book, chapter:verse (Jewish numbering)",
+ "versions": [
+  "he-wlc",
+  "en-jps-1917"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "he-wlc",
+    "en-jps-1917"
+   ],
+   "why": "The English edition of 1917 is made after the Masoretic Text and prints its verse numbers.",
+   "source": "source/jps-1917"
+  }
+ ],
+ "notes": [
+  "The Hebrew carries vowels and accents; Torah scrolls have neither."
+ ]
+}

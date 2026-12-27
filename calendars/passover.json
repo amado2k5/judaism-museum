@@ -1,0 +1,162 @@
+{
+ "v": 1,
+ "id": "passover",
+ "calendar": "hebrew",
+ "title": "Passover, 2027 to 2036",
+ "rule": "Passover begins on 15 Nisan of the rabbinic calendar. A day begins at sunset on the evening before the date given.",
+ "source": "source/hebcal",
+ "maker": {
+  "name": "Hebcal",
+  "url": "https://github.com/hebcal",
+  "terms": "BSD-2-Clause and GPL-2.0-or-later; run to make the table, no code copied"
+ },
+ "tested": [
+  "two other computations of the Hebrew calendar"
+ ],
+ "limits": [
+  "Karaites and Samaritans count differently. Their days are not in this table.",
+  "The table was not compared with a printed calendar."
+ ],
+ "days": [
+  {
+   "feast": "feast/passover",
+   "on": "2027-04-22",
+   "until": "2027-04-29",
+   "local": "15 Nisan 5787",
+   "where": "outside Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2028-04-11",
+   "until": "2028-04-18",
+   "local": "15 Nisan 5788",
+   "where": "outside Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2029-03-31",
+   "until": "2029-04-07",
+   "local": "15 Nisan 5789",
+   "where": "outside Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2030-04-18",
+   "until": "2030-04-25",
+   "local": "15 Nisan 5790",
+   "where": "outside Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2031-04-08",
+   "until": "2031-04-15",
+   "local": "15 Nisan 5791",
+   "where": "outside Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2032-03-27",
+   "until": "2032-04-03",
+   "local": "15 Nisan 5792",
+   "where": "outside Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2033-04-14",
+   "until": "2033-04-21",
+   "local": "15 Nisan 5793",
+   "where": "outside Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2034-04-04",
+   "until": "2034-04-11",
+   "local": "15 Nisan 5794",
+   "where": "outside Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2035-04-24",
+   "until": "2035-05-01",
+   "local": "15 Nisan 5795",
+   "where": "outside Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2036-04-12",
+   "until": "2036-04-19",
+   "local": "15 Nisan 5796",
+   "where": "outside Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2027-04-22",
+   "until": "2027-04-28",
+   "local": "15 Nisan 5787",
+   "where": "Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2028-04-11",
+   "until": "2028-04-17",
+   "local": "15 Nisan 5788",
+   "where": "Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2029-03-31",
+   "until": "2029-04-06",
+   "local": "15 Nisan 5789",
+   "where": "Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2030-04-18",
+   "until": "2030-04-24",
+   "local": "15 Nisan 5790",
+   "where": "Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2031-04-08",
+   "until": "2031-04-14",
+   "local": "15 Nisan 5791",
+   "where": "Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2032-03-27",
+   "until": "2032-04-02",
+   "local": "15 Nisan 5792",
+   "where": "Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2033-04-14",
+   "until": "2033-04-20",
+   "local": "15 Nisan 5793",
+   "where": "Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2034-04-04",
+   "until": "2034-04-10",
+   "local": "15 Nisan 5794",
+   "where": "Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2035-04-24",
+   "until": "2035-04-30",
+   "local": "15 Nisan 5795",
+   "where": "Israel"
+  },
+  {
+   "feast": "feast/passover",
+   "on": "2036-04-12",
+   "until": "2036-04-18",
+   "local": "15 Nisan 5796",
+   "where": "Israel"
+  }
+ ]
+}

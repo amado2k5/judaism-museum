@@ -1,0 +1,35 @@
+{
+ "passages": [
+  {
+   "passage": "passage/genesis-1-1-to-2-3",
+   "file": "genesis-1-1-to-2-3.json",
+   "versions": [
+    {
+     "id": "he-wlc",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/wlc"
+    },
+    {
+     "id": "en-jps-1917",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/jps-1917"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "he-wlc",
+      "en-jps-1917"
+     ],
+     "why": "The English edition of 1917 is made after the Masoretic Text and prints its verse numbers.",
+     "source": "source/jps-1917"
+    }
+   ],
+   "notes": [
+    "The Hebrew carries vowels and accents; Torah scrolls have neither."
+   ]
+  }
+ ]
+}
