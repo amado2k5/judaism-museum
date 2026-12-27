@@ -11,6 +11,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "first"
+  },
+  {
+   "name": "places",
+   "run": "selected",
+   "stage": "objects",
+   "list": "places"
   }
  ]
 }

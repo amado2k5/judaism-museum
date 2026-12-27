@@ -4,9 +4,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/gelasio-var-latin-5a6428314a.woff2",
-  "bytes": 19516,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+2013-2014, U+201C-201D, U+2212",
+  "file": "text/gelasio-var-latin-1b7b8c6f0a.woff2",
+  "bytes": 20100,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E4, U+00E7, U+00E9, U+00F3, U+00FC, U+0131, U+2013-2015, U+2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -19,9 +19,24 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/gelasio-var-latin-ext-1d0b14155f.woff2",
-  "bytes": 1004,
-  "range": "U+02BD",
+  "file": "text/gelasio-var-latin-ext-a6ee4f474b.woff2",
+  "bytes": 1976,
+  "range": "U+0101, U+011F, U+02BD",
+  "scripts": [
+   "latn"
+  ],
+  "source": "dda4c3394b341418",
+  "licence": "text/OFL-gelasio.txt",
+  "copyright": "Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio)"
+ },
+ {
+  "family": "Gelasio",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/gelasio-var-latin-more-6cd1c55fb5.woff2",
+  "bytes": 1176,
+  "range": "U+0259",
   "scripts": [
    "latn"
   ],
@@ -34,9 +49,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin",
-  "file": "text/gelasio-var-italic-latin-964e42e40d.woff2",
-  "bytes": 22948,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+2013-2014, U+201C-201D, U+2212",
+  "file": "text/gelasio-var-italic-latin-aeb718373d.woff2",
+  "bytes": 23592,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E4, U+00E7, U+00E9, U+00F3, U+00FC, U+0131, U+2013-2015, U+2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -49,9 +64,24 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/gelasio-var-italic-latin-ext-6207d1a49f.woff2",
-  "bytes": 1100,
-  "range": "U+02BD",
+  "file": "text/gelasio-var-italic-latin-ext-0ee03de1ca.woff2",
+  "bytes": 2116,
+  "range": "U+0101, U+011F, U+02BD",
+  "scripts": [
+   "latn"
+  ],
+  "source": "2e341bd324338520",
+  "licence": "text/OFL-gelasio.txt",
+  "copyright": "Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio)"
+ },
+ {
+  "family": "Gelasio",
+  "weight": "400 700",
+  "style": "italic",
+  "subset": "latin-more",
+  "file": "text/gelasio-var-italic-latin-more-558167649b.woff2",
+  "bytes": 1188,
+  "range": "U+0259",
   "scripts": [
    "latn"
   ],
@@ -64,9 +94,39 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/reddit-sans-var-latin-9ffd7bc54d.woff2",
-  "bytes": 17992,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+2013-2014, U+201C-201D, U+2212",
+  "file": "text/reddit-sans-var-latin-69cd299f80.woff2",
+  "bytes": 18424,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E4, U+00E7, U+00E9, U+00F3, U+00FC, U+0131, U+2013-2015, U+2019, U+201C-201D, U+2212",
+  "scripts": [
+   "latn"
+  ],
+  "source": "8ef92320f886eeaa",
+  "licence": "text/OFL-redditsans.txt",
+  "copyright": ""
+ },
+ {
+  "family": "Reddit Sans",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/reddit-sans-var-latin-ext-779cdb9671.woff2",
+  "bytes": 1748,
+  "range": "U+0101, U+011F",
+  "scripts": [
+   "latn"
+  ],
+  "source": "8ef92320f886eeaa",
+  "licence": "text/OFL-redditsans.txt",
+  "copyright": ""
+ },
+ {
+  "family": "Reddit Sans",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/reddit-sans-var-latin-more-a50a7ca22f.woff2",
+  "bytes": 1132,
+  "range": "U+0259",
   "scripts": [
    "latn"
   ],

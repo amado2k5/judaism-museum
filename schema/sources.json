@@ -1,5 +1,5 @@
 {
- "about": "The sources of the first small piece.",
+ "about": "The sources of the museum.",
  "sources": [
   {
    "id": "source/judaism-museum",
@@ -66,6 +66,248 @@
    "lic": "read-only",
    "url": "https://github.com/hebcal",
    "publisher": "Hebcal"
+  },
+  {
+   "id": "source/gutenberg-14981",
+   "kind": "book",
+   "label": "The Itinerary of Benjamin of Tudela",
+   "desc": "Benjamin, of Tudela, active 12th century; Adler, Marcus Nathan, 1837-1911 (translator). The text of Project Gutenberg, book 14981",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/14981",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-43056",
+   "kind": "book",
+   "label": "History of the Jews, Vol. 1 (of 6)",
+   "desc": "Graetz, Heinrich, 1817-1891. The text of Project Gutenberg, book 43056",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/43056",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-43057",
+   "kind": "book",
+   "label": "History of the Jews, Vol. 2 (of 6)",
+   "desc": "Graetz, Heinrich, 1817-1891. The text of Project Gutenberg, book 43057",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/43057",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-43337",
+   "kind": "book",
+   "label": "History of the Jews, Vol. 3 (of 6)",
+   "desc": "Graetz, Heinrich, 1817-1891. The text of Project Gutenberg, book 43337",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/43337",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-43900",
+   "kind": "book",
+   "label": "History of the Jews, Vol. 4 (of 6)",
+   "desc": "Graetz, Heinrich, 1817-1891. The text of Project Gutenberg, book 43900",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/43900",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-45085",
+   "kind": "book",
+   "label": "History of the Jews, Vol. 5 (of 6)",
+   "desc": "Graetz, Heinrich, 1817-1891. The text of Project Gutenberg, book 45085",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/45085",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-13678",
+   "kind": "book",
+   "label": "Chapters on Jewish literature",
+   "desc": "Abrahams, Israel, 1858-1925. The text of Project Gutenberg, book 13678",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/13678",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-41547",
+   "kind": "book",
+   "label": "History of the Jews in Russia and Poland, Volume 1 [of 3] From the Beginning until the Death of Alexander I (1825)",
+   "desc": "Dubnow, Simon, 1860-1941; Friedlaender, Israel, 1876-1920 (translator). The text of Project Gutenberg, book 41547",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/41547",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-15729",
+   "kind": "book",
+   "label": "History of the Jews in Russia and Poland, Volume 2 [of 3] From the Death of Alexander I until the Death of Alexander III (1825-1894)",
+   "desc": "Dubnow, Simon, 1860-1941; Friedlaender, Israel, 1876-1920 (translator). The text of Project Gutenberg, book 15729",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/15729",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-47212",
+   "kind": "book",
+   "label": "History of the Jews in Russia and Poland, Volume 3 [of 3] From the Accession of Nicholas II until the Present Day",
+   "desc": "Dubnow, Simon, 1860-1941; Friedlaender, Israel, 1876-1920 (translator). The text of Project Gutenberg, book 47212",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/47212",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-64574",
+   "kind": "book",
+   "label": "History of the Jews in America From the Period of the Discovery of the New World to the Present Time",
+   "desc": "Wiernik, Peter, 1865-1936. The text of Project Gutenberg, book 64574",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/64574",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-26170",
+   "kind": "book",
+   "label": "Diaries of Sir Moses and Lady Montefiore, Volume 1 (of 2) Comprising Their Life and Work as Recorded in Their Diaries, from 1812 to 1883",
+   "desc": "Montefiore, Moses, Sir, 1784-1885; Montefiore, Judith Cohen, Lady, 1784-1862; Loewe, Louis, 1809-1888 (editor). The text of Project Gutenberg, book 26170",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/26170",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-52779",
+   "kind": "book",
+   "label": "Diaries of Sir Moses and Lady Montefiore, Volume 2 (of 2) Comprising Their Life and Work as Recorded in Their Diaries, from 1812 to 1883",
+   "desc": "Montefiore, Moses, Sir, 1784-1885; Montefiore, Judith Cohen, Lady, 1784-1862; Loewe, Louis, 1809-1888 (editor). The text of Project Gutenberg, book 52779",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/52779",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-27901",
+   "kind": "book",
+   "label": "Jewish Literature and Other Essays",
+   "desc": "Karpeles, Gustav, 1848-1909. The text of Project Gutenberg, book 27901",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/27901",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-58245",
+   "kind": "book",
+   "label": "The Jews among the Greeks and Romans",
+   "desc": "Radin, Max, 1880-1950. The text of Project Gutenberg, book 58245",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/58245",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-48890",
+   "kind": "book",
+   "label": "Studies in Judaism, First Series",
+   "desc": "Schechter, S. (Solomon), 1847-1915. The text of Project Gutenberg, book 48890",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/48890",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/gutenberg-57911",
+   "kind": "book",
+   "label": "Outlines of Jewish History from B.C. 586 to C.E. 1885",
+   "desc": "Magnus, Katie, Lady, 1844-1924; Friedländer, M. (Michael), 1833-1910 (editor). The text of Project Gutenberg, book 57911",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/57911",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/article-23d943d0836b",
+   "kind": "article",
+   "label": "The Jewish Archives in Harbin",
+   "desc": "Qiuping Guo, Weijie Guo. International Journal of Documentary Heritage, 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.71278/IJODH.2024.1.1.10",
+   "publisher": "International Journal of Documentary Heritage"
+  },
+  {
+   "id": "source/article-39efcc6dfd8d",
+   "kind": "article",
+   "label": "The Kingdoms of Ararat: Zvi Kasdoi, the Ten Lost Tribes, and Jewish National Identity",
+   "desc": "Aaron M. Schimmel. Iudaica Russica, 2025",
+   "lic": "link-only",
+   "url": "https://doi.org/10.31261/IR.2025.14.03",
+   "publisher": "Iudaica Russica"
+  },
+  {
+   "id": "source/article-4de1d449cb44",
+   "kind": "article",
+   "label": "Holistic Wisdom from Abrahamic Faiths’ Earliest Encounters with Ancient China: Towards a Constructive Chinese Natural Theology",
+   "desc": "Jacob Chengwei Feng. Religions, 2023",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel14091117",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-5070b66e6da3",
+   "kind": "article",
+   "label": "Transnationalism and Hybridity in Religious Practices during the Migration Process: The Zera Beta Israel in Ethiopia and Israel",
+   "desc": "Ravit Talmi-Cohn. Religions, 2022",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel14010034",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-8cc813d84e31",
+   "kind": "article",
+   "label": "Mountain Jewish Community of Kabardino-Balkaria from 1944 to 1965",
+   "desc": "A. A. Tatarov. 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.24224/2227-1295-2024-13-7-505-521"
+  },
+  {
+   "id": "source/article-b693496f04ce",
+   "kind": "article",
+   "label": "“How Do I See Myself? It’s Complicated”: Qualitatively Eliciting, Analyzing and Understanding Individuals’ Self-Attitudes towards Identity in an Australian Jewish Community",
+   "desc": "Jennifer Creese. Societies, 2022",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/soc12050132",
+   "publisher": "Societies"
+  },
+  {
+   "id": "source/article-ca5966a47fbb",
+   "kind": "article",
+   "label": "Shared Religious Soundscapes: Indian Rāga Music in Jewish, Christian, and Islamic Devotion in South Asia",
+   "desc": "Guy L. Beck. Religions, 2023",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel14111406",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-fcd446569d4c",
+   "kind": "article",
+   "label": "Scholarship on South African Jews: state of the field*",
+   "desc": "Jewish Historical Studies: Transactions of the Jewish Historical Society of England, 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.14324/111.444.jhs.2024v55.09",
+   "publisher": "Jewish Historical Studies: Transactions of the Jewish Historical Society of England"
+  },
+  {
+   "id": "source/article-ffef62cb1b9c",
+   "kind": "article",
+   "label": "The Linguistic Diversity of Mountain Jews in Azerbaijan. The Judeo–Tat Language in the Regional Linguistic Context",
+   "desc": "Kamelia Marta Penkowska. Cognitive Studies | Études cognitives, 2022",
+   "lic": "link-only",
+   "url": "https://doi.org/10.11649/cs.2659",
+   "publisher": "Cognitive Studies | Études cognitives"
+  },
+  {
+   "id": "source/geonames",
+   "kind": "gazetteer",
+   "label": "GeoNames",
+   "desc": "A gazetteer of places of the whole world",
+   "lic": "cc-by",
+   "url": "https://www.geonames.org/",
+   "publisher": "GeoNames"
   }
  ]
 }

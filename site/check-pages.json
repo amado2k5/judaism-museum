@@ -18,7 +18,10 @@
   "sounds": "/sounds/",
   "about": "/about/",
   "method": "/about/method/",
-  "search": "/search/"
+  "search": "/search/",
+  "person": "/people/benjamin-of-tudela/",
+  "list-person": "/people/",
+  "connections": "/people/benjamin-of-tudela/i-related-to/"
  },
  "also": [
   "/about/support/"

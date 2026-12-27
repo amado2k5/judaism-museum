@@ -20,7 +20,7 @@
   {
    "id": "tradition/beta-israel",
    "file": "texts/samples/prototype-records.json",
-   "kind": "sect",
+   "kind": "family",
    "label": "Beta Israel",
    "names": [
     {
@@ -93,7 +93,7 @@
   },
   {
    "id": "feast/passover",
-   "file": "texts/samples/hebrew-calendar-5787-5796.json",
+   "unfiled": "The harvest gives this file the class permissive (BSD-2-Clause) since 27 December 2026, and the engine has no such class yet. The record holds names and no copied words.",
    "kind": "feast",
    "label": "Passover",
    "names": [
