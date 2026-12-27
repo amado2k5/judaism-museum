@@ -1,0 +1,50 @@
+# Second reading
+
+An AI, Gemini, read the pages of order R-04 on 27 December 2026, with the lines of the sources that were printed below them. The writer of the pages, also an AI, then opened each source in the harvest and decided. **No person has checked anything.** The three reports stand beside this file, as Gemini wrote them.
+
+"Kept" means that the source carries the sentence, at the place named. Many remarks came from the packets, which did not print every line that carries a sentence.
+
+## Report a
+
+| Page | Outcome |
+|---|---|
+| judaism | Corrected: the page now says that a study quotes a scholar, and that “whites” is his word (Religions 2020, 11, 87, p. 1). |
+| sephardi-jews | Corrected: the sixteenth and seventeenth centuries, and "word for word", were added (p. 1). |
+| spanish-and-portuguese-jews | Corrected: the quotation now runs to the full stop. |
+| crypto-jews | Kept: the study was published on 2 February 2015 (p. 1). |
+| iraqi-jews | Corrected: the page says that the author argues this (pp. 1–2). |
+| iranian-jews | Corrected: the visit of 1873 and the decree of the shah are told as the study tells them (pp. 1–2). |
+| yemenite-jews | Corrected: the quotation was left out, and the page says in its own words what Graetz writes. |
+| libyan-jews | Corrected: the discrimination under Italy and its growth under Badoglio are told apart (p. 1). |
+| egyptian-jews | Corrected: the page names the garrison at Elephantine and no longer an unbroken line. |
+
+## Report b
+
+| Page | Outcome |
+|---|---|
+| romaniote-jews | Corrected: the quotation with the doubled words was left out, and its fact is told in the museum's words. |
+| beta-israel | Kept: “Days of Joy” stands on p. 2 and p. 3 of the article, and the grandfather, Abba Djan Mengesha, on p. 3. The garbled words had been mended before the report came. |
+| cochin-jews | Corrected: the quotation was left out. The year 490 is told as the telling of Heinrich Graetz in a history printed in 1893, and the page says that the museum has seen no study of the date. |
+| bene-israel | Corrected: the day after Yom Kippur, and the alms, were added (p. 9). |
+| samaritans | Kept: the rabbinic decree of 1985 stands on p. 2 of the article, after Corinaldi 2000. |
+| orthodox-judaism | Corrected: the quotation was left out, and the page says that it is a cookery book. |
+| hasidism | Corrected: p. 2 calls the view of the dynasty, and the fathers of the dynasty, one of the central foundations of Hasidism. The sentence now says this and no more. |
+| chabad | Corrected: "took over the leadership in 1950" (p. 2). |
+| satmar | Corrected: the sentence names Rabbi Yoel Teitelbaum. The day of his coming stands on p. 5. |
+| mitnagdim | Corrected: the quotation ends earlier, at a full stop. |
+| conservative-judaism | Kept: the article gives the Hebrew sense of the name on p. 1, and Argentina at the end of the 1950s on p. 2. |
+
+## Report c
+
+| Page | Outcome |
+|---|---|
+| african-hebrew-israelites | Kept: the study of 2019 (p. 1) says that they identify as descendants of the Israelites and do not practise Judaism. Each number leads to the source that carries the sentence; the packet listed the sources in another order. |
+| khazars, Samuel Kohn | Corrected: the article does not say that a scholar doubted the conversion. It says that Gyula Nagy criticised Kohn's argument and method (p. 4). |
+| khazars, the year 2026 | Kept: the article was published on 14 October 2026 (p. 1). |
+| jewish-refugees-in-shanghai | Kept: p. 8 tells of the differences of culture and language, and of the part that the refugees had in the growth of the city. |
+| menasseh-ben-israel, mary-antin, kaufmann-kohler, solomon-schechter, flavius-josephus, baal-shem-tov | Kept, with the lines of the text file now named. The years of birth and death are those of the catalogue of Project Gutenberg, and the page says so. |
+| michael-friedlander | Corrected: the book does not call him a teacher. The page says that he signed the preface at Jews’ College. |
+| ahad-haam, the label "Arabic" | Corrected: the curly apostrophe in the name made the site show a second form with this label. The name now has a straight one. |
+| ahad-haam, the other facts | Kept: the note at line 531 and line 4078 of the text file. |
+| mordecai-kaplan | Corrected: the book of 1915 cannot carry the founding of Reconstructionist Judaism. Wikidata does, and the connection now cites it. His post stands at line 11800. |
+| benjamin-of-tudela | Kept: each of the towns cites its own place in the Itinerary. |

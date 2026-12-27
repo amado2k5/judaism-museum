@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "judaism",
- "rev": "ff83ba2ab389ff5c",
+ "rev": "01ab63b930af350f",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,17 +11,17 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 269,
- "nodes": 172,
- "relationships": 177,
+ "records": 376,
+ "nodes": 271,
+ "relationships": 240,
  "used_percent": {
-  "nodes": 0.09,
-  "relationships": 0.04
+  "nodes": 0.14,
+  "relationships": 0.06
  },
  "labels": {
   "Feast": 1,
   "Group": 2,
-  "Object": 1,
+  "Object": 100,
   "Passage": 1,
   "Person": 12,
   "Place": 91,
@@ -29,15 +29,17 @@
   "Work": 1
  },
  "types": {
-  "FOUNDED_BY": 1,
+  "DEPICTS": 12,
+  "FOUNDED_BY": 2,
   "FOUNDED_IN": 1,
-  "FOUNDER_OF": 2,
+  "FOUNDER_OF": 1,
   "GREW_FROM": 2,
   "LIVED_IN": 74,
+  "MADE_IN": 7,
   "MEMBER_OF": 5,
   "PART_OF": 49,
   "PASSAGE_OF": 1,
-  "RELATED_TO": 41,
+  "RELATED_TO": 85,
   "WORKED_IN": 1
  },
  "steps": [
@@ -61,19 +63,19 @@
   },
   {
    "name": "objects",
-   "records": 1,
-   "loaded": 1,
+   "records": 100,
+   "loaded": 100,
    "left_out": 0
   }
  ],
  "left_out": {
   "never": {
-   "source": 96
+   "source": 100
   },
-  "no_step": 1,
+  "no_step": 5,
   "cut": 0,
   "cut_by": null,
-  "relationships": 1
+  "relationships": 100
  },
  "properties": {}
 }

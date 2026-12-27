@@ -23,6 +23,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "communities"
+  },
+  {
+   "name": "objects",
+   "run": "selected",
+   "stage": "objects",
+   "list": "objects"
   }
  ]
 }

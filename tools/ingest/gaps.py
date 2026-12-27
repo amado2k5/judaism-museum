@@ -113,6 +113,19 @@ LEFT |= {
  F + 'membership-disputed/patrilineal-descent-and-conversion-each-movement-in': 'No text of the movements on this question stands in the harvest.',
 }
 
+# --- R-07: the objects
+A = 'axis/arts/'
+HAS |= {
+ A + 'synagogues-from-dura-and-beth-alpha-to': ["object/regensburg-synagogue-met-336256", "object/the-synagogue-met-371737", "object/synagogue-in-jerusalem-met-679878", "object/synagogue-in-london-met-744859", "object/purim-in-the-portuguese-synagogue-met-848465", "object/portuguese-synagogue-at-amsterdam-walters-13459", "object/interior-of-a-synagogue-cleveland-111691", "object/synagogue-courtyard-vilnius-cleveland-290521", "object/synagogue-in-new-york-nga-56983"],
+ A + 'mosaics-micrography-illuminated-haggadot-and-ketubot': ["object/hebrew-bible-castile-met-773026", "object/ketubah-kashan-met-921046"],
+ A + 'torah-scrolls-crowns-pointers-ark-curtains-wimpels': ["object/torah-crown-met-239512", "object/torah-finials-tiflis-met-239519", "object/torah-binder-met-633650", "object/torah-finials-venice-met-666301", "object/torah-ark-curtain-mantua-met-849457", "object/torah-finials-galicia-met-903518", "object/torah-pointer-met-921045", "object/torah-ark-curtain-chios-met-931405", "object/door-of-a-torah-ark-walters-18422", "object/torah-scroll-walters-37519"],
+ A + 'cemeteries-and-tombstones': ["object/ossuary-walters-22346", "object/jewish-cemetery-outside-amsterdam-nga-109791"],
+ A + 'theatre-film-painting-photography': ["object/the-jewish-boy-cleveland-145159", "object/synagogue-courtyard-vilnius-cleveland-290521", "object/grandmother-at-ellis-island-artic-118849", "object/sketch-of-a-polish-jew-nga-178000"],
+}
+LEFT |= {
+ A + 'nusach-cantillation-piyyut-hazzanut-niggunim-klezmer-ladino': 'The tables of the museums hold shofars and no recordings. No recording with a settled licence was opened.',
+}
+
 
 def main():
     f = ROOT / 'schema' / 'gaps.json'

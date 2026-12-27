@@ -916,6 +916,38 @@
    "inside": [
     "tradition/karaite-judaism"
    ]
+  },
+  {
+   "id": "source/walters-open-data",
+   "kind": "museum-collection",
+   "label": "The Walters Art Museum, open data",
+   "lic": "cc0",
+   "url": "https://github.com/WaltersArtMuseum/api-thewalters-org",
+   "publisher": "The Walters Art Museum"
+  },
+  {
+   "id": "source/cleveland-open-access",
+   "kind": "museum-collection",
+   "label": "The Cleveland Museum of Art, Open Access data",
+   "lic": "cc0",
+   "url": "https://github.com/ClevelandMuseumArt/openaccess",
+   "publisher": "The Cleveland Museum of Art"
+  },
+  {
+   "id": "source/artic-open-data",
+   "kind": "museum-collection",
+   "label": "The Art Institute of Chicago, data of its collection",
+   "lic": "cc0",
+   "url": "https://github.com/art-institute-of-chicago/api-data",
+   "publisher": "The Art Institute of Chicago"
+  },
+  {
+   "id": "source/nga-open-data",
+   "kind": "museum-collection",
+   "label": "National Gallery of Art, open data of its collection",
+   "lic": "cc0",
+   "url": "https://github.com/NationalGalleryOfArt/opendata",
+   "publisher": "National Gallery of Art"
   }
  ]
 }
