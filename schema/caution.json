@@ -1,7 +1,7 @@
 {
- "about": "Still to be written for this museum: these patterns match nothing.",
+ "about": "Words in a description or an occupation of Wikidata that send a person or an event to a second look. What they catch is not imported by a tool; it waits, and the report counts it. \"keep\" names an item that was looked at and may come in, with the reason.",
  "keep": [],
- "person_desc": "(?!)",
- "person_occupation": "(?!)",
- "event_desc": "(?!)"
+ "person_desc": "\\b(?:convict(?:ed|ion)?|sentenced|accused|alleged(?:ly)?|charged with|abus(?:e|er|ed|ive)|victims?|survivors?|murder(?:ed|er)?|assassin(?:ated)?|kidnapp?(?:ed|er)?|rap(?:e|ed|ist)|molest\\w*|sex(?:ual)? offend\\w*|fraud\\w*|criminal|terror\\w*|militants?|militia|paramilitary|insurgent|warlord|gunman|bomber|armed|extremists?|fascist|nazi|collaborator|war crim\\w*|genocide|perpetrator|executed|lynched|excommunicated|defrocked|controvers\\w*|cult|sect|self-proclaimed|self-styled|claimed to be|messiah claimant|false messiah|founder of (?:a|an|the) [\\w -]*(?:movement|sect|dynasty|community|settlement)|apostate|convert(?:ed)?|deported|death camp|concentration camp|ghetto|kapo|partisan|settler|informer|refusenik)\\b",
+ "person_occupation": "\\b(?:criminal|murderer|serial killer|terrorist|militant|warlord|war criminal|cult leader|faith healer|televangelist|guerrilla|insurgent|partisan|executioner|concentration camp|slave trader|slave owner|slaveholder|inquisitor|exorcist|psychic|medium|guru|godman|prostitute|sex worker|pornographic|drug trafficker|assassin|spy)\\b",
+ "event_desc": "\\b(?:massacre|pogrom|genocide|murders?|killings?|attack|bombing|shooting|arson|riots?|lynching|terror\\w*|abuse|scandal|trial|execution|suicide|self-immolation|forced conversion|expulsion|deportation|ethnic cleansing|war crimes?|persecution|clash(?:es)?|insurgency|battle|siege|destruction|demolition)\\b"
 }

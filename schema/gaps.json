@@ -1,5 +1,808 @@
 {
- "about": "The subjects that the museum must hold: the list is still to be written.",
+ "about": "The subjects that the museum must hold. \"wanted\" is the must-have list of the ground work, word for word: subjects to look for, and no claim of the museum. A row gets the ids of its records in \"has\", or a reason in \"left\".",
  "subjects": [],
- "left": []
+ "left": [],
+ "wanted": [
+  {
+   "id": "family/ashkenazi",
+   "under": "Families",
+   "name": "Ashkenazi"
+  },
+  {
+   "id": "family/ashkenazi/the-rhineland-worms-speyer-mainz",
+   "under": "Ashkenazi",
+   "name": "the Rhineland (Worms, Speyer, Mainz)"
+  },
+  {
+   "id": "family/ashkenazi/poland-and-lithuania",
+   "under": "Ashkenazi",
+   "name": "Poland and Lithuania"
+  },
+  {
+   "id": "family/ashkenazi/germany-bohemia-austria-hungary",
+   "under": "Ashkenazi",
+   "name": "Germany, Bohemia, Austria, Hungary"
+  },
+  {
+   "id": "family/ashkenazi/romania-ukraine-russia",
+   "under": "Ashkenazi",
+   "name": "Romania, Ukraine, Russia"
+  },
+  {
+   "id": "family/ashkenazi/western-yiddish-and-eastern-yiddish-worlds",
+   "under": "Ashkenazi",
+   "name": "Western Yiddish and Eastern Yiddish worlds"
+  },
+  {
+   "id": "family/sephardi",
+   "under": "Families",
+   "name": "Sephardi"
+  },
+  {
+   "id": "family/sephardi/jews-of-medieval-spain-and-portugal",
+   "under": "Sephardi",
+   "name": "Jews of medieval Spain and Portugal"
+  },
+  {
+   "id": "family/sephardi/the-expulsions-and-after",
+   "under": "Sephardi",
+   "name": "the expulsions and after"
+  },
+  {
+   "id": "family/sephardi/the-ottoman-lands-salonica-istanbul-izmir-sarajevo",
+   "under": "Sephardi",
+   "name": "the Ottoman lands (Salonica, Istanbul, Izmir, Sarajevo, Rhodes)"
+  },
+  {
+   "id": "family/sephardi/the-western-sephardim-amsterdam-london-hamburg-curacao",
+   "under": "Sephardi",
+   "name": "the Western Sephardim (Amsterdam, London, Hamburg, Curaçao)"
+  },
+  {
+   "id": "family/sephardi/conversos-and-crypto-jews-belmonte",
+   "under": "Sephardi",
+   "name": "conversos and crypto-Jews (Belmonte)"
+  },
+  {
+   "id": "family/mizrahi-and-other-communities-of-the-middle",
+   "under": "Families",
+   "name": "Mizrahi and other communities of the Middle East and Central Asia"
+  },
+  {
+   "id": "family/mizrahi-and-other-communities-of-the-middle/iraq-and-kurdistan",
+   "under": "Mizrahi and other communities of the Middle East and Central Asia",
+   "name": "Iraq and Kurdistan"
+  },
+  {
+   "id": "family/mizrahi-and-other-communities-of-the-middle/iran",
+   "under": "Mizrahi and other communities of the Middle East and Central Asia",
+   "name": "Iran"
+  },
+  {
+   "id": "family/mizrahi-and-other-communities-of-the-middle/syria-and-aleppo",
+   "under": "Mizrahi and other communities of the Middle East and Central Asia",
+   "name": "Syria and Aleppo"
+  },
+  {
+   "id": "family/mizrahi-and-other-communities-of-the-middle/yemen-and-aden",
+   "under": "Mizrahi and other communities of the Middle East and Central Asia",
+   "name": "Yemen and Aden"
+  },
+  {
+   "id": "family/mizrahi-and-other-communities-of-the-middle/bukhara",
+   "under": "Mizrahi and other communities of the Middle East and Central Asia",
+   "name": "Bukhara"
+  },
+  {
+   "id": "family/mizrahi-and-other-communities-of-the-middle/mountain-jews-of-the-caucasus",
+   "under": "Mizrahi and other communities of the Middle East and Central Asia",
+   "name": "Mountain Jews of the Caucasus"
+  },
+  {
+   "id": "family/mizrahi-and-other-communities-of-the-middle/georgia",
+   "under": "Mizrahi and other communities of the Middle East and Central Asia",
+   "name": "Georgia"
+  },
+  {
+   "id": "family/mizrahi-and-other-communities-of-the-middle/afghanistan",
+   "under": "Mizrahi and other communities of the Middle East and Central Asia",
+   "name": "Afghanistan"
+  },
+  {
+   "id": "family/north-africa-and-egypt",
+   "under": "Families",
+   "name": "North Africa and Egypt"
+  },
+  {
+   "id": "family/north-africa-and-egypt/morocco-algeria-tunisia-djerba-libya",
+   "under": "North Africa and Egypt",
+   "name": "Morocco, Algeria, Tunisia (Djerba), Libya"
+  },
+  {
+   "id": "family/north-africa-and-egypt/egypt-and-the-cairo-geniza",
+   "under": "North Africa and Egypt",
+   "name": "Egypt and the Cairo Geniza"
+  },
+  {
+   "id": "family/north-africa-and-egypt/amazigh-speaking-jews",
+   "under": "North Africa and Egypt",
+   "name": "Amazigh-speaking Jews"
+  },
+  {
+   "id": "family/italkim-and-romaniote",
+   "under": "Families",
+   "name": "Italkim and Romaniote"
+  },
+  {
+   "id": "family/italkim-and-romaniote/rome-and-the-italian-rite",
+   "under": "Italkim and Romaniote",
+   "name": "Rome and the Italian rite"
+  },
+  {
+   "id": "family/italkim-and-romaniote/venice-and-its-ghetto",
+   "under": "Italkim and Romaniote",
+   "name": "Venice and its ghetto"
+  },
+  {
+   "id": "family/italkim-and-romaniote/the-romaniotes-of-greece-ioannina",
+   "under": "Italkim and Romaniote",
+   "name": "the Romaniotes of Greece (Ioannina)"
+  },
+  {
+   "id": "family/beta-israel",
+   "under": "Families",
+   "name": "Beta Israel",
+   "has": [
+    "tradition/beta-israel"
+   ]
+  },
+  {
+   "id": "family/beta-israel/ethiopia-before-the-migrations-the-orit-in",
+   "under": "Beta Israel",
+   "name": "Ethiopia before the migrations, the Orit in Ge'ez, the kessim"
+  },
+  {
+   "id": "family/beta-israel/in-israel-today",
+   "under": "Beta Israel",
+   "name": "in Israel today"
+  },
+  {
+   "id": "family/india-and-east-asia",
+   "under": "Families",
+   "name": "India and East Asia"
+  },
+  {
+   "id": "family/india-and-east-asia/cochin",
+   "under": "India and East Asia",
+   "name": "Cochin"
+  },
+  {
+   "id": "family/india-and-east-asia/bene-israel",
+   "under": "India and East Asia",
+   "name": "Bene Israel"
+  },
+  {
+   "id": "family/india-and-east-asia/baghdadi-jews-of-bombay-calcutta-rangoon-and",
+   "under": "India and East Asia",
+   "name": "Baghdadi Jews of Bombay, Calcutta, Rangoon and Shanghai"
+  },
+  {
+   "id": "family/india-and-east-asia/kaifeng",
+   "under": "India and East Asia",
+   "name": "Kaifeng"
+  },
+  {
+   "id": "family/india-and-east-asia/refugees-in-shanghai",
+   "under": "India and East Asia",
+   "name": "refugees in Shanghai"
+  },
+  {
+   "id": "family/karaites",
+   "under": "Families",
+   "name": "Karaites",
+   "has": [
+    "tradition/karaite-judaism"
+   ]
+  },
+  {
+   "id": "family/karaites/karaites-of-egypt-israel-and-america",
+   "under": "Karaites",
+   "name": "Karaites of Egypt, Israel and America"
+  },
+  {
+   "id": "family/karaites/the-karaim-of-crimea-and-lithuania-in",
+   "under": "Karaites",
+   "name": "the Karaim of Crimea and Lithuania, in their own description"
+  },
+  {
+   "id": "family/samaritans",
+   "under": "Families",
+   "name": "Samaritans"
+  },
+  {
+   "id": "family/samaritans/mount-gerizim-and-holon-their-torah-and",
+   "under": "Samaritans",
+   "name": "Mount Gerizim and Holon, their Torah and their own account of their descent"
+  },
+  {
+   "id": "family/orthodox-and-haredi",
+   "under": "Families",
+   "name": "Orthodox and Haredi"
+  },
+  {
+   "id": "family/orthodox-and-haredi/modern-orthodox",
+   "under": "Orthodox and Haredi",
+   "name": "Modern Orthodox"
+  },
+  {
+   "id": "family/orthodox-and-haredi/the-lithuanian-yeshiva-world",
+   "under": "Orthodox and Haredi",
+   "name": "the Lithuanian yeshiva world"
+  },
+  {
+   "id": "family/orthodox-and-haredi/mussar",
+   "under": "Orthodox and Haredi",
+   "name": "Mussar"
+  },
+  {
+   "id": "family/orthodox-and-haredi/religious-zionists",
+   "under": "Orthodox and Haredi",
+   "name": "religious Zionists"
+  },
+  {
+   "id": "family/orthodox-and-haredi/sephardi-haredim",
+   "under": "Orthodox and Haredi",
+   "name": "Sephardi Haredim"
+  },
+  {
+   "id": "family/hasidism",
+   "under": "Families",
+   "name": "Hasidism"
+  },
+  {
+   "id": "family/hasidism/the-baal-shem-tov-and-the-early",
+   "under": "Hasidism",
+   "name": "the Baal Shem Tov and the early masters"
+  },
+  {
+   "id": "family/hasidism/chabad-breslov-satmar-ger-belz-and-other",
+   "under": "Hasidism",
+   "name": "Chabad, Breslov, Satmar, Ger, Belz and other courts"
+  },
+  {
+   "id": "family/hasidism/its-opponents-in-their-own-words",
+   "under": "Hasidism",
+   "name": "its opponents, in their own words"
+  },
+  {
+   "id": "family/reform-liberal-and-progressive",
+   "under": "Families",
+   "name": "Reform, Liberal and Progressive"
+  },
+  {
+   "id": "family/reform-liberal-and-progressive/germany-britain-the-united-states-and-the",
+   "under": "Reform, Liberal and Progressive",
+   "name": "Germany, Britain, the United States and the world union"
+  },
+  {
+   "id": "family/conservative-and-masorti",
+   "under": "Families",
+   "name": "Conservative and Masorti"
+  },
+  {
+   "id": "family/conservative-and-masorti/the-historical-school-the-united-states-israel",
+   "under": "Conservative and Masorti",
+   "name": "the historical school, the United States, Israel, Latin America"
+  },
+  {
+   "id": "family/reconstructionist-renewal-and-humanistic",
+   "under": "Families",
+   "name": "Reconstructionist, Renewal and Humanistic"
+  },
+  {
+   "id": "family/reconstructionist-renewal-and-humanistic/kaplans-circle",
+   "under": "Reconstructionist, Renewal and Humanistic",
+   "name": "Kaplan's circle"
+  },
+  {
+   "id": "family/reconstructionist-renewal-and-humanistic/havurot-and-renewal",
+   "under": "Reconstructionist, Renewal and Humanistic",
+   "name": "havurot and Renewal"
+  },
+  {
+   "id": "family/reconstructionist-renewal-and-humanistic/secular-humanistic-judaism",
+   "under": "Reconstructionist, Renewal and Humanistic",
+   "name": "secular humanistic Judaism"
+  },
+  {
+   "id": "family/secular-and-cultural-jews",
+   "under": "Families",
+   "name": "Secular and cultural Jews"
+  },
+  {
+   "id": "family/secular-and-cultural-jews/the-bund-and-yiddish-culture",
+   "under": "Secular and cultural Jews",
+   "name": "the Bund and Yiddish culture"
+  },
+  {
+   "id": "family/secular-and-cultural-jews/hebrew-culture",
+   "under": "Secular and cultural Jews",
+   "name": "Hebrew culture"
+  },
+  {
+   "id": "family/secular-and-cultural-jews/people-of-jewish-descent-without-belief",
+   "under": "Secular and cultural Jews",
+   "name": "people of Jewish descent without belief"
+  },
+  {
+   "id": "family/emerging-and-returning-communities",
+   "under": "Families",
+   "name": "Emerging and returning communities"
+  },
+  {
+   "id": "family/emerging-and-returning-communities/abayudaya-of-uganda",
+   "under": "Emerging and returning communities",
+   "name": "Abayudaya of Uganda"
+  },
+  {
+   "id": "family/emerging-and-returning-communities/lemba",
+   "under": "Emerging and returning communities",
+   "name": "Lemba"
+  },
+  {
+   "id": "family/emerging-and-returning-communities/igbo-jews",
+   "under": "Emerging and returning communities",
+   "name": "Igbo Jews"
+  },
+  {
+   "id": "family/emerging-and-returning-communities/bnei-menashe",
+   "under": "Emerging and returning communities",
+   "name": "Bnei Menashe"
+  },
+  {
+   "id": "family/emerging-and-returning-communities/descendants-of-conversos-in-latin-america",
+   "under": "Emerging and returning communities",
+   "name": "descendants of conversos in Latin America"
+  },
+  {
+   "id": "family/membership-disputed",
+   "under": "Families",
+   "name": "Membership disputed"
+  },
+  {
+   "id": "family/membership-disputed/messianic-jews-each-its-own-page-with",
+   "under": "Membership disputed",
+   "name": "Messianic Jews (each its own page, with Christianity)"
+  },
+  {
+   "id": "family/membership-disputed/black-hebrew-israelites-and-the-african-hebrew",
+   "under": "Membership disputed",
+   "name": "Black Hebrew Israelites and the African Hebrew Israelites of Dimona"
+  },
+  {
+   "id": "family/membership-disputed/patrilineal-descent-and-conversion-each-movement-in",
+   "under": "Membership disputed",
+   "name": "patrilineal descent and conversion, each movement in its own words"
+  },
+  {
+   "id": "family/groups-of-the-past",
+   "under": "Families",
+   "name": "Groups of the past"
+  },
+  {
+   "id": "family/groups-of-the-past/pharisees-sadducees-essenes-the-qumran-community-the",
+   "under": "Groups of the past",
+   "name": "Pharisees, Sadducees, Essenes, the Qumran community, the Therapeutae"
+  },
+  {
+   "id": "family/groups-of-the-past/elephantine-and-leontopolis",
+   "under": "Groups of the past",
+   "name": "Elephantine and Leontopolis"
+  },
+  {
+   "id": "family/groups-of-the-past/himyar",
+   "under": "Groups of the past",
+   "name": "Himyar"
+  },
+  {
+   "id": "family/groups-of-the-past/the-khazars-with-the-dispute-about-the",
+   "under": "Groups of the past",
+   "name": "the Khazars (with the dispute about the evidence)"
+  },
+  {
+   "id": "family/groups-of-the-past/the-sabbatians-and-frankists",
+   "under": "Groups of the past",
+   "name": "the Sabbatians and Frankists"
+  },
+  {
+   "id": "family/groups-of-the-past/hellenistic-jews-of-alexandria",
+   "under": "Groups of the past",
+   "name": "Hellenistic Jews of Alexandria"
+  },
+  {
+   "id": "axis/time/ancient-israel-and-judah-what-the-texts",
+   "under": "Time",
+   "name": "ancient Israel and Judah: what the texts tell and what archaeology finds, kept apart"
+  },
+  {
+   "id": "axis/time/exile-and-return",
+   "under": "Time",
+   "name": "exile and return"
+  },
+  {
+   "id": "axis/time/the-second-temple",
+   "under": "Time",
+   "name": "the Second Temple"
+  },
+  {
+   "id": "axis/time/the-revolts-against-rome",
+   "under": "Time",
+   "name": "the revolts against Rome"
+  },
+  {
+   "id": "axis/time/the-mishnah-and-the-two-talmuds",
+   "under": "Time",
+   "name": "the Mishnah and the two Talmuds"
+  },
+  {
+   "id": "axis/time/the-geonim-of-babylonia",
+   "under": "Time",
+   "name": "the Geonim of Babylonia"
+  },
+  {
+   "id": "axis/time/under-muslim-and-under-christian-rule",
+   "under": "Time",
+   "name": "under Muslim and under Christian rule"
+  },
+  {
+   "id": "axis/time/1096-and-after",
+   "under": "Time",
+   "name": "1096 and after"
+  },
+  {
+   "id": "axis/time/expulsions",
+   "under": "Time",
+   "name": "expulsions"
+  },
+  {
+   "id": "axis/time/safed",
+   "under": "Time",
+   "name": "Safed"
+  },
+  {
+   "id": "axis/time/the-council-of-four-lands",
+   "under": "Time",
+   "name": "the Council of Four Lands"
+  },
+  {
+   "id": "axis/time/1648",
+   "under": "Time",
+   "name": "1648"
+  },
+  {
+   "id": "axis/time/haskalah-and-emancipation",
+   "under": "Time",
+   "name": "Haskalah and emancipation"
+  },
+  {
+   "id": "axis/time/hasidism",
+   "under": "Time",
+   "name": "Hasidism"
+  },
+  {
+   "id": "axis/time/pogroms-and-the-great-migrations",
+   "under": "Time",
+   "name": "pogroms and the great migrations"
+  },
+  {
+   "id": "axis/time/the-birth-of-the-zionist-movement-and",
+   "under": "Time",
+   "name": "the birth of the Zionist movement and its Jewish critics"
+  },
+  {
+   "id": "axis/time/between-the-wars",
+   "under": "Time",
+   "name": "between the wars"
+  },
+  {
+   "id": "axis/time/the-holocaust",
+   "under": "Time",
+   "name": "the Holocaust"
+  },
+  {
+   "id": "axis/time/1948-the-state-of-israel-the-palestinian",
+   "under": "Time",
+   "name": "1948: the State of Israel, the Palestinian Nakba, the leaving of Jews from Arab lands"
+  },
+  {
+   "id": "axis/time/soviet-jews",
+   "under": "Time",
+   "name": "Soviet Jews"
+  },
+  {
+   "id": "axis/time/today",
+   "under": "Time",
+   "name": "today"
+  },
+  {
+   "id": "axis/regions/the-land-of-israel-and-palestine",
+   "under": "Regions",
+   "name": "the Land of Israel and Palestine"
+  },
+  {
+   "id": "axis/regions/babylonia-iran-central-asia",
+   "under": "Regions",
+   "name": "Babylonia, Iran, Central Asia"
+  },
+  {
+   "id": "axis/regions/arabia-and-yemen",
+   "under": "Regions",
+   "name": "Arabia and Yemen"
+  },
+  {
+   "id": "axis/regions/egypt-and-north-africa",
+   "under": "Regions",
+   "name": "Egypt and North Africa"
+  },
+  {
+   "id": "axis/regions/ethiopia-and-sub-saharan-africa",
+   "under": "Regions",
+   "name": "Ethiopia and sub-Saharan Africa"
+  },
+  {
+   "id": "axis/regions/iberia",
+   "under": "Regions",
+   "name": "Iberia"
+  },
+  {
+   "id": "axis/regions/italy-and-greece",
+   "under": "Regions",
+   "name": "Italy and Greece"
+  },
+  {
+   "id": "axis/regions/the-ottoman-lands-and-the-balkans",
+   "under": "Regions",
+   "name": "the Ottoman lands and the Balkans"
+  },
+  {
+   "id": "axis/regions/france-germany-britain-the-low-countries",
+   "under": "Regions",
+   "name": "France, Germany, Britain, the Low Countries"
+  },
+  {
+   "id": "axis/regions/eastern-europe",
+   "under": "Regions",
+   "name": "Eastern Europe"
+  },
+  {
+   "id": "axis/regions/the-caucasus",
+   "under": "Regions",
+   "name": "the Caucasus"
+  },
+  {
+   "id": "axis/regions/india",
+   "under": "Regions",
+   "name": "India"
+  },
+  {
+   "id": "axis/regions/china",
+   "under": "Regions",
+   "name": "China"
+  },
+  {
+   "id": "axis/regions/north-america",
+   "under": "Regions",
+   "name": "North America"
+  },
+  {
+   "id": "axis/regions/latin-america-and-the-caribbean",
+   "under": "Regions",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "id": "axis/regions/australia-and-new-zealand",
+   "under": "Regions",
+   "name": "Australia and New Zealand"
+  },
+  {
+   "id": "axis/texts/the-tanakh-torah-neviim-ketuvim-masorah-cantillation",
+   "under": "Texts",
+   "name": "the Tanakh: Torah, Nevi'im, Ketuvim; Masorah, cantillation, the great codices (Aleppo, Leningrad)"
+  },
+  {
+   "id": "axis/texts/targums-and-the-septuagint",
+   "under": "Texts",
+   "name": "Targums and the Septuagint"
+  },
+  {
+   "id": "axis/texts/the-dead-sea-scrolls",
+   "under": "Texts",
+   "name": "the Dead Sea Scrolls"
+  },
+  {
+   "id": "axis/texts/mishnah-tosefta-both-talmuds-midrash",
+   "under": "Texts",
+   "name": "Mishnah, Tosefta, both Talmuds, Midrash"
+  },
+  {
+   "id": "axis/texts/the-siddur-the-mahzor-the-haggadah-and",
+   "under": "Texts",
+   "name": "the siddur, the mahzor, the Haggadah and piyyut"
+  },
+  {
+   "id": "axis/texts/rashi-maimonides-nahmanides-ibn-ezra-saadia-judah",
+   "under": "Texts",
+   "name": "Rashi, Maimonides, Nahmanides, Ibn Ezra, Saadia, Judah Halevi"
+  },
+  {
+   "id": "axis/texts/mishneh-torah-tur-shulchan-aruch-responsa-down",
+   "under": "Texts",
+   "name": "Mishneh Torah, Tur, Shulchan Aruch, responsa down to today"
+  },
+  {
+   "id": "axis/texts/the-zohar-cordovero-luria",
+   "under": "Texts",
+   "name": "the Zohar, Cordovero, Luria"
+  },
+  {
+   "id": "axis/texts/hasidic-and-mussar-books",
+   "under": "Texts",
+   "name": "Hasidic and Mussar books"
+  },
+  {
+   "id": "axis/texts/karaite-works-and-the-samaritan-torah",
+   "under": "Texts",
+   "name": "Karaite works and the Samaritan Torah"
+  },
+  {
+   "id": "axis/texts/judeo-arabic-judeo-persian-ladino-and-yiddish",
+   "under": "Texts",
+   "name": "Judeo-Arabic, Judeo-Persian, Ladino and Yiddish literature"
+  },
+  {
+   "id": "axis/texts/womens-prayers-tkhines-glikl-of-hameln-women",
+   "under": "Texts",
+   "name": "women's prayers (tkhines), Glikl of Hameln, women scholars and poets"
+  },
+  {
+   "id": "axis/texts/modern-thought-mendelssohn-cohen-buber-rosenzweig-heschel",
+   "under": "Texts",
+   "name": "modern thought: Mendelssohn, Cohen, Buber, Rosenzweig, Heschel, Soloveitchik, Levinas, feminist theology"
+  },
+  {
+   "id": "axis/practice/shabbat",
+   "under": "Practice",
+   "name": "Shabbat"
+  },
+  {
+   "id": "axis/practice/the-year-rosh-hashanah-yom-kippur-sukkot",
+   "under": "Practice",
+   "name": "the year: Rosh Hashanah, Yom Kippur, Sukkot, Hanukkah, Purim, Passover, Shavuot, Tisha b'Av, Mimouna, Sigd"
+  },
+  {
+   "id": "axis/practice/the-hebrew-calendar-and-its-computation",
+   "under": "Practice",
+   "name": "the Hebrew calendar and its computation"
+  },
+  {
+   "id": "axis/practice/daily-prayer-tefillin-tallit-mezuzah",
+   "under": "Practice",
+   "name": "daily prayer, tefillin, tallit, mezuzah"
+  },
+  {
+   "id": "axis/practice/kashrut",
+   "under": "Practice",
+   "name": "kashrut"
+  },
+  {
+   "id": "axis/practice/birth-brit-milah-and-naming-of-girls",
+   "under": "Practice",
+   "name": "birth, brit milah and naming of girls, bar and bat mitzvah, marriage, divorce, burial and mourning"
+  },
+  {
+   "id": "axis/practice/mikveh",
+   "under": "Practice",
+   "name": "mikveh"
+  },
+  {
+   "id": "axis/practice/study-the-heder-the-yeshiva-the-bet",
+   "under": "Practice",
+   "name": "study: the heder, the yeshiva, the bet midrash, women's learning"
+  },
+  {
+   "id": "axis/practice/charity-and-mutual-aid",
+   "under": "Practice",
+   "name": "charity and mutual aid"
+  },
+  {
+   "id": "axis/practice/pilgrimage-and-the-graves-of-the-righteous",
+   "under": "Practice",
+   "name": "pilgrimage and the graves of the righteous"
+  },
+  {
+   "id": "axis/arts/synagogues-from-dura-and-beth-alpha-to",
+   "under": "Arts",
+   "name": "synagogues from Dura and Beth Alpha to Kerala, Toledo, the wooden synagogues, Djerba, Curaçao and today"
+  },
+  {
+   "id": "axis/arts/mosaics-micrography-illuminated-haggadot-and-ketubot",
+   "under": "Arts",
+   "name": "mosaics, micrography, illuminated Haggadot and ketubot"
+  },
+  {
+   "id": "axis/arts/torah-scrolls-crowns-pointers-ark-curtains-wimpels",
+   "under": "Arts",
+   "name": "Torah scrolls, crowns, pointers, ark curtains, wimpels"
+  },
+  {
+   "id": "axis/arts/cemeteries-and-tombstones",
+   "under": "Arts",
+   "name": "cemeteries and tombstones"
+  },
+  {
+   "id": "axis/arts/nusach-cantillation-piyyut-hazzanut-niggunim-klezmer-ladino",
+   "under": "Arts",
+   "name": "nusach, cantillation, piyyut, hazzanut, niggunim, klezmer, Ladino song"
+  },
+  {
+   "id": "axis/arts/theatre-film-painting-photography",
+   "under": "Arts",
+   "name": "theatre, film, painting, photography"
+  },
+  {
+   "id": "axis/life/childhood-women-rabbis-and-lay-leaders-cantors",
+   "under": "Life",
+   "name": "childhood, women, rabbis and lay leaders, cantors and scribes, work, trade and crafts, food, dress, languages and names, migration, letters from the Geniza"
+  },
+  {
+   "id": "axis/hard-subjects/anti-jewish-laws-blood-libel-massacres-and",
+   "under": "Hard subjects",
+   "name": "anti-Jewish laws, blood libel, massacres and expulsions"
+  },
+  {
+   "id": "axis/hard-subjects/the-holocaust-with-jewish-sephardi-and-north",
+   "under": "Hard subjects",
+   "name": "the Holocaust, with Jewish, Sephardi and North African victims and with resistance and rescue; its facts stated as facts"
+  },
+  {
+   "id": "axis/hard-subjects/jews-of-arab-lands-leaving-and-expelled",
+   "under": "Hard subjects",
+   "name": "Jews of Arab lands leaving and expelled"
+  },
+  {
+   "id": "axis/hard-subjects/zionism-israel-and-palestine-labelled-perspectives-jewish",
+   "under": "Hard subjects",
+   "name": "Zionism, Israel and Palestine: labelled perspectives, Jewish and Palestinian, no verdict"
+  },
+  {
+   "id": "axis/hard-subjects/slavery-and-jews-as-enslaved-people-and",
+   "under": "Hard subjects",
+   "name": "slavery and Jews as enslaved people and as owners"
+  },
+  {
+   "id": "axis/hard-subjects/conversion-and-who-is-a-jew",
+   "under": "Hard subjects",
+   "name": "conversion and who is a Jew"
+  },
+  {
+   "id": "axis/hard-subjects/womens-exclusion-and-leadership-agunot",
+   "under": "Hard subjects",
+   "name": "women's exclusion and leadership, agunot"
+  },
+  {
+   "id": "axis/hard-subjects/lgbtq-jews-each-movement-in-its-own",
+   "under": "Hard subjects",
+   "name": "LGBTQ Jews, each movement in its own words"
+  },
+  {
+   "id": "axis/hard-subjects/abuse-in-communities",
+   "under": "Hard subjects",
+   "name": "abuse in communities"
+  },
+  {
+   "id": "axis/hard-subjects/antisemitism-today",
+   "under": "Hard subjects",
+   "name": "antisemitism today"
+  }
+ ]
 }
