@@ -4,7 +4,7 @@ import { firstPiece } from '#engine/site/faith/museum.ts';
 export default firstPiece({
   site: import.meta.dirname,
   sheet: ['fonts.css', 'colours.css', 'pages.css'],
-  firstFonts: [],
+  firstFonts: ['Gelasio', 'Reddit Sans'],
   themeColour: { dark: '#2A1533', light: '#EFE6F1' },
   nav: [
     ["/all/feast/", "Calendar"],
