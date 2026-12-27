@@ -37,7 +37,7 @@ ${editions(gen)}${moves('')}</section>` }),
       '/week/haazinu/': () => page({ path: '/week/haazinu/', title: 'Ha’azinu: Deuteronomy 32', desc: 'One whole weekly reading in Hebrew and English: Deuteronomy 32, of which verses 1 to 43 are a song.', crumb: [['/', 'This week'], ['/texts/', 'Texts'], ['/week/haazinu/', 'Ha’azinu']],
         body: html`<section class="band mid"><p class="kick">A weekly reading · ${haz.reference_system}</p><h1>Ha’azinu <bdi lang="he" dir="rtl">${raw(haz.versions[0].lines[0][1].split(/\s+/)[0].replace(/[\u0591-\u05AF\u05BD]/g, ''))}</bdi></h1>
 <p class="lede">Deuteronomy 32:1–52.</p>
-<div class="warn"><b>This text holds the divine name.</b> The Hebrew shows it as the edition writes it. You can choose another way below. The English writes “the LORD”, as its translators did. <a href="/about/the-name/">How this museum treats the name</a>.</div>
+<div class="warn"><b>This text holds the divine name.</b> The Hebrew shows a short form in its place. Below you can choose to see it as the edition writes it. The English writes “the LORD”, as its translators did. <a href="/about/the-name/">How this museum treats the name</a>.</div>
 <p>${ph('in which week of the year this portion is read, and how each community reads it', 'we have no table of the weekly readings yet')}</p>
 ${choices(haz)}${printChoice()}</section>
 <section class="band">${facing(haz, { book: 'Deuteronomy' })}</section>

@@ -34,8 +34,8 @@ export const choices = (doc) => html`<fieldset class="layers" data-choice="layer
 <label><input type="radio" name="layer" value="accents" checked> with vowels and accents, as the edition has it</label>
 </fieldset>
 ${(doc.care_flags || []).includes('divine-name') ? html`<fieldset class="layers" data-choice="name" hidden><legend>The divine name is shown</legend>
-<label><input type="radio" name="name" value="edition" checked> as the edition writes it</label>
-<label><input type="radio" name="name" value="short"> as <bdi lang="he" dir="rtl">ה׳</bdi></label>
+<label><input type="radio" name="name" value="short" checked> as <bdi lang="he" dir="rtl">ה׳</bdi></label>
+<label><input type="radio" name="name" value="edition"> as the edition writes it</label>
 </fieldset>` : ''}
 <p class="live" data-choice-live aria-live="polite"></p>`;
 

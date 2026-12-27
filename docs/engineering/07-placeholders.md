@@ -1,6 +1,6 @@
 # Every placeholder in the prototype
 
-Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 158 places on 26 pages. Everything else on the pages has a source.
+Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 156 places on 26 pages. Everything else on the pages has a source.
 
 ## `/`
 
@@ -14,14 +14,12 @@ Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 158 places 
 | Missing | Why |
 |---|---|
 | a prayer in its own words | this one is only an example |
-| readers from the communities, who check the pages about them | nobody has been asked yet |
 | sound: chant, song and speech | none has been listened to and checked for these pages |
 
 ## `/about/the-name/`
 
 | Missing | Why |
 |---|---|
-| the answer of a rabbi, and of a Karaite teacher | nobody has been asked yet |
 | what Karaite teachers say on erasing and on putting away | no Karaite source on this was found |
 
 ## `/calendar/`

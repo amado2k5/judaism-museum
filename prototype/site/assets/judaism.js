@@ -1,7 +1,7 @@
 // The small parts that only this museum has. Nothing here leaves the device.
 // 1. The week at the head of the page: the dates of this week in the Hebrew calendar, and today.
 // 2. How the Hebrew of a text is shown: letters only, with vowels, or with vowels and accents (as the edition).
-// 3. How the divine name is shown: as the edition writes it, or as ה׳.
+// 3. How the divine name is shown: as ה׳, or, if the visitor asks for it, as the edition writes it.
 // 4. Whether the Hebrew of a sacred text goes to paper when the page is printed (off unless the visitor asks).
 const root = document.documentElement;
 const keep = { get(k) { try { return sessionStorage.getItem(k); } catch { return null; } }, set(k, v) { try { sessionStorage.setItem(k, v); } catch { /* private mode */ } } };
@@ -28,7 +28,7 @@ if (week) {
 const blocks = [...document.querySelectorAll('[data-hebrew]')];
 const original = new Map(blocks.map((b) => [b, b.innerHTML]));
 const ACCENTS = /[\u0591-\u05AF]/g, POINTS = /[\u05B0-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]/g;
-const state = { layer: keep.get('layer') || 'accents', name: keep.get('name') || 'edition' };
+const state = { layer: keep.get('layer') || 'accents', name: keep.get('name') || 'short' };
 function strip(node) {
   const w = document.createTreeWalker(node, NodeFilter.SHOW_TEXT); const all = []; while (w.nextNode()) all.push(w.currentNode);
   for (const tn of all) {
@@ -40,7 +40,7 @@ function strip(node) {
 function render() {
   for (const b of blocks) {
     b.innerHTML = original.get(b);
-    if (state.name === 'short') b.querySelectorAll('[data-name]').forEach((n) => { n.textContent = n.dataset.alt; });
+    if (state.name === 'edition') b.querySelectorAll('[data-name]').forEach((n) => { n.textContent = n.dataset.full; });
     if (state.layer !== 'accents') strip(b);
   }
 }
@@ -54,7 +54,7 @@ for (const set of document.querySelectorAll('[data-choice]')) {
     });
   }
 }
-if (blocks.length && (state.layer !== 'accents' || state.name !== 'edition')) render();
+if (blocks.length && (state.layer !== 'accents' || state.name !== 'short')) render();
 
 // 4. print
 const pr = document.querySelector('[data-print-hebrew]');

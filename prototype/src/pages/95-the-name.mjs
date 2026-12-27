@@ -8,7 +8,7 @@ export default function (ctx) {
   const cite = (id) => { const x = S.get(id); if (!x) throw new Error(`no source ${id}`); used.add(id); return src({ title: `${x.work}, ${x.place}`, by: x.translator || undefined, where: x.url, licence: x.licence.replace(/\.? ?Paraphrased, not quoted\.?/, ''), checked: false }); };
   const quote = (id) => { if (!S.get(id).quote_translation) throw new Error(`no open quotation ${id}`); return html`<blockquote>“${S.get(id).quote_translation}”</blockquote>${cite(id)}`; };
   const does = [
-    ['On the screen', html`A sacred text stands exactly as its edition prints it. The visitor can choose to see ${t('ה׳', 'he')} in place of the four-letter name. The museum’s own sentences do not write that name, in Hebrew or in Latin letters.`],
+    ['On the screen', html`A sacred text stands as its edition prints it, with one exception. In place of the four-letter name the page shows ${t('ה׳', 'he')}. One choice above the text shows the name as the edition writes it; that choice needs scripts. The museum’s own sentences do not write that name, in Hebrew or in Latin letters.`],
     ['On paper', 'A printed copy leaves the Hebrew text out, and says so. The visitor can tick a box to print it. A picture that holds the name is not printed.'],
     ['In sound', 'No recording plays by itself. The four letters are never voiced by the museum.'],
     ['In the design', 'No divine name is an ornament, a sign, a background or a loading picture. No button or label lies over it.'],
@@ -17,7 +17,7 @@ export default function (ctx) {
   ];
   const body = html`<div class="wide-page"><h1>How this museum treats the divine name</h1>
 <p class="lede">Jewish tradition guards the names of God. They are not erased, not thrown away, and the four-letter name is not read aloud as it is written. This page says what the museum does, and why.</p>
-<div class="warn"><b>No rabbi has checked this page.</b> AI agents read the sources below and drew the practice from them. It is a practice of this museum, not a ruling. ${ph('the answer of a rabbi, and of a Karaite teacher', 'nobody has been asked yet')}</div>
+<div class="warn"><b>This is a practice of the museum, not a ruling.</b> AI agents read the sources below and drew the practice from them. No person has checked it.</div>
 <h2>What the museum does</h2>
 <dl class="facts">${does.map(([a, b]) => html`<dt>${a}</dt><dd>${b}</dd>`)}</dl>
 <h2>Not to be erased</h2>
@@ -31,7 +31,7 @@ ${voice('teaching', html`<span><b>The Talmud</b>, on a name written in a loan do
 ${voice('teaching', html`<b>The Talmud</b>`, html`<p>The four-letter name is written, and “Adonai” is read in its place.</p>${cite(20)}`)}
 ${voice('teaching', html`<span><b>The Mishnah</b>, on the priests’ blessing</span>`, quote(19))}
 <h2>Is a screen writing?</h2>
-<p>Teachers of several movements have answered. Most say that letters on a screen are not writing in this sense. Some ask for more care.</p>
+<p>Teachers of several movements have answered. Most say that letters on a screen are not writing in this sense. Some ask for more care. The museum follows the more careful side first, and leaves the choice to the visitor.</p>
 ${voice('view', html`<span><b>Orthodox</b>, Rabbi Jonathan Blass</span>`, html`<p>${S.get(24).says}</p>${cite(24)}`)}
 ${voice('view', html`<span><b>Conservative</b>, Rabbi Avram Israel Reisner</span>`, html`<p>Letters on a screen are shifting light, and a disk holds no letters. Once the text is printed, the question returns.</p>${cite(30)}<p>${S.get(17).says}</p>${cite(17)}`)}
 ${voice('view', html`<span><b>Reform</b>, the responsa committee of the American rabbis</span>`, html`<p>${S.get(31).says}</p>${cite(31)}<p>${S.get(15).says}</p>${cite(15)}`)}

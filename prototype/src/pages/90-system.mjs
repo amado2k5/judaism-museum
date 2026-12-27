@@ -37,10 +37,10 @@ ${byName(2)}`;
   const used = { lekef: ['/', 'the first page'], opening: ['/things/hebrew-bible-castile/', 'a Hebrew Bible from Castile'], song: ['/things/hebrew-bible-castile/', 'a Hebrew Bible from Castile'] };
   const method = () => html`
 <section class="band mid"><h1>How this museum was made, and what is not checked</h1>
-<p class="lede">AI agents built it. No person has checked it yet.</p></section>
+<p class="lede">AI agents built it. No person has checked it.</p></section>
 <section class="band mid" aria-labelledby="h-who"><h2 id="h-who">Who built it</h2>
 ${voice('record', html`<b>This museum, about itself</b>`, html`<p>AI agents (Claude models of Anthropic) designed these pages, chose the records and wrote the words that are not quotations. A founder commissioned the work and decides what is published.</p>
-<p>No person has yet checked the texts, the names, the dates or the pictures. No member of any community has read the page about it. Where such a reader finds a fault, the museum is wrong, not the community.</p>
+<p>No person has checked the texts, the names, the dates or the pictures. No member of any community has read the page about it. Where such a reader finds a fault, the museum is wrong, not the community.</p>
 <p>Nothing that you do here calls an AI model.</p>`)}</section>
 <section class="band mid" aria-labelledby="h-real"><h2 id="h-real">Real or marked</h2>
 <p>Every date, name, number and picture comes from a file with a named source, and the source stands beside it. What is missing is named, like this: ${ph('a prayer in its own words', 'this one is only an example')}. The reasons stand together at the end of each page. Nothing stands between the two.</p></section>
@@ -75,7 +75,6 @@ ${table('Sources', 'What this prototype took, and from where.', ['Source', 'What
   ].map(([a, b, c]) => html`<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`))}
 <p class="note">Wikipedia and Wikidata can be edited by anyone. They are a first step, not the ground of a museum.</p></section>
 <section class="band mid" aria-labelledby="h-not"><h2 id="h-not">Not here yet</h2>
-<p>${ph('readers from the communities, who check the pages about them', 'nobody has been asked yet')}</p>
 <p>${ph('sound: chant, song and speech', 'none has been listened to and checked for these pages')}</p></section>`;
 
   const notFound = () => html`
