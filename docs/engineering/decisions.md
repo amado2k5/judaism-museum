@@ -21,3 +21,4 @@ One line each, with the reason. Decisions for all four museums are in `religions
 | 15 | 2026-12-26 | The week of seven stands only on the pages about time. Other pages have one line with today. | On every page it was furniture, and it looked like the numbered boxes of time at egypt.islam.museum. |
 | 16 | 2026-12-26 | The seventh cell keeps its double frame on every day; today is the filled cell. | Before, a today on Shabbat took the frame away from the one cell that has it for a reason. |
 | 17 | 2026-12-26 | The page on the Holocaust stands at `/remembrance/`, not under "Ask". | It is not a question. |
+| 18 | 2026-12-26 | The divine name stands in short form first; one choice shows it as the edition prints it. This replaces decision 5. | It serves the stricter voices first and hides nothing. Gemini was asked. |

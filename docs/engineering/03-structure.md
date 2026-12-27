@@ -2,7 +2,7 @@
 
 ## Page types
 
-Any record can carry names by language, sources with licence, care flags, and "not yet checked by a person". All types are built except the last.
+Any record can carry names by language, sources with licence, care flags, and "no person has checked this". All types are built except the last.
 
 | Page type | Address | Purpose | Fields it needs |
 |---|---|---|---|

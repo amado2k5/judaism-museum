@@ -39,12 +39,12 @@ The first four rows rest on the ground work's scope, the others on general knowl
 
 ## The divine name
 
-`/about/the-name/` says what is done and names its sources. **No rabbi has checked it.** It calls itself a practice of this museum, not a
-ruling, and keeps a marked place for the answer of a rabbi and of a Karaite teacher.
+`/about/the-name/` says what is done and names its sources. It calls itself a practice of this museum, not a
+ruling, and says that no person has checked it.
 
 | Where | What is done |
 |---|---|
-| Screen | A sacred text stands as its edition prints it. One choice puts a short form in place of the four-letter name for the whole visit. Our own sentences never write the name, in any letters. |
+| Screen | A sacred text stands as its edition prints it, but with a short form in place of the four-letter name. One choice shows the name as the edition has it, for the whole visit. Our own sentences never write the name, in any letters. |
 | Paper | The Hebrew is left out and the sheet says so; a box brings it back. A picture that holds the name is not printed. |
 | Sound | Nothing plays by itself, and the four letters are never voiced. No sound is on a page yet. |
 | Design | Never ornament, sign, background or loading picture. No button lies over it. |

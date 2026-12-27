@@ -8,7 +8,7 @@ The ground work, design and prototype of `judaism.islam.museum`: **Judaism in Ti
 - A visitor enters through time: this week, the month, the year and its readings.
 - No community is the standard. Each is to speak first about itself; most of those places are still empty, and marked.
 - Hard questions get named voices and no verdict. Established crimes are stated as facts.
-- **AI agents built this. No rabbi and no reader of Hebrew has checked this.**
+- **AI agents built this. No person has checked this.**
 - Records name their source and licence. Books, scans and pictures are not kept here.
 - Shared parts of the four museums of religions: [religions-engine](https://github.com/amado2k5/religions-engine).
 

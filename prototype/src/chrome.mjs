@@ -29,14 +29,15 @@ const KIND = { tells: 'The text tells', teaching: 'Teaching', finding: 'Finding'
 export const voice = (kind, who, body) => html`<div class="voice" data-kind="${kind}"><div class="who"><span class="kind">${KIND[kind]}</span> ${who}</div>${body}</div>`;
 
 /** Hebrew of a sacred text, as raw HTML: every word that is the four-letter divine name is marked, so that the
- *  visitor's choice of how it is shown, and the rules for print, can find it. The letters are never changed here. */
+ *  visitor's choice of how it is shown, and the rules for print, can find it. The page shows the short form; the word
+ *  of the edition waits in data-full, letter for letter, until the visitor asks for it. */
 const MARKS = /[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]/g;
 export function hebrew(text) {
   return raw(String(text).split(/(\s+|\u05BE)/).map((tok) => {
     const sk = tok.replace(MARKS, '').replace(/[\u05C0\u05C3]/g, '');
     const m = /^([ולבמכהש]{0,2})יהוה$/.exec(sk);
     if (!m) return esc(tok);
-    return `<span data-name data-alt="${m[1]}ה׳${tok.endsWith('\u05C3') ? '\u05C3' : ''}">${esc(tok)}</span>`;
+    return `<span data-name data-full="${esc(tok)}">${m[1]}ה׳${tok.endsWith('\u05C3') ? '\u05C3' : ''}</span>`;
   }).join(''));
 }
 
@@ -72,7 +73,7 @@ ${main}
 ${gaps.all ? html`<section class="gaps band mid" aria-labelledby="gaps"><h2 id="gaps">Still to come on this page</h2><ul>${gaps.reasons}</ul></section>` : ''}
 </main>
 <footer class="foot">
-<p>AI agents built this museum. No person has yet checked its texts, dates or pictures. <a href="/about/method/">How it was made</a></p>
+<p>AI agents built this museum. No person has checked its texts, dates or pictures. <a href="/about/method/">How it was made</a></p>
 <p><a href="/about/the-name/">How the divine name is treated here</a>, on the screen and on paper</p>
 <p><a href="/glossary/">Every page by name</a></p>
 <p>Its sister museums are Buddhism, Christianity, Hinduism and <a href="https://islam.museum/">Islam</a>.</p>

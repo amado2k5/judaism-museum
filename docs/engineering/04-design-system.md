@@ -65,7 +65,7 @@ A warning before a hard page stands between two lines on the axis, in words, wit
 ## Signature interactions
 
 1. **The week:** on the pages about time it takes on this week's dates in the Hebrew calendar and marks today.
-2. **The reader:** letters, vowels or accents, and the divine name as printed or in short form. Marks are hidden, letters never changed.
+2. **The reader:** letters, vowels or accents, and the divine name in short form first, or as printed. The letters of the edition are kept in the page and never changed.
 3. **The verse in the address:** `#at=32:4` marks it, and a button copies the reference.
 4. **Print asks first:** the Hebrew of a sacred text goes to paper only if a box is ticked.
 
