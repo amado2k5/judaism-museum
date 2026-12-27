@@ -1,0 +1,16 @@
+# Uploads the pictures of this museum to our own bucket. ONLY THE FOUNDER STARTS THIS, by hand, on main (docs/runbook.md of the engine).
+name: Media
+on:
+  workflow_dispatch:
+    inputs:
+      plan_only: { type: boolean, default: false, description: "Plan only: print what a run would write, and change nothing" }
+      max_writes: { type: string, default: "", description: "Most R2 Class A operations. Empty: floors.max_writes of museum.json" }
+permissions:
+  contents: read
+jobs:
+  media:
+    uses: amado2k5/religions-engine/.github/workflows/media.yml@4b906b523c44af267b0cb260c3e47d31c097e9ac
+    with:
+      plan_only: ${{ inputs.plan_only }}
+      max_writes: ${{ inputs.max_writes }}
+    secrets: inherit

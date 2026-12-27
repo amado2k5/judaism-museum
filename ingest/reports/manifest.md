@@ -4,20 +4,21 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 20 files, 1337 lines, 1188 different paths
+- 21 files, 1351 lines, 1202 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 1188 paths are left to import
+- 1202 paths are left to import
 - 0 lines cannot be read
 
 ## Not copied, by the class of the ground work
 
 - cc-by: 320, such as `articles/open/agunah/4597e0edf027.pdf`, `articles/open/algerian-jews/8872f8639053.pdf`, `articles/open/ancient-synagogue/52378d7acc3a.pdf`, `articles/open/anti-zionism-jewish/24fccd449c63.pdf`, `articles/open/anti-zionism-jewish/3f1e9019978a.pdf`, `articles/open/anti-zionism-jewish/3f76c29b6fc1.pdf`, `articles/open/anti-zionism-jewish/475ac7d95986.pdf`, `articles/open/antisemitism/0006a460e8ca.pdf`, `articles/open/antisemitism/0022fe6a25cd.pdf`, `articles/open/antisemitism/0083cbdb33a2.pdf`
 - cc-by-sa: 41, such as `articles/open/beta-israel/2403caf4fe67.pdf`, `articles/open/beta-israel/3f62f49c1175.pdf`, `articles/open/beta-israel/70129e84d016.pdf`, `articles/open/cantillation/8a19088a74a1.pdf`, `articles/open/ethiopian-jews/2c8265a2f73b.pdf`, `articles/open/ethiopian-jews/cbbb5690814f.pdf`, `articles/open/georgian-jews/39efcc6dfd8d.pdf`, `articles/open/jewish-marriage/2e905bee343c.pdf`, `articles/open/jewish-marriage/30815504e5b0.pdf`, `articles/open/jewish-marriage/345100185f7f.pdf`
+- unknown: 27, such as `books-open/160306-the-afterlife-of-the-shoah-in-central-and-eastern-european-c.pdf`, `books-open/32725-narratology-hermeneutics-and-midrash.pdf`, `books-open/chrome-family-names-of-zagreb-jews-from-the-beginning-of-the-19th-century-until-world-war-ii.pdf`, `books-open/chrome-neighbours-who-disappeared-non-settlement-names-with-the-element-zid-jew-in-bohemia.pdf`, `datasets/git/hebcal__hebcal-es6.LICENSE`, `datasets/git/hebcal__hebcal-es6.README.md`, `datasets/git/hebcal__hebcal-es6.files.tsv`, `datasets/git/hebcal__hebcal-es6.tar.gz`, `docs/leads-2026-12-27/karaite-calendar-2026-27.pdf`, `docs/leads-2026-12-27/karaite-calendar-5784.pdf`
 - pd: 24, such as `datasets/git/projectbenyehuda__public_domain_dump.LICENSE`, `datasets/git/projectbenyehuda__public_domain_dump.README.md`, `datasets/git/projectbenyehuda__public_domain_dump.files.tsv`, `datasets/git/projectbenyehuda__public_domain_dump.tar.gz`, `images/design/ketubah-senigallia-1805.jpg`, `images/design/leningrad-codex-inverted-nun.jpg`, `images/design/yad-hungarian-jewish-museum.jpg`, `texts/samples/genesis-1-1-to-2-3.json`, `texts/samples/haazinu-deuteronomy-32.json`, `texts/samples/nuremberg-persecution-of-the-jews.json`
-- unknown: 13, such as `books-open/160306-the-afterlife-of-the-shoah-in-central-and-eastern-european-c.pdf`, `books-open/32725-narratology-hermeneutics-and-midrash.pdf`, `books-open/chrome-family-names-of-zagreb-jews-from-the-beginning-of-the-19th-century-until-world-war-ii.pdf`, `books-open/chrome-neighbours-who-disappeared-non-settlement-names-with-the-element-zid-jew-in-bohemia.pdf`, `datasets/git/hebcal__hebcal-es6.LICENSE`, `datasets/git/hebcal__hebcal-es6.README.md`, `datasets/git/hebcal__hebcal-es6.files.tsv`, `datasets/git/hebcal__hebcal-es6.tar.gz`, `docs/leads-2026-12-27/karaite-calendar-2026-27.pdf`, `docs/leads-2026-12-27/karaite-calendar-5784.pdf`
 - official: 8, such as `texts/documents/avalon/20th_century_balfour.html`, `texts/documents/avalon/20th_century_brwh1939.html`, `texts/documents/avalon/20th_century_decad171.html`, `texts/documents/avalon/20th_century_israel.html`, `texts/documents/avalon/20th_century_palmanda.html`, `texts/documents/avalon/20th_century_res181.html`, `texts/documents/avalon/imt_1416-ps.html`, `texts/documents/avalon/imt_wannsee.html`
 - permissive: 5, such as `datasets/git/hebcal__leyning.LICENSE`, `datasets/git/hebcal__leyning.README.md`, `datasets/git/hebcal__leyning.files.tsv`, `datasets/git/hebcal__leyning.tar.gz`, `texts/samples/hebrew-calendar-5787-5796.json`
+- cc0: 1, such as `texts/samples/prototype-records.json`
 
 ## For a person to decide
 
@@ -25,7 +26,7 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 - a licence of the metadata: 217, such as `articles/doaj/abayudaya.jsonl`, `articles/doaj/abraham-ibn-ezra.jsonl`, `articles/doaj/abraham-joshua-heschel.jsonl`, `articles/doaj/agunah.jsonl`, `articles/doaj/algerian-jews.jsonl`, `articles/doaj/amazigh-jews.jsonl`, `articles/doaj/american-jews.jsonl`, `articles/doaj/ancient-israel-archaeology.jsonl`, `articles/doaj/ancient-synagogue.jsonl`, `articles/doaj/anti-zionism-jewish.jsonl`
 - public domain without a reason: 24, such as `datasets/git/projectbenyehuda__public_domain_dump.LICENSE`, `datasets/git/projectbenyehuda__public_domain_dump.README.md`, `datasets/git/projectbenyehuda__public_domain_dump.files.tsv`, `datasets/git/projectbenyehuda__public_domain_dump.tar.gz`, `images/design/ketubah-senigallia-1805.jpg`, `images/design/leningrad-codex-inverted-nun.jpg`, `images/design/yad-hungarian-jewish-museum.jpg`, `texts/samples/genesis-1-1-to-2-3.json`, `texts/samples/haazinu-deuteronomy-32.json`, `texts/samples/nuremberg-persecution-of-the-jews.json`
 - a class that the engine does not know: 5, such as `datasets/git/hebcal__leyning.LICENSE`, `datasets/git/hebcal__leyning.README.md`, `datasets/git/hebcal__leyning.files.tsv`, `datasets/git/hebcal__leyning.tar.gz`, `texts/samples/hebrew-calendar-5787-5796.json`
-- the class and the statement disagree: 4, such as `books-open/160306-the-afterlife-of-the-shoah-in-central-and-eastern-european-c.pdf`, `books-open/32725-narratology-hermeneutics-and-midrash.pdf`, `books-open/chrome-family-names-of-zagreb-jews-from-the-beginning-of-the-19th-century-until-world-war-ii.pdf`, `books-open/chrome-neighbours-who-disappeared-non-settlement-names-with-the-element-zid-jew-in-bohemia.pdf`
+- the class and the statement disagree: 5, such as `books-open/160306-the-afterlife-of-the-shoah-in-central-and-eastern-european-c.pdf`, `books-open/32725-narratology-hermeneutics-and-midrash.pdf`, `books-open/chrome-family-names-of-zagreb-jews-from-the-beginning-of-the-19th-century-until-world-war-ii.pdf`, `books-open/chrome-neighbours-who-disappeared-non-settlement-names-with-the-element-zid-jew-in-bohemia.pdf`, `texts/samples/prototype-records.json`
 
 ## The manifests (own-manifest.jsonl)
 

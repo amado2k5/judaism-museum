@@ -5,8 +5,8 @@
   "wikidata": "Q9268"
  },
  "engine": {
-  "ref": "39cebf1dc597ccce291ebfe269ca5f5a14ce635c",
-  "sha": "39cebf1dc597ccce291ebfe269ca5f5a14ce635c"
+  "ref": "4b906b523c44af267b0cb260c3e47d31c097e9ac",
+  "sha": "4b906b523c44af267b0cb260c3e47d31c097e9ac"
  },
  "lang": "en",
  "title": "Judaism in Time",
@@ -44,13 +44,16 @@
    ]
   }
  },
+ "pictures": {
+  "never_shown": "muhammad-and-companions"
+ },
  "floors": {
   "connections": 1,
   "same_point": 1,
   "min_nodes": 5
  },
  "budgets": {
-  "scripts": 50000,
+  "scripts": 52000,
   "fonts": 160000
  },
  "email": "judaism@islam.museum",

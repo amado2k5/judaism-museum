@@ -19,7 +19,7 @@
   },
   {
    "id": "tradition/beta-israel",
-   "file": "texts/samples/prototype-records.json",
+   "unfiled": "The Wikidata revision is named in the source; the harvest file holds it together with sentences under another licence",
    "kind": "family",
    "label": "Beta Israel",
    "names": [
@@ -42,7 +42,7 @@
   },
   {
    "id": "tradition/karaite-judaism",
-   "file": "texts/samples/prototype-records.json",
+   "unfiled": "The Wikidata revision is named in the source; the harvest file holds it together with sentences under another licence",
    "kind": "movement",
    "label": "Karaite Judaism",
    "names": [

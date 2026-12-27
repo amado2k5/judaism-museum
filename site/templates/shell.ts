@@ -33,7 +33,7 @@ ${p.own ? p.main : h`<div class="plain-page">${p.main}</div>`}
 <footer class="site-foot">
 <p>${f.unchecked}</p>
 <p>${links(f.about)}</p>
-<p>${links([f.names, ...f.lists, ...(f.sounds ? [f.sounds] : []), ...(f.support ? [f.support] : [])])}${f.email ? h` · <a href="mailto:${f.email}">${f.email}</a>` : ''} · <a href="${f.code[0]}" rel="external">${f.code[1]}</a></p>
+<p>${links([f.names, ...f.lists, ...(f.sounds ? [f.sounds] : []), ...(f.support ? [f.support] : []), ...(f.shop ? [f.shop] : [])])}${f.email ? h` · <a href="mailto:${f.email}">${f.email}</a>` : ''} · <a href="${f.code[0]}" rel="external">${f.code[1]}</a></p>
 <p>Its sister museums: <a href="${f.parent.url}" rel="external">${f.parent.name}</a>${f.sisters.map((s) => h` · ${s.url ? h`<a href="${s.url}" rel="external">${s.name}</a>` : s.name}`)}</p>
 <p>${f.terms}</p>
 ${themeButton()}
