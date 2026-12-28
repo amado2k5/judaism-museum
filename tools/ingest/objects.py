@@ -177,6 +177,11 @@ def record(holder, number, row, label, url, shown, span, facts, history):
     rec = {'id': f'object/{slug}-{holder}-{number}', 'file': path, 'kind': kind, 'label': label, 'tie': tie}
     if holder == 'met' and number == 706551:
         rec['flags'] = ['prophet-depiction']
+    if holder == 'met' and number in (193714, 719480, 849457, 900497):
+        # Disjoint or compound dates cannot be expressed as a single continuous range.
+        span = {}
+    if holder == 'met' and number == 502076:
+        facts.append(('measurement note', 'The holder’s figures give a wider opening than the length of the tube. The measurements are uncertain.'))
     if span:
         rec |= span
     rec['rel'] = [['held_by', f'holder/{name}']] + [list(r) for r in rel]

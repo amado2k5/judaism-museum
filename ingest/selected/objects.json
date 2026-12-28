@@ -348,14 +348,6 @@
    "kind": "jewellery",
    "label": "Jewish betrothal ring",
    "tie": "The holder calls it a Jewish betrothal ring.",
-   "start": {
-    "y": 1600,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1899,
-    "p": "circa"
-   },
    "rel": [
     [
      "held_by",
@@ -2088,6 +2080,10 @@
      "v": "1889"
     },
     {
+     "k": "measurement note",
+     "v": "The holder’s figures give a wider opening than the length of the tube. The measurements are uncertain."
+    },
+    {
      "k": "date in the words of the holder",
      "v": "18th or 19th century"
     },
@@ -2537,14 +2533,6 @@
    "kind": "bookbinding",
    "label": "Book cover for Pentateuch and Five Scrolls",
    "tie": "The silver cover of a book with the Five Books of Moses and the Five Scrolls.",
-   "start": {
-    "y": 1700,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1732,
-    "p": "circa"
-   },
    "rel": [
     [
      "held_by",
@@ -2906,14 +2894,6 @@
    "kind": "textile",
    "label": "Torah ark curtain",
    "tie": "A curtain for a Torah ark.",
-   "start": {
-    "y": 1685,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1730,
-    "p": "circa"
-   },
    "rel": [
     [
      "held_by",
@@ -3034,14 +3014,6 @@
    "kind": "print",
    "label": "Josiah Celebrating Passover",
    "tie": "Christian artists showed King Josiah as he keeps the Passover.",
-   "start": {
-    "y": 1564,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1646,
-    "p": "circa"
-   },
    "rel": [
     [
      "held_by",
