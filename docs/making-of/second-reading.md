@@ -104,3 +104,9 @@ The days in the tables follow Hebcal. The Karaite dates stand in the accounts th
 I compared observances outside Israel with the [Canadian Jewish Archives](https://www.cjarchives.ca/en/resources/holiday-calendar-2021-2030/) for the years in common. For the combined Shemini Atzeret and Simchat Torah entry I compared the last day, Simchat Torah. For each of the three discrepancies I checked Chabad’s published dates. The start of Passover in 2029 and 2030 and the fast of Tisha b’Av in 2029 follow the dates in the museum. The tables also name the different dates in the Canadian calendar. [Passover](https://www.chabad.org/holidays/passover/pesach_cdo/aid/671901/jewish/When-Is-Passover-in-2027-2028-2029-2030-and-2031.htm) [Tisha b’Av](https://www.chabad.org/library/article_cdo/aid/671903/jewish/When-Is-Tisha-Bav-in-2027-2028-2029-2030-and-2031.htm)
 
 The other dates compared with Chabad are from the annual lists. Each table gives the count. For a feast starting at sunset, the day shown is the following daytime date. [2027](https://www.chabad.org/holidays/default_cdo/year/2027/jewish/holidays-2027.htm) [2028](https://www.chabad.org/holidays/default_cdo/year/2028/jewish/holidays-2028.htm) [2029](https://www.chabad.org/holidays/default_cdo/year/2029/jewish/holidays-2029.htm)
+
+## Subject entries · Gemini, 28 December 2026
+
+Gemini read the new entries against the attached abstracts and raised questions about the links. Codex compared the claims to the catalogue records and added sources where needed. The entries give examples from the studies. No person has checked them.
+
+The first entry distinguishes archaeological evidence from the biblical accounts. The findings on the seals supply the link to Jerusalem. The sermon entry distinguishes the movement from its literature. The calendar entry presents the two dates for the origin of the calendar as interpretations.

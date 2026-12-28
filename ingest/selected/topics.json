@@ -1,0 +1,107 @@
+{
+ "v": 1,
+ "about": "Subject entries based on journal abstracts. The statements are paraphrases. No person has checked them.",
+ "by": "Codex",
+ "model": "Codex",
+ "records": [
+  {
+   "id": "topic/worship-in-ancient-israel-and-judah",
+   "file": "articles/doaj/ancient-israel-archaeology.jsonl",
+   "kind": "history",
+   "label": "Worship in ancient Israel and Judah",
+   "tie": "Archaeologists study where people worshipped in the kingdoms of Israel and Judah.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Avraham Faust challenges the view that temples were widespread. He argues from the scarcity of known temple buildings that worship in homes and other settings was more common."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "Mitka Golub and colleagues compare names in biblical accounts with names on excavated objects. The five women’s names they found on the objects all came from seals or seal impressions in Jerusalem."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/jerusalem",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/1f52e2440b674e1d93d1aaef17a1cdee",
+     "loc": "Avraham Faust, 2019, abstract of Israelite Temples: Where Was Israelite Cult Not Practiced, and Why"
+    },
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/e16d9a4a2a034a7f906fc5dd3d8779e9",
+     "loc": "Mitka Golub, 2024, abstract of Cherchez la femme: Ancient Israelite Women’s Religion in Light of their Personal Names"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "topic/hasidic-sermons",
+   "file": "articles/doaj/baal-shem-tov.jsonl",
+   "kind": "history",
+   "label": "Hasidic sermons and writings",
+   "tie": "The Hasidic movement emerged in the second half of the eighteenth century.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Raphael Shuchat distinguishes the popular movement from the writings studied by a smaller circle. He describes sermons that connect the weekly Torah reading with Hasidic teachings."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/hasidism"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/6939d6a38b554b60b356846825644707",
+     "loc": "Raphael Shuchat, 2025, abstract of Hasidism: Its Thought and Theology"
+    }
+   ]
+  },
+  {
+   "id": "topic/a-calendar-in-the-dead-sea-scrolls",
+   "file": "articles/doaj/dead-sea-scrolls.jsonl",
+   "kind": "calendar",
+   "label": "A calendar in the Dead Sea Scrolls",
+   "tie": "The Dead Sea Scrolls attest a calendar of 364 days. Its origin is disputed.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "S. Najm argues that the author of the priestly account in Genesis used this calendar. The study sets that interpretation beside a later dating to the third or second century BCE. The study also mentions the calendar in Jubilees and Enoch."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "work/genesis"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/08ea1033e7ac43a0b5a62b524e240997",
+     "loc": "S. Najm, 2005, abstract of Jubilee Calendar Rescued From the Flood Narrative"
+    }
+   ]
+  }
+ ]
+}

@@ -711,7 +711,10 @@
   {
    "id": "axis/time/ancient-israel-and-judah-what-the-texts",
    "under": "Time",
-   "name": "ancient Israel and Judah: what the texts tell and what archaeology finds, kept apart"
+   "name": "ancient Israel and Judah: what the texts tell and what archaeology finds, kept apart",
+   "has": [
+    "topic/worship-in-ancient-israel-and-judah"
+   ]
   },
   {
    "id": "axis/time/exile-and-return",
@@ -787,7 +790,10 @@
   {
    "id": "axis/time/hasidism",
    "under": "Time",
-   "name": "Hasidism"
+   "name": "Hasidism",
+   "has": [
+    "topic/hasidic-sermons"
+   ]
   },
   {
    "id": "axis/time/pogroms-and-the-great-migrations",
@@ -1046,7 +1052,10 @@
   {
    "id": "axis/texts/the-dead-sea-scrolls",
    "under": "Texts",
-   "name": "the Dead Sea Scrolls"
+   "name": "the Dead Sea Scrolls",
+   "has": [
+    "topic/a-calendar-in-the-dead-sea-scrolls"
+   ]
   },
   {
    "id": "axis/texts/mishnah-tosefta-both-talmuds-midrash",
