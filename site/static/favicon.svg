@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#7A1FA2"/><rect x="10" y="14" width="12" height="12" fill="#FFFFFF"/><rect x="25" y="14" width="12" height="12" fill="#FFFFFF"/><rect x="40" y="14" width="12" height="12" fill="#FFFFFF"/><rect x="10" y="29" width="12" height="12" fill="#FFFFFF"/><rect x="25" y="29" width="12" height="12" fill="#FFFFFF"/><rect x="40" y="29" width="12" height="12" fill="#FFFFFF"/><rect x="10" y="44" width="42" height="8" fill="#FFFFFF"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"
+     viewBox="0 0 64 64" fill="#EFE6F1">
+  <rect width="64" height="64" fill="#7A1FA2"/>
+  <path d="M10 10 H20 V44 H10 Z"/>
+  <path d="M24 10 H40 V32 H24 Z"/>
+  <path d="M44 10 H54 V44 H24 V36 H44 Z"/>
+  <path d="M10 48 H54 V54 H10 Z"/>
+</svg>

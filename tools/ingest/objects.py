@@ -175,6 +175,8 @@ def record(holder, number, row, label, url, shown, span, facts, history):
     kind, slug, tie, rel = row[:4]
     name, _, source, path = HOLDERS[holder]
     rec = {'id': f'object/{slug}-{holder}-{number}', 'file': path, 'kind': kind, 'label': label, 'tie': tie}
+    if holder == 'met' and number == 706551:
+        rec['flags'] = ['prophet-depiction']
     if span:
         rec |= span
     rec['rel'] = [['held_by', f'holder/{name}']] + [list(r) for r in rel]
