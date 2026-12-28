@@ -432,6 +432,27 @@
      "tradition/hasidism"
     ]
    ]
+  },
+  {
+   "id": "topic/work-after-the-soviet-union",
+   "label": "Finding work after leaving the Soviet Union",
+   "kind": "history",
+   "file": "articles/doaj/soviet-jews.jsonl",
+   "tie": "William Berthomière studied the employment of Jews who moved to Israel after the collapse of the Soviet Union.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "William Berthomière, 2000, abstract of New Entrepreneurs in Israel: “Adventures” of the Integration of the Soviet Jews",
+     "url": "https://doaj.org/article/063fe4f145bc4f97b12f1c8167f31998"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "The study describes a mismatch between the skills of migrants and the jobs on offer. It examines why some started their own businesses, including the opportunity to serve other people from the former Soviet Union.",
+     "s": 0
+    }
+   ]
   }
  ]
 }

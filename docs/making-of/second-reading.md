@@ -122,3 +122,7 @@ The Sarajevo account follows the sequence of schools described by Milovanović. 
 ## Further topics · Gemini, 28 December 2026
 
 The study of public libraries gives a 1937 estimate and notes resistance to early libraries. The Geniza entry distinguishes the manuscript from the author’s interpretation. The Pentateuch study also mentions the Masoretic Text. The account of Buber names the author’s interpretation of his stories.
+
+## Further topics · Gemini, 28 December 2026
+
+The account of employment distinguishes the mismatch in skills from the opportunity to serve others from the former Soviet Union.
