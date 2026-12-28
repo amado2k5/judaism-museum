@@ -1,0 +1,1412 @@
+{
+ "v": 1,
+ "about": "Catalogue photographs with alt text from visual inspection. No person has checked these records.",
+ "by": "Codex",
+ "model": "Codex",
+ "records": [
+  {
+   "id": "media/met-239512",
+   "kind": "photograph",
+   "label": "Torah crown (keter)",
+   "file": "images/museums/met/239512.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/239512",
+   "credit": "The Metropolitan Museum of Art — Director's Fund, 2013",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/239512",
+     "loc": "object 239512"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/nga-59522",
+   "kind": "photograph",
+   "label": "A Jewish Rabbi",
+   "file": "images/museums/nga/59522.jpg",
+   "page": "https://www.nga.gov/artworks/59522",
+   "credit": "William P. Sherlock after Rembrandt van Rijn — National Gallery of Art",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "url": "https://www.nga.gov/artworks/59522",
+     "loc": "object 59522"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-751313",
+   "kind": "photograph",
+   "label": "Baraffael Family Hanukkah Lamp",
+   "file": "images/museums/met/751313.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/751313",
+   "credit": "Gaspare Vanneschi — The Metropolitan Museum of Art — Purchase, Acquisitions Fund, Friends of European Sculpture and Decorative Arts Gifts, Renée E. and Robert A. Belfer, Leon D. and Debra R. Black, Betsy and Ed Cohen/Arete, Mark Fisch and Rachel Davidson, Álvaro Saieh Bendeck, Ruth and Andrew Suzman, Ann Tenenbaum and Thomas H.  Lee, and Merryl H. and James S. Tisch Gifts, 2018",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/751313",
+     "loc": "object 751313"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-193714",
+   "kind": "photograph",
+   "label": "Jewish betrothal ring",
+   "file": "images/museums/met/193714.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/193714",
+   "credit": "The Metropolitan Museum of Art — Gift of J. Pierpont Morgan, 1917",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/193714",
+     "loc": "object 193714"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-910446",
+   "kind": "photograph",
+   "label": "Box for circumcision instruments",
+   "file": "images/museums/met/910446.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/910446",
+   "credit": "The Metropolitan Museum of Art — Purchase, Wrightsman Fellows, Dina Axelrad Perry, Keren Keshet - The Rainbow Foundation, and Susan and Ed Falk Gifts, 2024",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/910446",
+     "loc": "object 910446"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-910534",
+   "kind": "photograph",
+   "label": "Book cover for Mahzor prayer book with leather case",
+   "file": "images/museums/met/910534.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/910534",
+   "credit": "Giuseppe Merlini; Stamperia Bragadina — The Metropolitan Museum of Art — Purchase, Manda and Albert Kalimian Gift, in memory of Victoria and Rouhollah Kalimian, 2024",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/910534",
+     "loc": "object 910534"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-719480",
+   "kind": "photograph",
+   "label": "Book cover for Pentateuch and Five Scrolls",
+   "file": "images/museums/met/719480.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/719480",
+   "credit": "Tobias Schier — The Metropolitan Museum of Art — Purchase, Ruth and Andrew Suzman Gift, 2017",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/719480",
+     "loc": "object 719480"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-193555",
+   "kind": "photograph",
+   "label": "Cup with cover with Hebrew inscriptions",
+   "file": "images/museums/met/193555.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/193555",
+   "credit": "Joachim Michael Salecker — The Metropolitan Museum of Art — Gift of J. Pierpont Morgan, 1917",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/193555",
+     "loc": "object 193555"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-373051",
+   "kind": "photograph",
+   "label": "Ephraim Bueno, Jewish Physician",
+   "file": "images/museums/met/373051.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/373051",
+   "credit": "Rembrandt (Rembrandt van Rijn) — The Metropolitan Museum of Art — Gift of Douglas Dillon, 1983",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/373051",
+     "loc": "object 373051"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-98209",
+   "kind": "photograph",
+   "label": "Scroll of Esther for the Purim Festival",
+   "file": "images/museums/cleveland/98209.jpg",
+   "page": "https://clevelandart.org/art/1917.894",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1917.894",
+     "loc": "object 98209"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-926689",
+   "kind": "photograph",
+   "label": "Esther Scroll and Case",
+   "file": "images/museums/met/926689.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/926689",
+   "credit": "The Metropolitan Museum of Art — Gift of Jane and Stuart Weitzman, in honor of Oscar L. Tang and Agnes Hsu-Tang, 2025",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/926689",
+     "loc": "object 926689"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-189075",
+   "kind": "photograph",
+   "label": "Redemption of the First-Born Ceremony plate",
+   "file": "images/museums/met/189075.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/189075",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1906",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/189075",
+     "loc": "object 189075"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-912985",
+   "kind": "photograph",
+   "label": "Fish-form spice container (Besamim)",
+   "file": "images/museums/met/912985.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/912985",
+   "credit": "The Metropolitan Museum of Art — Purchase, Manda and Albert Kalimian Gift, in honor of Sabrina and Daniel Kalimian, 2025",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/912985",
+     "loc": "object 912985"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/nga-131864",
+   "kind": "photograph",
+   "label": "From the Jewish Quarter in Amsterdam: Fishmarket on the Street Corner",
+   "file": "images/museums/nga/131864.jpg",
+   "page": "https://www.nga.gov/artworks/131864",
+   "credit": "Max Liebermann — National Gallery of Art",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "url": "https://www.nga.gov/artworks/131864",
+     "loc": "object 131864"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-469064",
+   "kind": "photograph",
+   "label": "Jug",
+   "file": "images/museums/met/469064.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/469064",
+   "credit": "The Metropolitan Museum of Art — Purchase, 1899",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/469064",
+     "loc": "object 469064"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-239725",
+   "kind": "photograph",
+   "label": "Glass hexagonal jug with Jewish symbols",
+   "file": "images/museums/met/239725.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/239725",
+   "credit": "The Metropolitan Museum of Art — The Cesnola Collection, Purchased by subscription, 1874–76",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/239725",
+     "loc": "object 239725"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-469067",
+   "kind": "photograph",
+   "label": "Jug",
+   "file": "images/museums/met/469067.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/469067",
+   "credit": "The Metropolitan Museum of Art — Purchase, 1899",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/469067",
+     "loc": "object 469067"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-467077",
+   "kind": "photograph",
+   "label": "Jug",
+   "file": "images/museums/met/467077.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/467077",
+   "credit": "The Metropolitan Museum of Art — Theodore M. Davis Collection, Bequest of Theodore M. Davis, 1915",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/467077",
+     "loc": "object 467077"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-465921",
+   "kind": "photograph",
+   "label": "Bowl Fragments with Menorah, Shofar, and Torah Ark",
+   "file": "images/museums/met/465921.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/465921",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1918",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/465921",
+     "loc": "object 465921"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-912984",
+   "kind": "photograph",
+   "label": "Hanukkah lamp",
+   "file": "images/museums/met/912984.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/912984",
+   "credit": "August Ferdinand Gentzmer — The Metropolitan Museum of Art — Purchase, Manda and Albert Kalimian Gift, in honor of Sabrina and Daniel Kalimian, 2024",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/912984",
+     "loc": "object 912984"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-928696",
+   "kind": "photograph",
+   "label": "Hanukkah Lamp",
+   "file": "images/museums/met/928696.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/928696",
+   "credit": "Johannes van der Lely — The Metropolitan Museum of Art — Purchase, Manda and Albert Kalimian Gift, in honor of Sabrina and Daniel Kalimian, 2025",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/928696",
+     "loc": "object 928696"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-192064",
+   "kind": "photograph",
+   "label": "Hanukkah lamp",
+   "file": "images/museums/met/192064.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/192064",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1913",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/192064",
+     "loc": "object 192064"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-889186",
+   "kind": "photograph",
+   "label": "Hanukkah lamp",
+   "file": "images/museums/met/889186.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/889186",
+   "credit": "Pietro Borrani — The Metropolitan Museum of Art — Purchase, Ruth and Andrew Suzman Gift, 2022",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/889186",
+     "loc": "object 889186"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-773026",
+   "kind": "photograph",
+   "label": "Hebrew Bible",
+   "file": "images/museums/met/773026.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/773026",
+   "credit": "The Metropolitan Museum of Art — The Cloisters Collection, 2018",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/773026",
+     "loc": "object 773026"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-201744",
+   "kind": "photograph",
+   "label": "Holiday dish",
+   "file": "images/museums/met/201744.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/201744",
+   "credit": "The Metropolitan Museum of Art — Gift of R. Thornton Wilson, in memory of Florence Ellsworth Wilson, 1954",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/201744",
+     "loc": "object 201744"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-111691",
+   "kind": "photograph",
+   "label": "Interior of a Synagogue",
+   "file": "images/museums/cleveland/111691.jpg",
+   "page": "https://clevelandart.org/art/1930.22",
+   "credit": "Alessandro Magnasco (Italian, 1667–1749) — The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1930.22",
+     "loc": "object 111691"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-336668",
+   "kind": "photograph",
+   "label": "A Jewish Bride in Tangier",
+   "file": "images/museums/met/336668.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/336668",
+   "credit": "Eugène Delacroix — The Metropolitan Museum of Art — Purchase, Jacob H. Schiff Bequest, 1922",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/336668",
+     "loc": "object 336668"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/nga-109791",
+   "kind": "photograph",
+   "label": "Begraef-plaets der Joden, buyten Amsteldam (Jewish Cemetery outside Amsterdam)",
+   "file": "images/museums/nga/109791.jpg",
+   "page": "https://www.nga.gov/artworks/109791",
+   "credit": "Abraham Blooteling after Jacob van Ruisdael — National Gallery of Art",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "url": "https://www.nga.gov/artworks/109791",
+     "loc": "object 109791"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-368232",
+   "kind": "photograph",
+   "label": "The Jewish Family Sitting Around the Stove",
+   "file": "images/museums/met/368232.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/368232",
+   "credit": "Johann Christoph Erhard — The Metropolitan Museum of Art — The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1949",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/368232",
+     "loc": "object 368232"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/nga-153753",
+   "kind": "photograph",
+   "label": "The Jewish Quarter in Amsterdam",
+   "file": "images/museums/nga/153753.jpg",
+   "page": "https://www.nga.gov/artworks/153753",
+   "credit": "Max Liebermann — National Gallery of Art",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "url": "https://www.nga.gov/artworks/153753",
+     "loc": "object 153753"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-437974",
+   "kind": "photograph",
+   "label": "Scene in the Jewish Quarter of Constantine",
+   "file": "images/museums/met/437974.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/437974",
+   "credit": "Théodore Chassériau — The Metropolitan Museum of Art — Purchase, The Annenberg Foundation Gift, 1996",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/437974",
+     "loc": "object 437974"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/nga-8473",
+   "kind": "photograph",
+   "label": "Jewish Quarters in Amsterdam",
+   "file": "images/museums/nga/8473.jpg",
+   "page": "https://www.nga.gov/artworks/8473",
+   "credit": "Auguste Lepère — National Gallery of Art",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "url": "https://www.nga.gov/artworks/8473",
+     "loc": "object 8473"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-670274",
+   "kind": "photograph",
+   "label": "Jewish Woman in Algeria",
+   "file": "images/museums/cleveland/670274.jpg",
+   "page": "https://clevelandart.org/art/2024.7",
+   "credit": "attributed to Jean Geiser (Swiss, 1848–1923, active in Algeria) — The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2024.7",
+     "loc": "object 670274"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/nga-58071",
+   "kind": "photograph",
+   "label": "Jewish Woman of Algiers (Juive d'Alger et une rue à Alger)",
+   "file": "images/museums/nga/58071.jpg",
+   "page": "https://www.nga.gov/artworks/58071",
+   "credit": "Eugène Delacroix — National Gallery of Art",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "url": "https://www.nga.gov/artworks/58071",
+     "loc": "object 58071"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-232047",
+   "kind": "photograph",
+   "label": "Jewish Woman of Algiers",
+   "file": "images/museums/met/232047.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/232047",
+   "credit": "Charles-Henri-Joseph Cordier; Charles-François Rossigneux — The Metropolitan Museum of Art — European Sculpture and Decorative Arts Fund, 2006",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/232047",
+     "loc": "object 232047"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-334259",
+   "kind": "photograph",
+   "label": "Jewish Woman of Algiers Seated on the Ground",
+   "file": "images/museums/met/334259.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/334259",
+   "credit": "Théodore Chassériau — The Metropolitan Museum of Art — Rogers Fund, 1964",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/334259",
+     "loc": "object 334259"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-372626",
+   "kind": "photograph",
+   "label": "Jews' Quarter, Amsterdam",
+   "file": "images/museums/met/372626.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/372626",
+   "credit": "James McNeill Whistler — The Metropolitan Museum of Art — Harris Brisbane Dick Fund, 1917",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/372626",
+     "loc": "object 372626"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-900497",
+   "kind": "photograph",
+   "label": "Josiah Celebrating Passover",
+   "file": "images/museums/met/900497.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/900497",
+   "credit": "Claes Jansz. Visscher; Philips Galle; Maarten van Heemskerck — The Metropolitan Museum of Art — Gift of Fern and Lewis Lowenfels, 2022",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/900497",
+     "loc": "object 900497"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/nga-127799",
+   "kind": "photograph",
+   "label": "An Elderly Jew and a Muslim Tartar in the Crimea",
+   "file": "images/museums/nga/127799.jpg",
+   "page": "https://www.nga.gov/artworks/127799",
+   "credit": "Auguste Raffet — National Gallery of Art",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "url": "https://www.nga.gov/artworks/127799",
+     "loc": "object 127799"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-921046",
+   "kind": "photograph",
+   "label": "Ketubah (Jewish Marriage Certificate)",
+   "file": "images/museums/met/921046.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/921046",
+   "credit": "The Metropolitan Museum of Art — Purchase, 2017 and 2018 NoRuz at The Met Benefits, 2025",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/921046",
+     "loc": "object 921046"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-444796",
+   "kind": "photograph",
+   "label": "Lamp with Jewish Symbols",
+   "file": "images/museums/met/444796.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/444796",
+   "credit": "The Metropolitan Museum of Art — Edward C. Moore Collection, Bequest of Edward C. Moore, 1891",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/444796",
+     "loc": "object 444796"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-906341",
+   "kind": "photograph",
+   "label": "Portrait of a Man with a Hebrew Tablet",
+   "file": "images/museums/met/906341.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/906341",
+   "credit": "Antonio Campi — The Metropolitan Museum of Art — Purchase, Dina Axelrad Perry, Albert Kalimian, in memory of Victoria and Rouhollah Kalimian, Kirsh Foundation, Keren Keshet - The Rainbow Foundation, The New York Community Trust-Florence S. Daniels Fund, Ruth and Andrew Suzman, Maimonides Fund, Mark Fisch, and Susan and Ed Falk Gifts, 2024",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/906341",
+     "loc": "object 906341"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-747536",
+   "kind": "photograph",
+   "label": "Jewish Musician in Mogador Costume",
+   "file": "images/museums/met/747536.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/747536",
+   "credit": "Eugène Delacroix — The Metropolitan Museum of Art — Gift from the Karen B. Cohen Collection of Eugène Delacroix, in honor of Katherine C. Horowitz and Scott Glassman, 2024",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/747536",
+     "loc": "object 747536"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-337389",
+   "kind": "photograph",
+   "label": "Jewish Musician in Mogador Costume, Morocco, from \"Le Magasin Pittoresque\"",
+   "file": "images/museums/met/337389.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/337389",
+   "credit": "Eugène Delacroix; Andrew, Best, Leloir, Hotelin et Régnier — The Metropolitan Museum of Art — Harris Brisbane Dick Fund, 1932",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/337389",
+     "loc": "object 337389"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-189110",
+   "kind": "photograph",
+   "label": "Plate",
+   "file": "images/museums/met/189110.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/189110",
+   "credit": "I. A. S. II — The Metropolitan Museum of Art — Rogers Fund, 1906",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/189110",
+     "loc": "object 189110"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-442927",
+   "kind": "photograph",
+   "label": "Phylactery (tefillin)",
+   "file": "images/museums/met/442927.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/442927",
+   "credit": "The Metropolitan Museum of Art — Museum Accession",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/442927",
+     "loc": "object 442927"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-465957",
+   "kind": "photograph",
+   "label": "Hexagonal Pilgrim's Jar with Jewish Symbol",
+   "file": "images/museums/met/465957.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/465957",
+   "credit": "The Metropolitan Museum of Art — Bequest of Walter C. Baker, 1971",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/465957",
+     "loc": "object 465957"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-189093",
+   "kind": "photograph",
+   "label": "Plate with Hebrew inscriptions",
+   "file": "images/museums/met/189093.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/189093",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1906",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/189093",
+     "loc": "object 189093"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-848465",
+   "kind": "photograph",
+   "label": "The Festival of Purim (La fête de Purim); Interior of the Portuguese Synagogue in Amsterdam",
+   "file": "images/museums/met/848465.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/848465",
+   "credit": "Balthasar Bernaerts; Louis Fabritius Dubourg — The Metropolitan Museum of Art — Gift of Dr. and Mrs. Arthur H. Elkind, in celebration of the Museum’s 150th Anniversary, 2020",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/848465",
+     "loc": "object 848465"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-208949",
+   "kind": "photograph",
+   "label": "Purim plate",
+   "file": "images/museums/met/208949.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/208949",
+   "credit": "Charles Loyal — The Metropolitan Museum of Art — Gift of R. Thornton Wilson, in memory of Florence Ellsworth Wilson, 1954",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/208949",
+     "loc": "object 208949"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-909646",
+   "kind": "photograph",
+   "label": "Purim plate",
+   "file": "images/museums/met/909646.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/909646",
+   "credit": "The Metropolitan Museum of Art — Gift of the Moldovan Family Collection, in memory of Mrs. Jean and Dr. Alfred Moldovan, 2024",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/909646",
+     "loc": "object 909646"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-336256",
+   "kind": "photograph",
+   "label": "The Entrance Hall of the Regensburg Synagogue",
+   "file": "images/museums/met/336256.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/336256",
+   "credit": "Albrecht Altdorfer — The Metropolitan Museum of Art — Harris Brisbane Dick Fund, 1926",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/336256",
+     "loc": "object 336256"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-226254",
+   "kind": "photograph",
+   "label": "Hebrew ritual lace (one of four)",
+   "file": "images/museums/met/226254.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/226254",
+   "credit": "The Metropolitan Museum of Art — Gift of Mrs. George Nichols, from the collection of her mother, Mrs. J.P. Morgan (1868-1925), 1938",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/226254",
+     "loc": "object 226254"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-226266",
+   "kind": "photograph",
+   "label": "Hebrew ritual lace (part of a set)",
+   "file": "images/museums/met/226266.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/226266",
+   "credit": "The Metropolitan Museum of Art — Gift of Mrs. George Nichols, from the collection of her mother, Mrs. J.P. Morgan (1868-1925), 1938",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/226266",
+     "loc": "object 226266"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-937064",
+   "kind": "photograph",
+   "label": "Sabbath lamp",
+   "file": "images/museums/met/937064.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/937064",
+   "credit": "Johannes Schiotling — The Metropolitan Museum of Art — Purchase, Manda and Albert Kalimian Gift, in honor of Sabrina and Daniel Kalimian, 2026",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/937064",
+     "loc": "object 937064"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-449848",
+   "kind": "photograph",
+   "label": "Seal with Hebrew Inscription",
+   "file": "images/museums/met/449848.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/449848",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1940",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/449848",
+     "loc": "object 449848"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-912983",
+   "kind": "photograph",
+   "label": "Passover seder plate",
+   "file": "images/museums/met/912983.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/912983",
+   "credit": "Israel Lattes — The Metropolitan Museum of Art — Purchase, Manda and Albert Kalimian Gift, in honor of Sabrina and Daniel Kalimian, 2024",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/912983",
+     "loc": "object 912983"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-500995",
+   "kind": "photograph",
+   "label": "Shofar",
+   "file": "images/museums/met/500995.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/500995",
+   "credit": "The Metropolitan Museum of Art — The Crosby Brown Collection of Musical Instruments, 1889",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/500995",
+     "loc": "object 500995"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-502076",
+   "kind": "photograph",
+   "label": "Shofar",
+   "file": "images/museums/met/502076.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/502076",
+   "credit": "The Metropolitan Museum of Art — The Crosby Brown Collection of Musical Instruments, 1889",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/502076",
+     "loc": "object 502076"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-500994",
+   "kind": "photograph",
+   "label": "Shofar",
+   "file": "images/museums/met/500994.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/500994",
+   "credit": "The Metropolitan Museum of Art — The Crosby Brown Collection of Musical Instruments, 1889",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/500994",
+     "loc": "object 500994"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-503949",
+   "kind": "photograph",
+   "label": "Shofar",
+   "file": "images/museums/met/503949.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/503949",
+   "credit": "The Metropolitan Museum of Art — The Crosby Brown Collection of Musical Instruments, 1889",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/503949",
+     "loc": "object 503949"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-502916",
+   "kind": "photograph",
+   "label": "Shofar",
+   "file": "images/museums/met/502916.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/502916",
+   "credit": "The Metropolitan Museum of Art — The Crosby Brown Collection of Musical Instruments, 1889",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/502916",
+     "loc": "object 502916"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-505748",
+   "kind": "photograph",
+   "label": "Shofar",
+   "file": "images/museums/met/505748.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/505748",
+   "credit": "The Metropolitan Museum of Art — Gift of The University Museum, University of Pennsylvania, 1953",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/505748",
+     "loc": "object 505748"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/nga-178000",
+   "kind": "photograph",
+   "label": "Sketch of a Polish Jew",
+   "file": "images/museums/nga/178000.jpg",
+   "page": "https://www.nga.gov/artworks/178000",
+   "credit": "Washington Allston — National Gallery of Art",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "url": "https://www.nga.gov/artworks/178000",
+     "loc": "object 178000"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-679878",
+   "kind": "photograph",
+   "label": "Jérusalem. Synagogue juive et environs",
+   "file": "images/museums/met/679878.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/679878",
+   "credit": "Louis de Clercq; H. Jannin; J. Blondeau et Antonin — The Metropolitan Museum of Art — Gilman Collection, Gift of The Howard Gilman Foundation, 2005",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/679878",
+     "loc": "object 679878"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-744859",
+   "kind": "photograph",
+   "label": "Synagogue",
+   "file": "images/museums/met/744859.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/744859",
+   "credit": "Rudolph Ackermann, London; Thomas Rowlandson; Auguste Charles Pugin; Thomas Sutherland — The Metropolitan Museum of Art — The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1959",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/744859",
+     "loc": "object 744859"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/nga-56983",
+   "kind": "photograph",
+   "label": "Jewish Synagogue, N.Y.",
+   "file": "images/museums/nga/56983.jpg",
+   "page": "https://www.nga.gov/artworks/56983",
+   "credit": "Alexander Jackson Davis — National Gallery of Art",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "url": "https://www.nga.gov/artworks/56983",
+     "loc": "object 56983"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-145159",
+   "kind": "photograph",
+   "label": "The Jewish Boy",
+   "file": "images/museums/cleveland/145159.jpg",
+   "page": "https://clevelandart.org/art/1970.33",
+   "credit": "Medardo Rosso (Italian, 1859–1928) — The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1970.33",
+     "loc": "object 145159"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-371737",
+   "kind": "photograph",
+   "label": "The Synagogue",
+   "file": "images/museums/met/371737.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/371737",
+   "credit": "Rembrandt (Rembrandt van Rijn) — The Metropolitan Museum of Art — Gift of Felix M. Warburg and his family, 1941",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/371737",
+     "loc": "object 371737"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-849457",
+   "kind": "photograph",
+   "label": "Torah ark curtain",
+   "file": "images/museums/met/849457.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/849457",
+   "credit": "The Metropolitan Museum of Art — Gift of Dr. Eugene and Carmel Krauss, 2021",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/849457",
+     "loc": "object 849457"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-633650",
+   "kind": "photograph",
+   "label": "Torah binder",
+   "file": "images/museums/met/633650.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/633650",
+   "credit": "Miriam Foa — The Metropolitan Museum of Art — Gift of Karen B. Cohen, in honor of Dr. Michael J. Zelefsky, 2013",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/633650",
+     "loc": "object 633650"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-903518",
+   "kind": "photograph",
+   "label": "Pair of Torah finials (Rimmonim)",
+   "file": "images/museums/met/903518.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/903518",
+   "credit": "The Metropolitan Museum of Art — Purchase, Dina Axelrad Perry and Ruth and Andrew Suzman Gifts, 2023",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/903518",
+     "loc": "object 903518"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-239519",
+   "kind": "photograph",
+   "label": "Pair of Torah finials (rimonim)",
+   "file": "images/museums/met/239519.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/239519",
+   "credit": "A.M. — The Metropolitan Museum of Art — Purchase, Mortimer B. Zuckerman Gift and Fletcher Fund, 2013",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/239519",
+     "loc": "object 239519"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-666301",
+   "kind": "photograph",
+   "label": "Pair of Torah finials (rimonim)",
+   "file": "images/museums/met/666301.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/666301",
+   "credit": "Andrea Zambelli \"L'Honnesta\" — The Metropolitan Museum of Art — Walter and Leonore Annenberg Acquisitions Endowment Fund, 2016",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/666301",
+     "loc": "object 666301"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-217388",
+   "kind": "photograph",
+   "label": "Towel",
+   "file": "images/museums/met/217388.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/217388",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1909",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/217388",
+     "loc": "object 217388"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-230367",
+   "kind": "photograph",
+   "label": "Fragment",
+   "file": "images/museums/met/230367.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/230367",
+   "credit": "The Metropolitan Museum of Art — Gift of Nanette B. Kelekian, in honor of Olga Raggio, 2002",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/230367",
+     "loc": "object 230367"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-906820",
+   "kind": "photograph",
+   "label": "Wedding Cup in case",
+   "file": "images/museums/met/906820.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/906820",
+   "credit": "Hunt & Roskell; Robert Hennell III — The Metropolitan Museum of Art — Purchase, Jewish Ritual Art Acquisitions Fund, 2024",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/906820",
+     "loc": "object 906820"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/nga-163335",
+   "kind": "photograph",
+   "label": "Western Wall and Omar Mosque, Jerusalem",
+   "file": "images/museums/nga/163335.jpg",
+   "page": "https://www.nga.gov/artworks/163335",
+   "credit": "James Robertson — National Gallery of Art",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "url": "https://www.nga.gov/artworks/163335",
+     "loc": "object 163335"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  }
+ ]
+}

@@ -386,7 +386,8 @@ ul.rows > li::after { content: ""; display: block; clear: both; }
 .m-cite { font: 0.72em/0 var(--ui); vertical-align: super; }
 .m-cite a { padding: 0.35em 0.2em; text-decoration: none; }
 .m-notice { border-block: 1.5px solid var(--ink); padding: 0.7rem 0; margin: 0 0 1.2rem; max-width: 70ch; font-family: var(--ui); }
-figure.m-fig img { max-height: 82vh; width: auto; }
+figure.m-fig > a { display: block; width: fit-content; max-width: 100%; }
+figure.m-fig img { max-height: 82vh; }
 .letters ul, .pager ul { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; list-style: none; padding: 0; justify-content: center; }
 .letters a, .pager a { display: inline-block; min-width: 1.75rem; min-height: 1.75rem; }
 main [role="search"] { align-items: center; display: flex; flex-flow: row wrap; gap: 0.5rem; margin-bottom: 0.75rem; }

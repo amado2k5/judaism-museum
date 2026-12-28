@@ -1,0 +1,14 @@
+{
+ "about": "The finished photographs of the selected objects. No person has checked them.",
+ "looked": [
+  {
+   "set": "selected-pictures",
+   "pictures": 78,
+   "how": "Gemini inspected the numbered sheets of the finished files. ChatGPT 6.3 Astra Pro independently checked the pictures with title warnings. The hashes are in content/reviews/media.json.",
+   "at": "2026-12-28"
+  }
+ ],
+ "flag": [],
+ "clear": [],
+ "drop": []
+}

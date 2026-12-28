@@ -1,0 +1,649 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "media/cleveland-111691",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "764502e0d3baa1f535143d178ce718ffd535dc8408bbba23ba725e5d9f461e17",
+   "reason": "A crowded synagogue interior has a high vaulted ceiling and a central platform. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-145159",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d5c22f89b6d9a7be2714b7ab0484e340cd1cf8c9c021f94545f8020f3e201171",
+   "reason": "A rough pale bust depicts a boy with his head slightly bowed. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-670274",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "a07033da21bad080d473519d2633bcca5993b0a4304add8c62a407df588a9432",
+   "reason": "An oval photograph shows a seated woman wearing a headscarf and embroidered clothing. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-98209",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "fbbf894f3fb3d40eba0bcc1d3e99f97e31191bfde8b2f180dd5eac1fd32a65ee",
+   "reason": "Closely spaced lines of Hebrew writing fill a pale scroll in columns. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-189075",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "4ac429cf455ac7440542543fadaad72a5479dd7a64577c2ce977f460ab00f507",
+   "reason": "A circular plate bears a crown and two lions above a tree, with writing around the rim. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-189093",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "7a11668046a43ec109e71960405c381d5566b9a4506bbc44f851ebbad1ae47d0",
+   "reason": "A wide metal rim bears fine inscriptions and engraved figures around a plain centre. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-189110",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "1a8ba5e5120b808c01edf94bf1fbf2268397d1972b1163742d46d1bfc0146244",
+   "reason": "An engraved star fills the centre of a round metal plate with a patterned rim. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-192064",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "44f1ac459acf12b88a607db081774ab787f47f7bb519fe0486e7075224a3d0bb",
+   "reason": "A crown tops an oval backplate decorated with flowers and fruit. Small cups project below. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-193555",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "1276f9a3c4029e0b499a3a9d4b05eb0b40fe0361765a541ee520425689a968e6",
+   "reason": "A tall silver and gold cup has a domed lid, a pointed finial and figures under arches around its sides. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-193714",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "c3b499c99a9615a5701fc0b49d671542bbc3ab134f62951ab79692e9932704b0",
+   "reason": "A gold ring has a tiny roof of blue enamel, with filigree and blue stones around the band. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-201744",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "3ec629687e67856c097d9b729488e2c211603b58bb99e7f09f7cf8e2d13df9d5",
+   "reason": "A white dish with a scalloped rim bears Hebrew writing surrounded by pink flowers and green leaves. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-208949",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "c7081335ede1ca932a2f1cef0be47d9bdd076720f71c504140fc3686ae0646dd",
+   "reason": "A painted rider and a person on foot appear among flowers inside rings of Hebrew writing. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-217388",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "7ab95abd796076f4388385c6c7b4334703e2bc63b966753f35bec0724101551a",
+   "reason": "A pale fringed towel has a red circular design above a square embroidered flower panel. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-226254",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "c1f12f1dc600ad7f19e685ad66cfa7cd7539ed598b4430f924840af0a234b34c",
+   "reason": "A long strip of pale lace carries a repeating pattern of curling vines. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-226266",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "83df9a267a92a77dce4a8946db634739156efa5c7b2fc7f2b5152879d3b27fa6",
+   "reason": "A circle of pale lace has a symmetrical arrangement of embroidered leaves and flowers. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-230367",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "fed011d7d4f916ed1667678345581c3cde319b0d8fd3253f5a2d290072d0b121",
+   "reason": "Red flowers and green leaves surround two openings in a round embroidered fragment. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-232047",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "9592d21846c2dba837abcbd05ea1b8f1c4384e383cc08b5b81b34dbd42816221",
+   "reason": "A bust shows a woman in a patterned head covering with a pale shawl around her shoulders. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-239512",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "f188d72786cb78238a029878e6c58647d2ef3953cfe94d0f3f256ad55acde077",
+   "reason": "A silver crown has a broad engraved band and open curls of metal around small gold ornaments. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-239519",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "defdf18cf6031db3b33e9ff9f455a311967ad1c9a0bda930f5493c838dbcbf27",
+   "reason": "Two silver finials have domed tops, inscribed panels and small bells on chains. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-239725",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "45f14d9da1f152f0db2312cff052229244d1daac72448bb20775c78073aeb342",
+   "reason": "A pale glass jug has a six-sided body with raised designs and a flaring spout. The photograph shows a catalogue object with no modern casualties or detainees.",
+   "second": {
+    "reader": "ChatGPT 6.3 Astra Pro, image reader",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "id": "media/met-334259",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "4da42609bf74d7437d37cb5fd597bd1fc7682bc14456e4a242fddc71e248801e",
+   "reason": "A seated woman rests her head on her hand. Faint notes run down the right of the drawing. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-336256",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d36db13244ef408abd12a547f4f38e1735df28db0b156ddf8651f6416d88093f",
+   "reason": "A print shows two figures in a vaulted entrance hall with a round window at the far end. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-336668",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "3f4f91671cb88ebbadea9da47139e0af772d579f64f619972a86e35dd0fe8af6",
+   "reason": "A seated woman with a tall headdress extends her hand to a second woman beside her. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-337389",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "bce446b3c05c6241519108a6a64f1e89d328220eb0e5edd7a043c27a6e56a907",
+   "reason": "A seated musician plays a bowed instrument while a drum rests at his side. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-368232",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "ae747e3244d8725c1bf0214f2d48f196a0946cfbaf40ac36f9082d8aa89eea57",
+   "reason": "Several people sit near a large stove while a child stands beside a table. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-371737",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "662d3ff94a32f62a3e206c5d78217c4b0713a331950b7f78bfcd0dec1043345e",
+   "reason": "Men stand and talk in small groups around the entrance of a synagogue. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-372626",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "60fa8a1fefbe4f631713d6f33fd955e16d89401c7aa942cf5ec80e9113daec24",
+   "reason": "Dark diagonal lines cross a print of buildings beside a street in Amsterdam. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-373051",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "cece8e2050a1e92af6b8166d8cc9ee13bef53f0d1bcc3c3188c5661018ff3b24",
+   "reason": "A man in a broad hat and dark cloak rests one hand on a stair rail in this print. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-437974",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "3fe10f8a9a0d625601bfa56d5c03efc0b53777da1214595817afb367edbd89a0",
+   "reason": "Two women stand beside an infant in a cradle suspended by ropes from the ceiling. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-442927",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "b1b5b9dcbf49f520dc2c64ed94e266fa08e1c4bbc61d87c8e2c8fd4e63c033fc",
+   "reason": "A small black box is attached to a long strap that loops around it. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-444796",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "c25eb506daa5ff439bd716d3213d85e0bdfad161fe2200b87dd95497cefa5154",
+   "reason": "A pointed clay lamp has three openings and a raised pattern of small circles. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-449848",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "9b2947a9cea63359aa0cfc468c46f8d1108800fba7fc200bbc78ac844ed6d873",
+   "reason": "A small red rectangular seal bears several lines of Hebrew writing. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-465921",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "5a7c37ea0ccc3f7e69f2f165f89c4ad8ef5e473032122f44fbebd7b226cf7f62",
+   "reason": "Fragments of greenish glass bear gold designs of a Torah ark, a menorah and a shofar. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-465957",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "3eca46c67f1c830b320fc85ef6fd027a659e806c4f1ab205929d939b1dfd163e",
+   "reason": "A six-sided jar has a short flared neck and geometric decoration on its sides. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-467077",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "65c4937bd5e5f22d6d9221a737d716f9261551ed30f5a83c4e1def007d5fb636",
+   "reason": "A dark square jug has a long neck, a flared spout and a curved handle with a small loop. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-469064",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "3d840bffe8e82804731feb1fb54385022cf9173b3f8ee42d353275e3a5db692c",
+   "reason": "A dark jug has a square body, a tall neck and a curved handle that reaches above the lip. The photograph shows a catalogue object with no modern casualties or detainees.",
+   "second": {
+    "reader": "ChatGPT 6.3 Astra Pro, image reader",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "id": "media/met-469067",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "acfbc63ef2a17d9d03eedeaa4baacfc6900dc41f36bb411caac2ac5b8a220be1",
+   "reason": "A squat brown glass jug has a square body and a thick rounded lip. The photograph shows a catalogue object with no modern casualties or detainees.",
+   "second": {
+    "reader": "ChatGPT 6.3 Astra Pro, image reader",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "id": "media/met-500994",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "ad05a90159ac485c41b84d072abf467512e14936e27b0aa7c1e88b02e5352c58",
+   "reason": "A slender horn twists in an S shape from its narrow tip to the wide opening. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-500995",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "00d0d893e66b03171ec9a554b743d7cc07cbf75fc95cfaedc1f73017dde9d0fb",
+   "reason": "A short horn curves upward to a broad, notched opening. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-502076",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "1c1b28138d581117eed73fd9d608b00c76b1ab6e05121491170301824e3a50c8",
+   "reason": "A long, slender horn has a gentle bend and an upturned, serrated end. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-502916",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "e4d29a117bfa216eceb8fc9e70e6ca1eaf3a771a8f0f126c8c34a82e30cc21dc",
+   "reason": "A curved horn has rows of dots and crossed lines near its broad opening. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-503949",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "29ada0acddb06d7ac339cae1f2cd0ca2ab8da4cffbc4683fe21ff921374687c2",
+   "reason": "Hebrew letters and decorative bands run along a horn with an upturned end. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-505748",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "51dd6347c1b54298e512b9dd496f6d273001e7d30b3f4ebc6da155147055d96e",
+   "reason": "A smooth brown horn widens and curves upward to a scalloped rim. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-633650",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "9eae6b4ee10a376797cd2843bdbb9552d9a3abc15b8c617c7448c7feb254d5bc",
+   "reason": "A long narrow strip of fabric bears a repeating pattern of tiny flowers. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-666301",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "7de4ac987ec0cbb82b4b0d8c57fffe6b471a5bde54e0b298381fce499172b314",
+   "reason": "Two tall openwork finials have tiered towers with small pendants hanging from chains. The photograph shows a catalogue object with no modern casualties or detainees.",
+   "second": {
+    "reader": "ChatGPT 6.3 Astra Pro, image reader",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "id": "media/met-679878",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "aa2b7e4e795fb36c16bc1d4244917082cc286ae4d2e46cd843c3b8864d857794",
+   "reason": "A photograph looks over stone rooftops towards the buildings and hills of Jerusalem. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-719480",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "1e444c9918e5bde1fdd15e1574ff536c595958b7ec63c74fd3fbc5b1c4c12067",
+   "reason": "Openwork silver scrolls surround an oval panel on a book cover with a gold ground. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-744859",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "6de92fbe063cb1fc6249a534fcfa383d68b15e179748688eb220ba18e588bc4d",
+   "reason": "A congregation faces a raised platform beneath hanging chandeliers and high arched windows. The photograph shows a catalogue object with no modern casualties or detainees.",
+   "second": {
+    "reader": "ChatGPT 6.3 Astra Pro, image reader",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "id": "media/met-747536",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "1c70de2d126ed833b2e8161bf397e031576b300aeac7a1dbdce21382db9c3fbc",
+   "reason": "A faint sketch shows a seated musician holding a stringed instrument, with a drum beside him. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-751313",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "51e06cbd7b2394cbde1f924276fa24320174bfce56f33d0596b0a3daaf396678",
+   "reason": "An arched silver lamp hangs from a cord. A branching lamp motif stands above a row of small cups. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-773026",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "8cbe696405eeeb693f864035f6069ee0cf218afa02b04a3956a2fb09556c4228",
+   "reason": "An open manuscript shows two blocks of Hebrew text framed in blue and coloured ornament. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-848465",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d071839c586f55568d8c2381c26635b2711c1b671116868594b54a8fbc17404b",
+   "reason": "A crowd fills a synagogue with tall columns, arched windows and a central platform. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-849457",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "3dd672e004718de18966ebed2a8a96770d8194a694d7558a557d18ab98799ec0",
+   "reason": "An orange-brown curtain has a dense floral border around a faded rectangular central panel. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-889186",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "0fabf0f9b5a500513882ab7634769cf60a655fd3a9e215d2b932255bff751cf5",
+   "reason": "A silver lamp has eight cups in a row and two raised holders on either side of a decorated back. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-900497",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "34cad7870f8dd8c00d122c0ab30e4253f483d4327bb58f3f6b9c227afcc21f67",
+   "reason": "A crowd in a large hall gathers around a raised platform and a small fire. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-903518",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "f82fde9e09b1bb9618bf50b552992d62d42cef8fd5552ca06ba31dd0cb78c4bf",
+   "reason": "Two gilded finials with openwork shafts and crown tops stand on broad round bases. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-906341",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "cb992cfa7c89c09ff6406fb2149d481e06a1cff6eefe9b8927f45d8642f99dca",
+   "reason": "A man in black rests both hands on a tablet bearing Hebrew letters. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-906820",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "b13b50c049ca7cf992c30e63ad852192c38db7e24b78a3fa373cd382c8a699bd",
+   "reason": "A dark carved cup with a silver foot and lid stands beside its open blue-lined case. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-909646",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "cb2d69a7454a4e3c73dec2d9eaf55dbb58f653e557da35f8ff614e20d86096f7",
+   "reason": "A metal plate shows a rider, a figure on foot and a building, surrounded by an inscription. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-910446",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "5800e5697a0c30b8cb43a16acd478837e7761cc2c5363bf33e2284822c3ee0bc",
+   "reason": "A dark oval box with a fitted lid is covered in intricate patterns. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-910534",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "2d5f4194d47a9f4b15f121e0e5c4193bac7cea52d5871cc8800db698ee6bf90e",
+   "reason": "A silver book cover has curling raised leaves around a central shield, with matching decoration on the spine. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-912983",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "ab7b74e130900896a7c1ab49f15122678e54b3709a574d7370cfddb4e0a75eb1",
+   "reason": "A silver plate has a raised centre surrounded by patterned circles and a broad floral border. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-912984",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "e253257fb427b1f098b1e4ae3b29d31f248943fa289db85d44293c1490e1b796",
+   "reason": "A silver lamp on short feet has a floral backplate and a small cup on a raised arm. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-912985",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "b714176137fc9218ad0ec0ba273a50be45b99135bab186a1204529c793280945",
+   "reason": "A silver fish has overlapping scales, a green eye and a fan-shaped tail. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-921046",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "6c72b87978983b32d2f3a8f51636acbd15c3e92f50395167c438f2281635df9b",
+   "reason": "A marriage certificate has dense handwriting enclosed by a border of coloured flowers. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-926689",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "5041b20b5b5dfdf3ea3f767201fc2bbb7656152968982b7e8deae42b19a8913a",
+   "reason": "Two columns of Hebrew text extend from an ornate gold case with a long handle. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-928696",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "708869515659e4625c8ac49f6707758d8458389a5c8d82c3ab34c267db4db0f9",
+   "reason": "A crowned shield and sprays of flowers rise above a row of cups on a silver lamp. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-937064",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "1095a01ec0eb8ea4393b3aa6b715a33418f1990cecf843102db7ad1cf1f134c7",
+   "reason": "A suspended silver lamp has a star-shaped row of cups with a drip plate below. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/nga-109791",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "def6d0ecd0fd762f4fd71c4bcb88c7d46baaf8f8e11ed85117f536658d358d5a",
+   "reason": "A print shows graves under trees with a steeple visible in the distance. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/nga-127799",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "724b5d367db42ebf148eddef749b27cfb7ee66172fffc9f3e4009a1b1c4554c4",
+   "reason": "A seated man and a standing man appear beside two studies of a head and a drawing of a hand. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/nga-131864",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "090cb673b04aada6f41ed83ee229a9db070ee1892f6e7df143435872e467edae",
+   "reason": "A crowd gathers around a street market stall in a sketch of a busy corner. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/nga-153753",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "0ca01bce5653831513e5a866529043dca4c6b4ca05fc736fe8a995a9b6e1eb99",
+   "reason": "A busy street in Amsterdam is lined with shops and crowded with pedestrians and carts. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/nga-163335",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "333866a29690515c7ad529bef267ea7c9ed7f9e4f2cf0db8ab5cd160cc8013b6",
+   "reason": "A photograph shows a long stone wall below the dome and towers of Jerusalem. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/nga-178000",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "9bea22fe4df3cb4bd8b90c69dce61e9faab831e74cd04091b6117c206a9cc4dd",
+   "reason": "A bearded man in a red cap and a green garment faces slightly to the left. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/nga-56983",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "d019b0b1c811fc84c95a2534b1cfcef4af73d120aaa1a6070fc37ebb6de920ab",
+   "reason": "A drawing shows a columned synagogue with a triangular pediment and a square tower. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/nga-58071",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "c3f000ae50d21145235f9bc3963014e0f3187a7369c2f82d5a9170382b6e3eeb",
+   "reason": "A woman reclines on cushions with one arm resting on a bolster in this monochrome print. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/nga-59522",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "2d53f51c4a0a5b460d36aec680aeac6e5dc4d3cc1877c5d3869e9b4cf50716db",
+   "reason": "A print shows a bearded man in a wrapped headdress and a dark robe, with hands clasped. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/nga-8473",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "2cac5aacb96ffcf614ba9b39d2efc61322363c67400519a56c23e76ca525e397",
+   "reason": "A group stands in the street below tall windows and stairs leading to a doorway. The photograph shows a catalogue object with no modern casualties or detainees."
+  }
+ ]
+}
