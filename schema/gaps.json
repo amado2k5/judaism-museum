@@ -1237,7 +1237,11 @@
   {
    "id": "axis/practice/pilgrimage-and-the-graves-of-the-righteous",
    "under": "Practice",
-   "name": "pilgrimage and the graves of the righteous"
+   "name": "pilgrimage and the graves of the righteous",
+   "has": [
+    "topic/pilgrimage-in-uman",
+    "topic/the-ghriba-pilgrimage"
+   ]
   },
   {
    "id": "axis/arts/synagogues-from-dura-and-beth-alpha-to",

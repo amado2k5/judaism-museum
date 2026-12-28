@@ -130,3 +130,7 @@ The account of employment distinguishes the mismatch in skills from the opportun
 ## Jewish aid societies in eastern Siberia · 28 December 2026
 
 Gemini distinguished the abstract from its bibliographic details. The authors and year come from the article record. The account of aid is limited to the two provinces studied.
+
+## pilgrimage and the graves of the righteous · 28 December 2026
+
+Gemini flagged the scope of the Uman interviews and the meaning of the Ghriba ritual. The entries now distinguish the residents in the study and the author’s interpretation of the stranger saint.

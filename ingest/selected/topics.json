@@ -474,6 +474,48 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/pilgrimage-in-uman",
+   "label": "Pilgrimage to Uman",
+   "kind": "custom",
+   "file": "articles/doaj/hasidic.jsonl",
+   "tie": "The tomb of Rabbi Nachman of Bratslav is a centre of Hasidic pilgrimage in Uman, Ukraine.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Magdalena Zatorska, 2023, abstract of The Tombs of the Righteous and Cosmic Energy in Ukraine",
+     "url": "https://doaj.org/article/8779826e9bf145c38f1b05764f25145d"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Magdalena Zatorska studied the accounts of residents who were neither Hasidic nor Jewish. She found that some used the idea of energy to explain the effects of pilgrimage on the town. She argues that residents also help shape the pilgrimage.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/the-ghriba-pilgrimage",
+   "label": "The Ghriba pilgrimage",
+   "kind": "custom",
+   "file": "articles/doaj/jewish-pilgrimage.jsonl",
+   "tie": "Jewish pilgrims visit the Ghriba synagogue on the Tunisian island of Djerba.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Dora Carpenter-Latiri, 2010, abstract of The Ghriba pilgrimage in the island of Jerba: the semantics of otherness",
+     "url": "https://doaj.org/article/fbdd82623c3349b58dc709b563f5dcca"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Dora Carpenter-Latiri studies the name Ghriba in the Tunisian Arabic spoken by Jews and Muslims. She interprets devotion to the stranger saint as a way to turn the experience of being an outsider into a healing ritual that affirms the experience of being a stranger.",
+     "s": 0
+    }
+   ]
   }
  ]
 }
