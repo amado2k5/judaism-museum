@@ -832,7 +832,10 @@
   {
    "id": "axis/time/soviet-jews",
    "under": "Time",
-   "name": "Soviet Jews"
+   "name": "Soviet Jews",
+   "has": [
+    "topic/work-after-the-soviet-union"
+   ]
   },
   {
    "id": "axis/time/today",
