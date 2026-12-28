@@ -138,3 +138,7 @@ Gemini flagged the scope of the Uman interviews and the meaning of the Ghriba ri
 ## Hasidic and Mussar books · 28 December 2026
 
 Gemini read both studies. The entries identify the political position of the author of Netivot Shalom and the distinction between the promised and actual number of excerpts in the Ladino collection. The sources give little evidence about the teachings of Safed.
+
+## today · 28 December 2026
+
+Gemini distinguished the 2022 interviews from a different study of earlier emigration. The entry is limited to the participants and examples in Talmi-Cohn’s study.

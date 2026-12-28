@@ -840,7 +840,10 @@
   {
    "id": "axis/time/today",
    "under": "Time",
-   "name": "today"
+   "name": "today",
+   "has": [
+    "topic/religious-life-after-migration"
+   ]
   },
   {
    "id": "axis/regions/the-land-of-israel-and-palestine",
