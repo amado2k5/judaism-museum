@@ -131,7 +131,10 @@
      "url": "https://www.metmuseum.org/art/collection/search/239512"
     }
    ],
-   "tie": "The Metropolitan Museum of Art lists this crown under Judaica."
+   "tie": "The Metropolitan Museum of Art lists this crown under Judaica.",
+   "img": [
+    "media/met-239512"
+   ]
   },
   {
    "id": "holder/metropolitan-museum-of-art",

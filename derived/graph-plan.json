@@ -11,7 +11,7 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 444,
+ "records": 522,
  "nodes": 325,
  "relationships": 307,
  "used_percent": {
@@ -73,6 +73,7 @@
  ],
  "left_out": {
   "never": {
+   "media": 78,
    "source": 114
   },
   "no_step": 5,

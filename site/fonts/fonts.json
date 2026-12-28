@@ -4,9 +4,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/gelasio-var-latin-69588cba82.woff2",
-  "bytes": 21232,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9, U+00D7, U+00DF-00E4, U+00E6-00EA, U+00ED, U+00EF, U+00F3, U+00F6, U+00F8, U+00FB-00FC, U+0131, U+2013-2015, U+2018-2019, U+201C-201E, U+2212",
+  "file": "text/gelasio-var-latin-eb34b23831.woff2",
+  "bytes": 21288,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C1, U+00C7, U+00C9, U+00D7, U+00DF-00E4, U+00E6-00EA, U+00ED, U+00EF, U+00F3, U+00F6, U+00F8, U+00FB-00FC, U+0131, U+2013-2015, U+2018-2019, U+201C-201E, U+2212",
   "scripts": [
    "latn"
   ],
@@ -49,9 +49,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin",
-  "file": "text/gelasio-var-italic-latin-b216b54dc1.woff2",
-  "bytes": 24696,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9, U+00D7, U+00DF-00E4, U+00E6-00EA, U+00ED, U+00EF, U+00F3, U+00F6, U+00F8, U+00FB-00FC, U+0131, U+2013-2015, U+2018-2019, U+201C-201E, U+2212",
+  "file": "text/gelasio-var-italic-latin-0d6981ffee.woff2",
+  "bytes": 24788,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C1, U+00C7, U+00C9, U+00D7, U+00DF-00E4, U+00E6-00EA, U+00ED, U+00EF, U+00F3, U+00F6, U+00F8, U+00FB-00FC, U+0131, U+2013-2015, U+2018-2019, U+201C-201E, U+2212",
   "scripts": [
    "latn"
   ],
@@ -94,9 +94,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/reddit-sans-var-latin-598f10a08a.woff2",
-  "bytes": 19532,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9, U+00D7, U+00DF-00E4, U+00E6-00EA, U+00ED, U+00EF, U+00F3, U+00F6, U+00F8, U+00FB-00FC, U+0131, U+2013-2015, U+2018-2019, U+201C-201E, U+2212",
+  "file": "text/reddit-sans-var-latin-d36f629abb.woff2",
+  "bytes": 19628,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C1, U+00C7, U+00C9, U+00D7, U+00DF-00E4, U+00E6-00EA, U+00ED, U+00EF, U+00F3, U+00F6, U+00F8, U+00FB-00FC, U+0131, U+2013-2015, U+2018-2019, U+201C-201E, U+2212",
   "scripts": [
    "latn"
   ],
