@@ -48,3 +48,23 @@ An AI, Gemini, read the pages of order R-04 on 27 December 2026, with the lines 
 | ahad-haam, the other facts | Kept: the note at line 531 and line 4078 of the text file. |
 | mordecai-kaplan | Corrected: the book of 1915 cannot carry the founding of Reconstructionist Judaism. Wikidata does, and the connection now cites it. His post stands at line 11800. |
 | benjamin-of-tudela | Kept: each of the towns cites its own place in the Itinerary. |
+
+
+## R-05, first packet
+
+Gemini reviewed twelve records on 27 December 2026. The [report](second-reading-r05-1-gemini.md) covers the packet. I checked the cited passages against the local files.
+
+| Record | Decision |
+|---|---|
+| Deuteronomy and Leviticus | The Deuteronomy sample comes from eBible.org and the Leviticus sample from Sefaria. The two sources identify different copies of the 1917 JPS translation. Kept both so that each text has its actual source. |
+| Mishnah | The six orders appear at line 4461 of the same file, after the cited passage. Friedländer’s account is labelled with its author. Kept his wording as a quotation. |
+| Babylonian Talmud | The quotation describes the two forms of the Talmud. The accompanying sentence identifies the Babylonian one. Kept the distinction. |
+| Mishneh Torah | Kept the period and the fourteen books. The cited passage gives no narrower range for completion. |
+| Kuzari | Kept the account of the dialogue. The source does not supply a composition date or original language at this location. |
+| Keter Malkhut | Kept the attribution. Friedländer gives the English title at line 758, after the cited passage. |
+| Passover Haggadah | Kept the reference to the first evenings of Passover, with Friedländer as the source. The description needs a separate source for practice by community. |
+| Six works from Friedländer | Re-extracted each quotation from Gutenberg 73092. All six strings and line references matched. The licence comes from the manifest of the book file, so the selected importer requires no separate record licence. |
+| Ha’azinu | The label identifies the chapter and the tie identifies the edition. A description of the poem needs a source of its own. |
+| Leviticus 23:1–22 | Confirmed the three feast records exist. |
+| Leviticus 23:23–44 | The link to Rosh Hashanah is a related subject. The passage heading describes the seventh month. A fuller explanation of the later name needs a separate source. |
+| Mishnah Pesachim 10 | Confirmed that the Sefaria Community Translation version says CC0 1.0 in the local passage file. The 1913 Hebrew edition has its own statement. |
