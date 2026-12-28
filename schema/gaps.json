@@ -749,7 +749,10 @@
   {
    "id": "axis/time/the-geonim-of-babylonia",
    "under": "Time",
-   "name": "the Geonim of Babylonia"
+   "name": "the Geonim of Babylonia",
+   "has": [
+    "topic/the-geonim-of-babylonia"
+   ]
   },
   {
    "id": "axis/time/under-muslim-and-under-christian-rule",
