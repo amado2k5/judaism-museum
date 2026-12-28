@@ -11,7 +11,7 @@ export default museumOf({
   firstFonts: ['Gelasio', 'Reddit Sans'],
   themeColour: { dark: '#2A1533', light: '#EFE6F1' },
   lists: {
-    practice: { base: '/practices/', title: 'Practices', lede: 'The weekly reading of the Torah and its portions.' },
+    practice: { base: '/practices/', title: 'Practices', lede: 'The weekly reading of the Torah, ritual bathing and dietary laws.' },
     feast: { base: '/calendar/', title: 'Calendar', lede: 'The feasts and fasts, and how their days are counted. Communities do not all keep the same days.' },
     passage: { base: '/texts/', title: 'Texts', lede: 'Passages on facing pages: the Hebrew on the right, a named translation on the left.' },
     tradition: { base: '/communities/', title: 'Communities', lede: 'Communities and movements, each by the name that it gives itself. The order is the alphabet and nothing else.' },

@@ -19,9 +19,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/gelasio-var-latin-ext-78cc2979c2.woff2",
-  "bytes": 4704,
-  "range": "U+0101, U+0119, U+011F, U+0142, U+015E, U+0161, U+017C, U+02BD, U+1E24-1E25, U+1E32, U+1E63",
+  "file": "text/gelasio-var-latin-ext-08ad592266.woff2",
+  "bytes": 4664,
+  "range": "U+0101, U+0103, U+0119, U+011F, U+0142, U+015E, U+0161, U+017C, U+02BD, U+1E24-1E25, U+1E32, U+1E63",
   "scripts": [
    "latn"
   ],
@@ -34,9 +34,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-more",
-  "file": "text/gelasio-var-latin-more-6cd1c55fb5.woff2",
-  "bytes": 1176,
-  "range": "U+0259",
+  "file": "text/gelasio-var-latin-more-70b7f690c2.woff2",
+  "bytes": 1648,
+  "range": "U+0219, U+0259",
   "scripts": [
    "latn"
   ],
@@ -64,9 +64,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/gelasio-var-italic-latin-ext-7f49fd5fa5.woff2",
-  "bytes": 5068,
-  "range": "U+0101, U+0119, U+011F, U+0142, U+015E, U+0161, U+017C, U+02BD, U+1E24-1E25, U+1E32, U+1E63",
+  "file": "text/gelasio-var-italic-latin-ext-ad97f1e4e9.woff2",
+  "bytes": 5184,
+  "range": "U+0101, U+0103, U+0119, U+011F, U+0142, U+015E, U+0161, U+017C, U+02BD, U+1E24-1E25, U+1E32, U+1E63",
   "scripts": [
    "latn"
   ],
@@ -79,9 +79,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin-more",
-  "file": "text/gelasio-var-italic-latin-more-558167649b.woff2",
-  "bytes": 1188,
-  "range": "U+0259",
+  "file": "text/gelasio-var-italic-latin-more-d8226b0504.woff2",
+  "bytes": 1632,
+  "range": "U+0219, U+0259",
   "scripts": [
    "latn"
   ],
@@ -109,9 +109,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/reddit-sans-var-latin-ext-c333a56141.woff2",
-  "bytes": 3528,
-  "range": "U+0101, U+0119, U+011F, U+0142, U+015E, U+0161, U+017C, U+1E24-1E25, U+1E63",
+  "file": "text/reddit-sans-var-latin-ext-46bfa90570.woff2",
+  "bytes": 3508,
+  "range": "U+0101, U+0103, U+0119, U+011F, U+0142, U+015E, U+0161, U+017C, U+1E24-1E25, U+1E63",
   "scripts": [
    "latn"
   ],
@@ -124,9 +124,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-more",
-  "file": "text/reddit-sans-var-latin-more-a50a7ca22f.woff2",
-  "bytes": 1132,
-  "range": "U+0259",
+  "file": "text/reddit-sans-var-latin-more-bd1535f48b.woff2",
+  "bytes": 1604,
+  "range": "U+0219, U+0259",
   "scripts": [
    "latn"
   ],

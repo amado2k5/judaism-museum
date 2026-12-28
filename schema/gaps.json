@@ -724,7 +724,10 @@
   {
    "id": "axis/time/the-second-temple",
    "under": "Time",
-   "name": "the Second Temple"
+   "name": "the Second Temple",
+   "has": [
+    "topic/qumran-and-covenant-renewal"
+   ]
   },
   {
    "id": "axis/time/the-revolts-against-rome",
@@ -1047,7 +1050,10 @@
   {
    "id": "axis/texts/targums-and-the-septuagint",
    "under": "Texts",
-   "name": "Targums and the Septuagint"
+   "name": "Targums and the Septuagint",
+   "has": [
+    "topic/noah-in-the-targum"
+   ]
   },
   {
    "id": "axis/texts/the-dead-sea-scrolls",
@@ -1112,7 +1118,10 @@
   {
    "id": "axis/texts/judeo-arabic-judeo-persian-ladino-and-yiddish",
    "under": "Texts",
-   "name": "Judeo-Arabic, Judeo-Persian, Ladino and Yiddish literature"
+   "name": "Judeo-Arabic, Judeo-Persian, Ladino and Yiddish literature",
+   "has": [
+    "topic/ladino-poetry"
+   ]
   },
   {
    "id": "axis/texts/womens-prayers-tkhines-glikl-of-hameln-women",
@@ -1171,7 +1180,10 @@
   {
    "id": "axis/practice/kashrut",
    "under": "Practice",
-   "name": "kashrut"
+   "name": "kashrut",
+   "has": [
+    "practice/kosher-food-in-denmark"
+   ]
   },
   {
    "id": "axis/practice/birth-brit-milah-and-naming-of-girls",
@@ -1186,7 +1198,10 @@
   {
    "id": "axis/practice/mikveh",
    "under": "Practice",
-   "name": "mikveh"
+   "name": "mikveh",
+   "has": [
+    "practice/ritual-baths"
+   ]
   },
   {
    "id": "axis/practice/study-the-heder-the-yeshiva-the-bet",
