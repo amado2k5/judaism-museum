@@ -68,3 +68,21 @@ Gemini reviewed twelve records on 27 December 2026. The [report](second-reading-
 | Leviticus 23:1–22 | Confirmed the three feast records exist. |
 | Leviticus 23:23–44 | The link to Rosh Hashanah is a related subject. The passage heading describes the seventh month. A fuller explanation of the later name needs a separate source. |
 | Mishnah Pesachim 10 | Confirmed that the Sefaria Community Translation version says CC0 1.0 in the local passage file. The 1913 Hebrew edition has its own statement. |
+
+
+## R-05, second packet
+
+Gemini reviewed nine passages on 27 December 2026. The report appeared in chat. These are the questions and decisions recorded from it.
+
+| Passage | Decision |
+|---|---|
+| Shabbat 31a | The plan names the English translation and explains why the original-language version is omitted. The export identifies Sefaria as the source. The record names folio 31a. |
+| Gifts to the Poor | The plan specifies the English translation and explains why the Hebrew is absent. The citation gives chapter 10, sections 7–14. |
+| Kuzari | Added Hirschfeld’s English edition to the sources of the passage beside the Judeo-Arabic text. The file keeps its separate version credits. |
+| Keter Malkhut | The edition fields identify Davidson and Zangwill and the 1923 publication. The supplied library address lacks a specific catalogue number. The source needs a more precise link. |
+| Passover Haggadah | Added the Mendes edition and extended the title to include the bread of affliction, as in the file. |
+| Cochin Kaddish | Kept the link to the Open Siddur Project. The record needs fuller details of the underlying printed books. |
+| Romaniote morning prayer | The record names the prayer and its source page. The prayer stands on its own. |
+| Fanny Neuda | The title now specifies the daughter’s wedding day, as the source does. |
+| Lilian Montagu | Kept the short form of the name on the record. The source gives her full name. |
+| Edition links and attribution | Sefaria supplied the export. The version metadata names original editions separately. Generic or incomplete links need direct verification before replacement. |

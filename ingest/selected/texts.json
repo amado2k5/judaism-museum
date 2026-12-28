@@ -360,19 +360,34 @@
    "rel": [
     [
      "passage_of",
-     "work/kuzari"
+     "work/kuzari",
+     {
+      "s": 0
+     }
     ],
     [
      "related_to",
-     "tradition/khazars"
+     "tradition/khazars",
+     {
+      "s": 0
+     }
     ]
    ],
    "src": [
     {
      "id": "source/sefaria-kuzari-arabic",
      "loc": "Kuzari 1:19–25"
+    },
+    {
+     "id": "source/sefaria-kuzari-1905",
+     "loc": "Kuzari 1:19–25"
     }
-   ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
   },
   {
    "id": "passage/keter-malkhut-1",
@@ -401,24 +416,39 @@
    "lic": "pd",
    "note": "Public Domain, as Sefaria marks the version; statement of Sefaria",
    "kind": "section",
-   "label": "Haggadah: the four questions",
+   "label": "Haggadah: the bread of affliction and the four questions",
    "desc": "The youngest at the table asks why this night is different",
    "rel": [
     [
      "passage_of",
-     "work/passover-haggadah"
+     "work/passover-haggadah",
+     {
+      "s": 0
+     }
     ],
     [
      "related_to",
-     "feast/passover"
+     "feast/passover",
+     {
+      "s": 0
+     }
     ]
    ],
    "src": [
     {
      "id": "source/sefaria-haggadah",
      "loc": "Passover Haggadah: the bread of affliction and the four questions"
+    },
+    {
+     "id": "source/sefaria-haggadah-1862",
+     "loc": "Passover Haggadah: the bread of affliction and the four questions"
     }
-   ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
   },
   {
    "id": "passage/kaddish-shalem-cochin",
@@ -472,7 +502,7 @@
    "lic": "cc-by-sa",
    "note": "CC BY-SA 4.0 (the page of the Open Siddur Project)",
    "kind": "prayer",
-   "label": "A mother's prayer on a wedding day",
+   "label": "A mother's prayer on her daughter's wedding day",
    "desc": "A prayer in German by Fanny Neuda, of 1855",
    "rel": [
     [

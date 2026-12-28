@@ -160,7 +160,7 @@ def passages():
         {'lang': 'he', 'dir': 'rtl', 'edition': 'Pesach Haggadah, from the site Daat, in the export of Sefaria', 'translator': None, 'licence': PD('statement of Sefaria')[1], 'source_url': he['versionSource'], 'lines': pick(he)},
         {'lang': 'en', 'dir': 'ltr', 'edition': 'Pesach Haggadah, London, 1862', 'translator': 'Mendes', 'licence': PD('published in 1862')[1], 'source_url': 'https://www.sefaria.org', 'lines': pick(en)}],
         [('he-daat', 'sefaria-haggadah'), ('en-mendes-1862', 'sefaria-haggadah-1862')], None, [marks, 'The two versions come from two books. Their lines are not set beside each other.', 'Small lines tell the family what to do.'],
-        {'label': 'Haggadah: the four questions', 'work': 'work/passover-haggadah', 'rel': ['feast/passover'], 'desc': 'The youngest at the table asks why this night is different'})
+        {'label': 'Haggadah: the bread of affliction and the four questions', 'work': 'work/passover-haggadah', 'rel': ['feast/passover'], 'desc': 'The youngest at the table asks why this night is different'})
     yield ('kaddish-shalem-cochin', 'Kaddish Shalem in the custom of the Jews of Cochin', 'row of the page of the Open Siddur Project', 'prayer', siddur('30274', ['heb-Hebr', 'eng-Latn'], SA, [
         ('arc', 'rtl', 'Kaddish Shalem after prayer books printed for the Jews of Cochin, Open Siddur Project', None), ('en', 'ltr', 'Open Siddur Project', 'Isaac Gantwerk Mayer')]),
         [('arc-cochin', 'opensiddur-30274'), ('en-open-siddur', 'opensiddur-30274')], 'The page sets the two versions beside each other in one table.', [marks, 'The Kaddish is in Aramaic, with parts in Hebrew.'],
@@ -172,7 +172,7 @@ def passages():
     yield ('neuda-prayer-of-a-mother', "Prayer of a mother on her daughter's wedding day", 'row of the page of the Open Siddur Project', 'prayer', siddur('32116', ['deu-Latn', 'eng-Latn'], SA, [
         ('de', 'ltr', 'Fanny Neuda, 1855, Open Siddur Project', None), ('en', 'ltr', 'Open Siddur Project', None)]),
         [('de-neuda', 'opensiddur-32116'), ('en-open-siddur', 'opensiddur-32116')], 'The page sets the two versions beside each other in one table.', [marks],
-        {'label': "A mother's prayer on a wedding day", 'rel': ['tradition/ashkenazi-jews'], 'desc': 'A prayer in German by Fanny Neuda, of 1855'})
+        {'label': "A mother's prayer on her daughter's wedding day", 'rel': ['tradition/ashkenazi-jews'], 'desc': 'A prayer in German by Fanny Neuda, of 1855'})
     yield ('montagu-wednesdays-prayer', "Wednesday's Prayer", 'row of the page of the Open Siddur Project', 'prayer', siddur('50717', ['eng-Latn'], 'CC0 1.0 (the page of the Open Siddur Project)', [
         ('en', 'ltr', 'Lilian Helen Montagu, Prayers for Jewish Working Girls, 1895, Open Siddur Project', None)]),
         [('en-montagu', 'opensiddur-50717')], None, [marks],
@@ -240,6 +240,11 @@ def main():
         size = sum(len(w.encode()) for v in data['versions'] for _, w in v['lines'])
         print(f'  {slug_}: {len(ids)} versions, {[len(x) for x in refs]} lines, {size} bytes')
     for r in records:
+        if r['id'] in ('passage/kuzari-1-19-to-25', 'passage/haggadah-the-four-questions'):
+            translations = next(item['versions'] for item in plan['passages'] if item['passage'] == r['id'])
+            r['src'].append({'id': translations[1]['source'], 'loc': r['src'][0]['loc']})
+            r['x'] = {'s': {'desc': 0}}
+            r['rel'] = [edge + [{'s': 0}] for edge in r['rel']]
         if r['id'] in ('work/deuteronomy', 'work/leviticus'):
             l = next(x for x in plan['passages'] if x['file'] == r['file'])['versions'][1]
             r.update({'lic': l['lic'], 'note': l['note']})
