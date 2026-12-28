@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "passage": "passage/neuda-prayer-of-a-mother",
+ "title": "Prayer of a mother on her daughter's wedding day",
+ "system": "row of the page of the Open Siddur Project",
+ "versions": [
+  "de-neuda",
+  "en-open-siddur"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "de-neuda",
+    "en-open-siddur"
+   ],
+   "why": "The page sets the two versions beside each other in one table.",
+   "source": "source/opensiddur-32116"
+  }
+ ],
+ "notes": [
+  "The marks and the notes of the web page were taken out. No letter was changed."
+ ]
+}

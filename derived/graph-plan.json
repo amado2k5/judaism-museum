@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "judaism",
- "rev": "a7417ab420c95233",
+ "rev": "75b363e7e4397a2b",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,23 +11,23 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 403,
- "nodes": 296,
- "relationships": 273,
+ "records": 435,
+ "nodes": 317,
+ "relationships": 301,
  "used_percent": {
-  "nodes": 0.15,
-  "relationships": 0.07
+  "nodes": 0.16,
+  "relationships": 0.08
  },
  "labels": {
   "Feast": 25,
   "Group": 2,
   "Object": 100,
-  "Passage": 1,
+  "Passage": 14,
   "Person": 12,
   "Place": 91,
   "Practice": 1,
   "Tradition": 63,
-  "Work": 1
+  "Work": 9
  },
  "types": {
   "DEPICTS": 12,
@@ -40,15 +40,15 @@
   "MADE_IN": 7,
   "MEMBER_OF": 5,
   "PART_OF": 49,
-  "PASSAGE_OF": 1,
-  "RELATED_TO": 86,
+  "PASSAGE_OF": 10,
+  "RELATED_TO": 105,
   "WORKED_IN": 1
  },
  "steps": [
   {
    "name": "traditions, texts and feasts",
-   "records": 91,
-   "loaded": 91,
+   "records": 112,
+   "loaded": 112,
    "left_out": 0
   },
   {
@@ -72,7 +72,7 @@
  ],
  "left_out": {
   "never": {
-   "source": 102
+   "source": 113
   },
   "no_step": 5,
   "cut": 0,

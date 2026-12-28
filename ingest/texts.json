@@ -30,6 +30,401 @@
    "notes": [
     "The Hebrew carries vowels and accents; Torah scrolls have neither."
    ]
+  },
+  {
+   "passage": "passage/haazinu-deuteronomy-32",
+   "file": "texts/passages/haazinu-deuteronomy-32.json",
+   "versions": [
+    {
+     "id": "he-wlc",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/wlc",
+     "note": "Public domain (the Hebrew text: statement of the Open Scriptures Hebrew Bible)"
+    },
+    {
+     "id": "en-jps-1917",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/jps-1917",
+     "note": "Public domain (published 1917; stated by eBible.org)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "he-wlc",
+      "en-jps-1917"
+     ],
+     "why": "The English edition of 1917 is made after the Masoretic Text and prints its verse numbers.",
+     "source": "source/jps-1917"
+    }
+   ],
+   "notes": [
+    "The Hebrew carries vowels and accents; Torah scrolls have neither."
+   ]
+  },
+  {
+   "passage": "passage/leviticus-23-1-to-22",
+   "file": "texts/passages/leviticus-23-1-to-22.json",
+   "versions": [
+    {
+     "id": "he-tanach",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/sefaria-tanach",
+     "note": "Public Domain, as Sefaria marks the version; statement of Sefaria"
+    },
+    {
+     "id": "en-jps-1917",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/sefaria-jps-1917",
+     "note": "Public Domain, as Sefaria marks the version; published in 1917"
+    },
+    {
+     "id": "yi-yehoyesh",
+     "version": 2,
+     "lic": "cc0",
+     "source": "source/sefaria-yehoyesh",
+     "note": "CC0 1.0, as Sefaria marks the version"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "he-tanach",
+      "en-jps-1917",
+      "yi-yehoyesh"
+     ],
+     "why": "Each of the editions prints the chapter and the verses with the same numbers.",
+     "source": "source/sefaria-yehoyesh"
+    }
+   ],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed."
+   ]
+  },
+  {
+   "passage": "passage/leviticus-23-23-to-44",
+   "file": "texts/passages/leviticus-23-23-to-44.json",
+   "versions": [
+    {
+     "id": "he-tanach",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/sefaria-tanach",
+     "note": "Public Domain, as Sefaria marks the version; statement of Sefaria"
+    },
+    {
+     "id": "en-jps-1917",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/sefaria-jps-1917",
+     "note": "Public Domain, as Sefaria marks the version; published in 1917"
+    },
+    {
+     "id": "yi-yehoyesh",
+     "version": 2,
+     "lic": "cc0",
+     "source": "source/sefaria-yehoyesh",
+     "note": "CC0 1.0, as Sefaria marks the version"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "he-tanach",
+      "en-jps-1917",
+      "yi-yehoyesh"
+     ],
+     "why": "Each of the editions prints the chapter and the verses with the same numbers.",
+     "source": "source/sefaria-yehoyesh"
+    }
+   ],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed."
+   ]
+  },
+  {
+   "passage": "passage/mishnah-pesachim-10",
+   "file": "texts/passages/mishnah-pesachim-10.json",
+   "versions": [
+    {
+     "id": "he-vilna-1913",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/sefaria-mishnah-1913",
+     "note": "Public Domain, as Sefaria marks the version; published in 1913"
+    },
+    {
+     "id": "en-sefaria",
+     "version": 1,
+     "lic": "cc0",
+     "source": "source/sefaria-community",
+     "note": "CC0 1.0, as Sefaria marks the version"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "he-vilna-1913",
+      "en-sefaria"
+     ],
+     "why": "Both versions number the nine parts of the chapter in the same way.",
+     "source": "source/sefaria-community"
+    }
+   ],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed.",
+    "Words in square brackets are additions of the translators."
+   ]
+  },
+  {
+   "passage": "passage/shabbat-31a-hillel-and-shammai",
+   "file": "texts/passages/shabbat-31a-hillel-and-shammai.json",
+   "versions": [
+    {
+     "id": "en-sefaria",
+     "version": 0,
+     "lic": "cc0",
+     "source": "source/sefaria-community",
+     "note": "CC0 1.0, as Sefaria marks the version"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed.",
+    "The Aramaic and Hebrew text is not shown: the copy in the harvest names a licence without its version."
+   ]
+  },
+  {
+   "passage": "passage/gifts-to-the-poor-10-7-to-14",
+   "file": "texts/passages/gifts-to-the-poor-10-7-to-14.json",
+   "versions": [
+    {
+     "id": "en-sefaria",
+     "version": 0,
+     "lic": "cc0",
+     "source": "source/sefaria-community",
+     "note": "CC0 1.0, as Sefaria marks the version"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed.",
+    "The Hebrew text is not shown: the copy in the harvest names a licence without its version."
+   ]
+  },
+  {
+   "passage": "passage/kuzari-1-19-to-25",
+   "file": "texts/passages/kuzari-1-19-to-25.json",
+   "versions": [
+    {
+     "id": "jrb-kuzari",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/sefaria-kuzari-arabic",
+     "note": "Public Domain, as Sefaria marks the version; statement of Sefaria"
+    },
+    {
+     "id": "en-hirschfeld-1905",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/sefaria-kuzari-1905",
+     "note": "Public Domain, as Sefaria marks the version; published in 1905"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "jrb-kuzari",
+      "en-hirschfeld-1905"
+     ],
+     "why": "The export of Sefaria sets both versions beside each other, statement by statement.",
+     "source": "source/sefaria-kuzari-1905"
+    }
+   ],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed.",
+    "The English edition prints the number of each statement in its words."
+   ]
+  },
+  {
+   "passage": "passage/keter-malkhut-1",
+   "file": "texts/passages/keter-malkhut-1.json",
+   "versions": [
+    {
+     "id": "he-davidson-1923",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/sefaria-gabirol-1923",
+     "note": "Public Domain, as Sefaria marks the version; published in 1923"
+    },
+    {
+     "id": "en-zangwill-1923",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/sefaria-gabirol-1923",
+     "note": "Public Domain, as Sefaria marks the version; published in 1923"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "he-davidson-1923",
+      "en-zangwill-1923"
+     ],
+     "why": "The two versions stand in one book of 1923, line beside line.",
+     "source": "source/sefaria-gabirol-1923"
+    }
+   ],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed."
+   ]
+  },
+  {
+   "passage": "passage/haggadah-the-four-questions",
+   "file": "texts/passages/haggadah-the-four-questions.json",
+   "versions": [
+    {
+     "id": "he-daat",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/sefaria-haggadah",
+     "note": "Public Domain, as Sefaria marks the version; statement of Sefaria"
+    },
+    {
+     "id": "en-mendes-1862",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/sefaria-haggadah-1862",
+     "note": "Public Domain, as Sefaria marks the version; published in 1862"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed.",
+    "The two versions come from two books. Their lines are not set beside each other.",
+    "Small lines tell the family what to do."
+   ]
+  },
+  {
+   "passage": "passage/kaddish-shalem-cochin",
+   "file": "texts/passages/kaddish-shalem-cochin.json",
+   "versions": [
+    {
+     "id": "arc-cochin",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/opensiddur-30274",
+     "note": "CC BY-SA 4.0 (the page of the Open Siddur Project)"
+    },
+    {
+     "id": "en-open-siddur",
+     "version": 1,
+     "lic": "cc-by-sa",
+     "source": "source/opensiddur-30274",
+     "note": "CC BY-SA 4.0 (the page of the Open Siddur Project)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "arc-cochin",
+      "en-open-siddur"
+     ],
+     "why": "The page sets the two versions beside each other in one table.",
+     "source": "source/opensiddur-30274"
+    }
+   ],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed.",
+    "The Kaddish is in Aramaic, with parts in Hebrew."
+   ]
+  },
+  {
+   "passage": "passage/barukh-sheamar-romaniote",
+   "file": "texts/passages/barukh-sheamar-romaniote.json",
+   "versions": [
+    {
+     "id": "he-romaniote",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/opensiddur-68587",
+     "note": "CC BY-SA 4.0 (the page of the Open Siddur Project)"
+    },
+    {
+     "id": "en-open-siddur",
+     "version": 1,
+     "lic": "cc-by-sa",
+     "source": "source/opensiddur-68587",
+     "note": "CC BY-SA 4.0 (the page of the Open Siddur Project)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "he-romaniote",
+      "en-open-siddur"
+     ],
+     "why": "The page sets the two versions beside each other in one table.",
+     "source": "source/opensiddur-68587"
+    }
+   ],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed."
+   ]
+  },
+  {
+   "passage": "passage/neuda-prayer-of-a-mother",
+   "file": "texts/passages/neuda-prayer-of-a-mother.json",
+   "versions": [
+    {
+     "id": "de-neuda",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/opensiddur-32116",
+     "note": "CC BY-SA 4.0 (the page of the Open Siddur Project)"
+    },
+    {
+     "id": "en-open-siddur",
+     "version": 1,
+     "lic": "cc-by-sa",
+     "source": "source/opensiddur-32116",
+     "note": "CC BY-SA 4.0 (the page of the Open Siddur Project)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "de-neuda",
+      "en-open-siddur"
+     ],
+     "why": "The page sets the two versions beside each other in one table.",
+     "source": "source/opensiddur-32116"
+    }
+   ],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed."
+   ]
+  },
+  {
+   "passage": "passage/montagu-wednesdays-prayer",
+   "file": "texts/passages/montagu-wednesdays-prayer.json",
+   "versions": [
+    {
+     "id": "en-montagu",
+     "version": 0,
+     "lic": "cc0",
+     "source": "source/opensiddur-50717",
+     "note": "CC0 1.0 (the page of the Open Siddur Project)"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The marks and the notes of the web page were taken out. No letter was changed."
+   ]
   }
  ]
 }

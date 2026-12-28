@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "id": "en-sefaria",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Sefaria Community Translation",
+ "translator": "users of Sefaria",
+ "lic": "cc0",
+ "terms": "CC0 1.0, as Sefaria marks the version",
+ "source": "source/sefaria-community",
+ "url": "https://www.sefaria.org",
+ "from": {
+  "file": "texts/passages/gifts-to-the-poor-10-7-to-14.json",
+  "version": 0
+ },
+ "hash": "f437cb3b913584e8e2c2eb57161f45c83c056cf7eb864aeb27cd10ee300d059b",
+ "lines": [
+  [
+   "10:7",
+   "There are eight levels of charity, one above the other. The greatest level that has nothing above it is to strengthen the hand of a Jew who has become poor and give him a gift or loan or create a partnership with him or make up some work for him, so as strengthen his hand until he does not [any longer] need to ask others [for help]. And about this it is said (Leviticus 25:35), \"and you shall strengthen the hand of a stranger and a resident and he shall live with you;\" meaning, strenghten him until he no [longer] falls and becomes needy."
+  ],
+  [
+   "10:8",
+   "Lower than that is when one gives charity to the poor and does not know to whom he is giving, and the poor person does not know from whom he is taking - since, behold, this is [performance of] the commandment for its own sake. Like this was the secret chamber which was in the Temple, to which the righteous would give secretly and from which the poor of the wealthy families would support themselves secretly. And approaching this is the one that gives to the charity box. And a person should not give to the charity box, unless he knows that the one in charge of it is trustworthy and wise and knows how to manage it appropriately, like [was the case with] Rabbi Chananya ben Tradyon."
+  ],
+  [
+   "10:9",
+   "Lower than that is when the giver knows to whom he is giving, but the poor person does not know from whom he is taking. An example of this were the greatest of the Sages who would secretly go and place the money at the entrances of the [homes of the] poor. And it is fitting to do like this. And it is a good level when the charity managers are not behaving appropriately."
+  ],
+  [
+   "10:10",
+   "Lower than that is when the poor person knows from whom he took and the giver does not know. An example of this were the greatest of the Sages who would bundle money in their sheets and lower them behind them and [then] the poor would come and take [the money], so that they would not feel embarrassment."
+  ],
+  [
+   "10:11",
+   "Lower than that is when one gives it to him in his hand before he asks."
+  ],
+  [
+   "10:12",
+   "Lower than that is when he gives it to him after he asks."
+  ],
+  [
+   "10:13",
+   "Lower than that is when he gives him less than what is fit, [but] with a pleasant demeanor."
+  ],
+  [
+   "10:14",
+   "Lower than that is when he gives it to him sadly."
+  ]
+ ]
+}

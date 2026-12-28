@@ -31,11 +31,19 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests (own-manifest.jsonl)
 
-- 1 files, 2 lines, 2 different paths
+- 1 files, 15 lines, 15 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 2 paths are left to import
+- 15 paths are left to import
 - 0 lines cannot be read
+
+## Not copied, by the class of the ground work (own-manifest.jsonl)
+
+- mixed: 13, such as `texts/passages/barukh-sheamar-romaniote.json`, `texts/passages/gifts-to-the-poor-10-7-to-14.json`, `texts/passages/haazinu-deuteronomy-32.json`, `texts/passages/haggadah-the-four-questions.json`, `texts/passages/kaddish-shalem-cochin.json`, `texts/passages/keter-malkhut-1.json`, `texts/passages/kuzari-1-19-to-25.json`, `texts/passages/leviticus-23-1-to-22.json`, `texts/passages/leviticus-23-23-to-44.json`, `texts/passages/mishnah-pesachim-10.json`
+
+## For a person to decide (own-manifest.jsonl)
+
+- a class that the engine does not know: 13, such as `texts/passages/barukh-sheamar-romaniote.json`, `texts/passages/gifts-to-the-poor-10-7-to-14.json`, `texts/passages/haazinu-deuteronomy-32.json`, `texts/passages/haggadah-the-four-questions.json`, `texts/passages/kaddish-shalem-cochin.json`, `texts/passages/keter-malkhut-1.json`, `texts/passages/kuzari-1-19-to-25.json`, `texts/passages/leviticus-23-1-to-22.json`, `texts/passages/leviticus-23-23-to-44.json`, `texts/passages/mishnah-pesachim-10.json`
 
 ## The manifests (shared)
 

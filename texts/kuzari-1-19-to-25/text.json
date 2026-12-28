@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "passage": "passage/kuzari-1-19-to-25",
+ "title": "Kuzari 1:19–25",
+ "system": "essay:statement, as the English edition of 1905 numbers them",
+ "versions": [
+  "jrb-kuzari",
+  "en-hirschfeld-1905"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "jrb-kuzari",
+    "en-hirschfeld-1905"
+   ],
+   "why": "The export of Sefaria sets both versions beside each other, statement by statement.",
+   "source": "source/sefaria-kuzari-1905"
+  }
+ ],
+ "notes": [
+  "The marks and the notes of the web page were taken out. No letter was changed.",
+  "The English edition prints the number of each statement in its words."
+ ]
+}

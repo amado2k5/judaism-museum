@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "passage": "passage/keter-malkhut-1",
+ "title": "Keter Malkhut, the first part",
+ "system": "part:line of the export of Sefaria",
+ "versions": [
+  "he-davidson-1923",
+  "en-zangwill-1923"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "he-davidson-1923",
+    "en-zangwill-1923"
+   ],
+   "why": "The two versions stand in one book of 1923, line beside line.",
+   "source": "source/sefaria-gabirol-1923"
+  }
+ ],
+ "notes": [
+  "The marks and the notes of the web page were taken out. No letter was changed."
+ ]
+}

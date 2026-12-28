@@ -1,0 +1,107 @@
+{
+ "v": 1,
+ "id": "en-jps-1917",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "The Holy Scriptures: A New Translation, Jewish Publication Society, 1917",
+ "translator": "the Jewish Publication Society's board of editors",
+ "lic": "pd",
+ "terms": "Public Domain, as Sefaria marks the version; published in 1917",
+ "source": "source/sefaria-jps-1917",
+ "url": "https://www.sefaria.org",
+ "from": {
+  "file": "texts/passages/leviticus-23-1-to-22.json",
+  "version": 1
+ },
+ "hash": "bcc628851704b338f0996a2b4b5e6c9019d405e147ecd7f435623dbf3ad3d7f4",
+ "lines": [
+  [
+   "23:1",
+   "And the LORD spoke unto Moses, saying:"
+  ],
+  [
+   "23:2",
+   "Speak unto the children of Israel, and say unto them: The appointed seasons of the LORD, which ye shall proclaim to be holy convocations, even these are My appointed seasons."
+  ],
+  [
+   "23:3",
+   "Six days shall work be done; but on the seventh day is a sabbath of solemn rest, a holy convocation; ye shall do no manner of work; it is a sabbath unto the LORD in all your dwellings."
+  ],
+  [
+   "23:4",
+   "These are the appointed seasons of the LORD, even holy convocations, which ye shall proclaim in their appointed season."
+  ],
+  [
+   "23:5",
+   "In the first month, on the fourteenth day of the month at dusk, is the LORD’S passover."
+  ],
+  [
+   "23:6",
+   "And on the fifteenth day of the same month is the feast of unleavened bread unto the LORD; seven days ye shall eat unleavened bread."
+  ],
+  [
+   "23:7",
+   "In the first day ye shall have a holy convocation; ye shall do no manner of servile work."
+  ],
+  [
+   "23:8",
+   "And ye shall bring an offering made by fire unto the LORD seven days; in the seventh day is a holy convocation; ye shall do no manner of servile work."
+  ],
+  [
+   "23:9",
+   "And the LORD spoke unto Moses saying:"
+  ],
+  [
+   "23:10",
+   "Speak unto the children of Israel, and say unto them: When ye are come into the land which I give unto you, and shall reap the harvest thereof, then ye shall bring the sheaf of the first-fruits of your harvest unto the priest."
+  ],
+  [
+   "23:11",
+   "And he shall wave the sheaf before the LORD, to be accepted for you; on the morrow after the sabbath the priest shall wave it."
+  ],
+  [
+   "23:12",
+   "And in the day when ye wave the sheaf, ye shall offer a he-lamb without blemish of the first year for a burnt-offering unto the LORD."
+  ],
+  [
+   "23:13",
+   "And the meal-offering thereof shall be two tenth parts of an ephah of fine flour mingled with oil, an offering made by fire unto the LORD for a sweet savour; and the drink-offering thereof shall be of wine, the fourth part of a hin."
+  ],
+  [
+   "23:14",
+   "And ye shall eat neither bread, nor parched corn, nor fresh ears, until this selfsame day, until ye have brought the offering of your God; it is a statute for ever throughout your generations in all your dwellings."
+  ],
+  [
+   "23:15",
+   "And ye shall count unto you from the morrow after the day of rest, from the day that ye brought the sheaf of the waving; seven weeks shall there be complete;"
+  ],
+  [
+   "23:16",
+   "even unto the morrow after the seventh week shall ye number fifty days; and ye shall present a new meal-offering unto the LORD."
+  ],
+  [
+   "23:17",
+   "Ye shall bring out of your dwellings two wave-loaves of two tenth parts of an ephah; they shall be of fine flour, they shall be baked with leaven, for first-fruits unto the LORD."
+  ],
+  [
+   "23:18",
+   "And ye shall present with the bread seven lambs without blemish of the first year, and one young bullock, and two rams; they shall be a burnt-offering unto the LORD, with their meal-offering, and their drink-offerings, even an offering made by fire, of a sweet savour unto the LORD."
+  ],
+  [
+   "23:19",
+   "And ye shall offer one he-goat for a sin-offering, and two he-lambs of the first year for a sacrifice of peace-offerings."
+  ],
+  [
+   "23:20",
+   "And the priest shall wave them with the bread of the first-fruits for a wave-offering before the LORD, with the two lambs; they shall be holy to the LORD for the priest."
+  ],
+  [
+   "23:21",
+   "And ye shall make proclamation on the selfsame day; there shall be a holy convocation unto you; ye shall do no manner of servile work; it is a statute for ever in all your dwellings throughout your generations."
+  ],
+  [
+   "23:22",
+   "And when ye reap the harvest of your land, thou shalt not wholly reap the corner of thy field, neither shalt thou gather the gleaning of thy harvest; thou shalt leave them for the poor, and for the stranger: I am the LORD your God."
+  ]
+ ]
+}

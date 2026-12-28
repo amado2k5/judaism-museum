@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "passage": "passage/mishnah-pesachim-10",
+ "title": "Mishnah Pesachim 10",
+ "system": "chapter:mishnah",
+ "versions": [
+  "he-vilna-1913",
+  "en-sefaria"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "he-vilna-1913",
+    "en-sefaria"
+   ],
+   "why": "Both versions number the nine parts of the chapter in the same way.",
+   "source": "source/sefaria-community"
+  }
+ ],
+ "notes": [
+  "The marks and the notes of the web page were taken out. No letter was changed.",
+  "Words in square brackets are additions of the translators."
+ ]
+}
