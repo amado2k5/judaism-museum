@@ -114,3 +114,7 @@ The first entry distinguishes archaeological evidence from the biblical accounts
 ## Further subjects · Gemini, 28 December 2026
 
 The mikveh and kashrut entries concern Jewish practice and give no single community as their owner. The poetry entry uses the source on Sephardi language. The two readings of Genesis now have chapter references. The account of Qumran attributes the interpretation of the site to Vainstub.
+
+## Further topics · Gemini, 28 December 2026
+
+The Sarajevo account follows the sequence of schools described by Milovanović. The study of the Disputation of Tortosa concerns baptisms under pressure. For the separate subject of expulsion I used the study of Maqueda in 1492.

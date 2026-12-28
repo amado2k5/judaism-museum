@@ -276,6 +276,60 @@
      "tie": 0
     }
    }
+  },
+  {
+   "id": "topic/the-sarajevo-yeshiva",
+   "label": "The Sephardi yeshiva in Sarajevo",
+   "kind": "history",
+   "file": "articles/doaj/talmud.jsonl",
+   "tie": "Sarajevo had a Sephardi school for advanced Jewish study.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Stevan Milovanović, 2022, abstract of Jewish Religious Schools in Sarajevo until 1941: The Sephardic Yeshiva of Sarajevo (La Yeshiva De Saray) and the Jewish Secondary Theological Seminary in Sarajevo (El Seminario Rabbiniko Saraylisko)",
+     "url": "https://doaj.org/article/4e3afe340348460c8092833654b9c8d8"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/sephardi-jews"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Stevan Milovanović describes four-year elementary schools and a Talmud Torah secondary school in the seventeenth century. He dates the foundation of the Sarajevo yeshiva by David Pardo to 1768.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/maqueda-in-1492",
+   "label": "The expulsion of the Jews and Maqueda",
+   "kind": "history",
+   "file": "articles/doaj/conversos.jsonl",
+   "tie": "Gonzalo Viñuales Ferreiro traces the Jewish community of Maqueda, in the Toledo region of Castile, to 1222.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Gonzalo Viñuales Ferreiro, 1998, abstract of Maqueda 1492 : judíos y judaizantes",
+     "url": "https://doaj.org/article/4c85d04a6071422a86aef54ccd914493"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Viñuales Ferreiro describes the choices that people made in 1492. Many Jews left Maqueda. Others stayed and presented themselves as Christians.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/toledo"
+    ]
+   ]
   }
  ]
 }
