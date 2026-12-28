@@ -579,6 +579,42 @@
     }
    ],
    "unfiled": "The study is cited by its DOI and section. No words or tables are copied."
+  },
+  {
+   "id": "topic/the-geonim-of-babylonia",
+   "label": "The Geonim of Babylonia",
+   "kind": "history",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "tie": "The Babylonian academies interpreted the Talmud for Jewish communities near and far.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/gutenberg-43337",
+     "loc": "Chapter IV, The Age of the Geonim, lines 3085–3100 and 3846–3851",
+     "url": "https://www.gutenberg.org/ebooks/43337"
+    },
+    {
+     "id": "source/gutenberg-6971",
+     "loc": "Chapter II, Religion as Law, lines 400–405",
+     "url": "https://www.gutenberg.org/ebooks/6971"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Heinrich Graetz describes how communities sent questions about religion, conduct and civil law to the Babylonian academies."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "Israel Abrahams describes the Geonim as interpreters of Jewish law who adapted rulings to changing needs."
+    }
+   ]
   }
  ]
 }

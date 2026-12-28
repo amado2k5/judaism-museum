@@ -142,3 +142,7 @@ Gemini read both studies. The entries identify the political position of the aut
 ## today · 28 December 2026
 
 Gemini distinguished the 2022 interviews from a different study of earlier emigration. The entry is limited to the participants and examples in Talmi-Cohn’s study.
+
+## The Geonim of Babylonia · 28 December 2026
+
+Gemini read chapter IV of Graetz and chapter II of Abrahams. It flagged the distinction between the title at Sura and the broader historical use of Geonim, and the limits of a chapter covering 640 to 760. The page attributes the distinction to Graetz, avoids his judgements about other communities and names the period he describes.

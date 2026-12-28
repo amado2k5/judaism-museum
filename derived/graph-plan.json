@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "judaism",
- "rev": "f3b4e28739d8d8e6",
+ "rev": "5e954c6acc48b58c",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,8 +11,8 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 536,
- "nodes": 338,
+ "records": 538,
+ "nodes": 339,
  "relationships": 312,
  "used_percent": {
   "nodes": 0.17,
@@ -26,7 +26,7 @@
   "Person": 12,
   "Place": 91,
   "Practice": 3,
-  "Topic": 19,
+  "Topic": 20,
   "Tradition": 63,
   "Work": 9
  },
@@ -54,8 +54,8 @@
   },
   {
    "name": "people and events",
-   "records": 33,
-   "loaded": 33,
+   "records": 34,
+   "loaded": 34,
    "left_out": 0
   },
   {
@@ -74,7 +74,7 @@
  "left_out": {
   "never": {
    "media": 78,
-   "source": 115
+   "source": 116
   },
   "no_step": 5,
   "cut": 0,

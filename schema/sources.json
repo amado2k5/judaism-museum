@@ -1115,6 +1115,15 @@
    "lic": "link-only",
    "url": "https://doi.org/10.11649/ch.2020.013",
    "publisher": "Colloquia Humanistica"
+  },
+  {
+   "id": "source/gutenberg-6971",
+   "kind": "book",
+   "label": "Judaism",
+   "desc": "Abrahams, Israel, 1858-1925. The text of Project Gutenberg, book 6971",
+   "url": "https://www.gutenberg.org/ebooks/6971",
+   "publisher": "Project Gutenberg",
+   "lic": "pd"
   }
  ]
 }
