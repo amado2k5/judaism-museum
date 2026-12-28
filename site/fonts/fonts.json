@@ -155,9 +155,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "hebr",
-  "file": "text/noto-serif-hebrew-var-hebr-2ae9ab86da.woff2",
-  "bytes": 9496,
-  "range": "U+0591-0592, U+0594-0597, U+0599-059C, U+059E, U+05A0-05A1, U+05A3-05A5, U+05A7-05A9, U+05AE, U+05B0-05B2, U+05B4-05B9, U+05BB-05BE, U+05C0-05C3, U+05D0-05EA, U+05F3, U+200C-200F",
+  "file": "text/noto-serif-hebrew-var-hebr-dd6bcce98e.woff2",
+  "bytes": 9568,
+  "range": "U+0591-0592, U+0594-0597, U+0599-059C, U+059E, U+05A0-05A1, U+05A3-05A5, U+05A7-05A9, U+05AE, U+05B0-05B2, U+05B4-05B9, U+05BB-05BE, U+05C0-05C3, U+05D0-05EA, U+05F3-05F4, U+200C-200F",
   "script": "hebr",
   "scripts": [
    "arab",
