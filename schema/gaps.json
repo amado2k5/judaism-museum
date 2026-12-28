@@ -764,7 +764,10 @@
   {
    "id": "axis/time/expulsions",
    "under": "Time",
-   "name": "expulsions"
+   "name": "expulsions",
+   "has": [
+    "topic/maqueda-in-1492"
+   ]
   },
   {
    "id": "axis/time/safed",
@@ -1206,7 +1209,10 @@
   {
    "id": "axis/practice/study-the-heder-the-yeshiva-the-bet",
    "under": "Practice",
-   "name": "study: the heder, the yeshiva, the bet midrash, women's learning"
+   "name": "study: the heder, the yeshiva, the bet midrash, women's learning",
+   "has": [
+    "topic/the-sarajevo-yeshiva"
+   ]
   },
   {
    "id": "axis/practice/charity-and-mutual-aid",
