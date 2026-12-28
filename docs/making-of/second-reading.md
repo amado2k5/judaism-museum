@@ -118,3 +118,7 @@ The mikveh and kashrut entries concern Jewish practice and give no single commun
 ## Further topics · Gemini, 28 December 2026
 
 The Sarajevo account follows the sequence of schools described by Milovanović. The study of the Disputation of Tortosa concerns baptisms under pressure. For the separate subject of expulsion I used the study of Maqueda in 1492.
+
+## Further topics · Gemini, 28 December 2026
+
+The study of public libraries gives a 1937 estimate and notes resistance to early libraries. The Geniza entry distinguishes the manuscript from the author’s interpretation. The Pentateuch study also mentions the Masoretic Text. The account of Buber names the author’s interpretation of his stories.
