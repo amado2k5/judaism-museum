@@ -250,6 +250,14 @@ GROUPS = [
 # The page of 69791 has a name of Beta Israel in its title that the community refuses.
 LABELS = {'69791': 'Meṣḥafe Se‘atāt, a horologion of Beta Israel, translated by Joseph Halévy (1875)'}
 BOOKS = '64574 20885 22300 2846 2848 2850 31960 32722 38327 43056 48890 54045 56048 56444 57911 58245 62562 67667 70401 70865 73092 15921 41547 15729 14981 43057 43337 43900'.split()
+# Who keeps a feast, by the source that says so: community, source, place in it, feasts. A community that no source names here is not on file.
+FRIED = 'the chapters on the festivals and the fasts, and the calendar at the end, lines 11106–11960 and 14365–14472 of the text file'
+KEEPS = {
+ 'judaism': [((slug('73092'), FRIED), 'rosh-hashanah fast-of-gedaliah yom-kippur sukkot shemini-atzeret hanukkah tenth-of-tevet tu-bishvat fast-of-esther purim shushan-purim fast-of-the-firstborn passover second-passover lag-baomer shavuot seventeenth-of-tammuz tisha-bav tu-bav selichot shabbat')],
+ 'karaite-judaism': [(('source/karaite-calendar-2026', 'pp. 66–67'), 'rosh-hashanah yom-kippur sukkot shemini-atzeret tenth-of-tevet purim passover shavuot')],
+ 'samaritans': [((slug('14981'), 'p. 33 of the edition, line 1322 of the text file'), 'passover')],
+ 'beta-israel': [(('source/article-73c8da00f3db', 'p. 5'), 'sigd yom-kippur')],
+}
 # Whose own words a source holds. The books and pages were written by members, for their own community.
 INSIDE = {
  slug('62562'): ['spanish-and-portuguese-jews', 'sephardi-jews'], slug('20885'): ['lithuanian-jews', 'ashkenazi-jews'], slug('32722'): ['reform-judaism'], slug('48890'): ['conservative-judaism'],
@@ -364,6 +372,11 @@ def main():
                     src.append(t)
                 n = same[0] if same else len(src) - 1
             edges.append(['lived_in', P + p, {'s': int(n)}])
+        for (sid, loc), feasts in KEEPS.get(s, []):
+            src.append({'id': sid, 'loc': loc})
+            if sid.startswith('source/article-'):
+                articles.add(sid[15:])
+            edges += [['keeps', 'feast/' + f, {'s': len(src) - 1}] for f in feasts.split()]
         rec['rel'] = edges
         if not rec['rel']:
             del rec['rel']
@@ -380,6 +393,7 @@ def main():
         records.append({'id': 'person/' + s, 'unfiled': 'Only the name of the author and the year of the prayer were taken from the page of the Open Siddur Project.', 'kind': 'person', 'label': label, 'desc': desc, 'tie': tie, 'rel': [[p, t] for p, t in rel],
                         'src': [{'id': f'source/opensiddur-{post}', 'loc': 'the head of the page'}]})
     write_list('communities', 'The communities, and the people whose words stand on their pages (R-04). Names of Wikidata; words from the named books, prayers and studies.', records)
+    articles.add('78f9a554ace1')  # Sigd, cited by feasts.py
     rows = book_rows(BOOKS) + article_rows(sorted(articles)) + [prayer_row(p, manifest) for p in sorted(posts)] + CITED
     for r in rows:
         if r['id'] in INSIDE:

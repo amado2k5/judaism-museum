@@ -29,6 +29,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "objects"
+  },
+  {
+   "name": "feasts",
+   "run": "selected",
+   "stage": "objects",
+   "list": "feasts"
   }
  ]
 }

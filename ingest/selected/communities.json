@@ -45,6 +45,155 @@
      "s": 2
     }
    ],
+   "rel": [
+    [
+     "keeps",
+     "feast/rosh-hashanah",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/fast-of-gedaliah",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/yom-kippur",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/sukkot",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/shemini-atzeret",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/hanukkah",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/tenth-of-tevet",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/tu-bishvat",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/fast-of-esther",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/purim",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/shushan-purim",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/fast-of-the-firstborn",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/passover",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/second-passover",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/lag-baomer",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/shavuot",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/seventeenth-of-tammuz",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/tisha-bav",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/tu-bav",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/selichot",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "keeps",
+     "feast/shabbat",
+     {
+      "s": 5
+     }
+    ]
+   ],
    "src": [
     {
      "id": "source/wikidata",
@@ -70,6 +219,10 @@
      "line": "texts/opensiddur/50717.json",
      "loc": "the text of the page",
      "url": "https://opensiddur.org/?p=50717"
+    },
+    {
+     "id": "source/gutenberg-73092",
+     "loc": "the chapters on the festivals and the fasts, and the calendar at the end, lines 11106–11960 and 14365–14472 of the text file"
     }
    ]
   },
@@ -1772,6 +1925,20 @@
      {
       "s": 5
      }
+    ],
+    [
+     "keeps",
+     "feast/sigd",
+     {
+      "s": 6
+     }
+    ],
+    [
+     "keeps",
+     "feast/yom-kippur",
+     {
+      "s": 6
+     }
     ]
    ],
    "src": [
@@ -1801,6 +1968,10 @@
     {
      "id": "source/article-5070b66e6da3",
      "loc": "p. 6"
+    },
+    {
+     "id": "source/article-73c8da00f3db",
+     "loc": "p. 5"
     }
    ]
   },
@@ -2125,6 +2296,62 @@
      {
       "s": 7
      }
+    ],
+    [
+     "keeps",
+     "feast/rosh-hashanah",
+     {
+      "s": 8
+     }
+    ],
+    [
+     "keeps",
+     "feast/yom-kippur",
+     {
+      "s": 8
+     }
+    ],
+    [
+     "keeps",
+     "feast/sukkot",
+     {
+      "s": 8
+     }
+    ],
+    [
+     "keeps",
+     "feast/shemini-atzeret",
+     {
+      "s": 8
+     }
+    ],
+    [
+     "keeps",
+     "feast/tenth-of-tevet",
+     {
+      "s": 8
+     }
+    ],
+    [
+     "keeps",
+     "feast/purim",
+     {
+      "s": 8
+     }
+    ],
+    [
+     "keeps",
+     "feast/passover",
+     {
+      "s": 8
+     }
+    ],
+    [
+     "keeps",
+     "feast/shavuot",
+     {
+      "s": 8
+     }
     ]
    ],
    "src": [
@@ -2168,6 +2395,10 @@
      "line": "texts/gutenberg/gutenberg-books.zip",
      "loc": "p. 48; line 1662 of the text file",
      "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/karaite-calendar-2026",
+     "loc": "pp. 66–67"
     }
    ]
   },
@@ -2317,6 +2548,13 @@
      {
       "s": 5
      }
+    ],
+    [
+     "keeps",
+     "feast/passover",
+     {
+      "s": 6
+     }
     ]
    ],
    "src": [
@@ -2350,6 +2588,10 @@
      "line": "texts/gutenberg/gutenberg-books.zip",
      "loc": "p. 48; line 1662 of the text file",
      "url": "https://www.gutenberg.org/ebooks/14981"
+    },
+    {
+     "id": "source/gutenberg-14981",
+     "loc": "p. 33 of the edition, line 1322 of the text file"
     }
    ]
   },

@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "id": "second-passover",
+ "calendar": "hebrew",
+ "title": "Second Passover, 2027 to 2036",
+ "rule": "The Second Passover is 14 Iyyar of the rabbinic calendar. A day begins at sunset on the evening before the date given.",
+ "source": "source/hebcal",
+ "maker": {
+  "name": "Hebcal",
+  "url": "https://github.com/hebcal",
+  "terms": "BSD-2-Clause and GPL-2.0-or-later; run to make the table, no code copied"
+ },
+ "tested": [
+  "The Hebrew calendar of ICU, the Unicode library, which is other code: 20 dates compared, 0 differ"
+ ],
+ "limits": [
+  "Karaites and Samaritans count differently. Their days are not in this table.",
+  "The table was not compared with a printed calendar."
+ ],
+ "days": [
+  {
+   "feast": "feast/second-passover",
+   "on": "2027-05-21",
+   "local": "14 Iyyar 5787"
+  },
+  {
+   "feast": "feast/second-passover",
+   "on": "2028-05-10",
+   "local": "14 Iyyar 5788"
+  },
+  {
+   "feast": "feast/second-passover",
+   "on": "2029-04-29",
+   "local": "14 Iyyar 5789"
+  },
+  {
+   "feast": "feast/second-passover",
+   "on": "2030-05-17",
+   "local": "14 Iyyar 5790"
+  },
+  {
+   "feast": "feast/second-passover",
+   "on": "2031-05-07",
+   "local": "14 Iyyar 5791"
+  },
+  {
+   "feast": "feast/second-passover",
+   "on": "2032-04-25",
+   "local": "14 Iyyar 5792"
+  },
+  {
+   "feast": "feast/second-passover",
+   "on": "2033-05-13",
+   "local": "14 Iyyar 5793"
+  },
+  {
+   "feast": "feast/second-passover",
+   "on": "2034-05-03",
+   "local": "14 Iyyar 5794"
+  },
+  {
+   "feast": "feast/second-passover",
+   "on": "2035-05-23",
+   "local": "14 Iyyar 5795"
+  },
+  {
+   "feast": "feast/second-passover",
+   "on": "2036-05-11",
+   "local": "14 Iyyar 5796"
+  }
+ ]
+}

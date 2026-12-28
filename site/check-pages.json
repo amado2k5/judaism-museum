@@ -9,6 +9,7 @@
   "object": "/things/torah-crown-met-239512/",
   "record": "/work/genesis/",
   "list-feast": "/calendar/",
+  "list-practice": "/practices/",
   "list-passage": "/texts/",
   "list-tradition": "/communities/",
   "list-place": "/centres/",
@@ -21,7 +22,8 @@
   "search": "/search/",
   "person": "/people/benjamin-of-tudela/",
   "list-person": "/people/",
-  "connections": "/people/benjamin-of-tudela/i-related-to/"
+  "connections": "/people/benjamin-of-tudela/i-related-to/",
+  "practice": "/practices/weekly-torah-reading/"
  },
  "also": [
   "/about/support/"

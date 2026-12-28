@@ -1084,17 +1084,33 @@
   {
    "id": "axis/practice/shabbat",
    "under": "Practice",
-   "name": "Shabbat"
+   "name": "Shabbat",
+   "has": [
+    "feast/shabbat",
+    "practice/weekly-torah-reading"
+   ]
   },
   {
    "id": "axis/practice/the-year-rosh-hashanah-yom-kippur-sukkot",
    "under": "Practice",
-   "name": "the year: Rosh Hashanah, Yom Kippur, Sukkot, Hanukkah, Purim, Passover, Shavuot, Tisha b'Av, Mimouna, Sigd"
+   "name": "the year: Rosh Hashanah, Yom Kippur, Sukkot, Hanukkah, Purim, Passover, Shavuot, Tisha b'Av, Mimouna, Sigd",
+   "has": [
+    "feast/rosh-hashanah",
+    "feast/yom-kippur",
+    "feast/sukkot",
+    "feast/hanukkah",
+    "feast/purim",
+    "feast/passover",
+    "feast/shavuot",
+    "feast/tisha-bav",
+    "feast/sigd"
+   ]
   },
   {
    "id": "axis/practice/the-hebrew-calendar-and-its-computation",
    "under": "Practice",
-   "name": "the Hebrew calendar and its computation"
+   "name": "the Hebrew calendar and its computation",
+   "left": "The tables of the feasts stand and were compared with other code. No source on the computation was written up in this order."
   },
   {
    "id": "axis/practice/daily-prayer-tefillin-tallit-mezuzah",

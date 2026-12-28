@@ -948,6 +948,24 @@
    "lic": "cc0",
    "url": "https://github.com/NationalGalleryOfArt/opendata",
    "publisher": "National Gallery of Art"
+  },
+  {
+   "id": "source/article-73c8da00f3db",
+   "kind": "article",
+   "label": "Oral Torah and Covenantal Ethics: Moral Authority, Halakhah, and Transmission in Bete Israel Tradition",
+   "desc": "Samuel William Schwartz, Sharon Z. Shalom. Religions, 2026",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel17111290",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-78f9a554ace1",
+   "kind": "article",
+   "label": "Empathy from the Margins: Observing Beta Israel (Ethiopian Jews) Events in a Reform Jewish Congregation",
+   "desc": "Elazar Ben-Lulu. Religions, 2023",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel14030324",
+   "publisher": "Religions"
   }
  ]
 }
