@@ -453,6 +453,27 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/charity-in-eastern-siberia",
+   "label": "Jewish aid societies in eastern Siberia",
+   "kind": "custom",
+   "file": "articles/doaj/jewish-community.jsonl",
+   "tie": "Jewish communities in the Irkutsk and Yenisei provinces organized aid for people in need.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Tatyana A. Kattsina, 2026, abstract of Charity Practices of Jewish Population in Eastern Siberia in Early 20th Century",
+     "url": "https://doaj.org/article/0473935a2c2849b59e6b05436213cd76"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Tatyana A. Kattsina and Ksenia A. Tishkina trace the work of societies for aid to poor Jews in the early twentieth century. They describe how these societies drew together Jews of different social backgrounds in the cities. During the First World War, assistance to refugees and displaced people became an important part of their work.",
+     "s": 0
+    }
+   ]
   }
  ]
 }
