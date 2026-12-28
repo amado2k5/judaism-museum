@@ -330,6 +330,108 @@
      "place/toledo"
     ]
    ]
+  },
+  {
+   "id": "topic/interwar-libraries-in-poland",
+   "label": "Jewish public libraries in interwar Poland",
+   "kind": "history",
+   "file": "articles/doaj/haskalah.jsonl",
+   "tie": "Jewish public libraries in Poland grew out of the nineteenth-century Haskalah movement.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Monika Biesaga, 2020, abstract of Jewish public libraries in interwar Poland",
+     "url": "https://doaj.org/article/2595ddb35e58466bb12c784bc5cb6ef4"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Monika Biesaga describes how most of the first libraries operated secretly in private homes amid opposition from local authorities and Orthodox Jews. The study cites a 1937 estimate of about one thousand Jewish public libraries in Poland.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/cloth-in-the-cairo-geniza",
+   "label": "A trader’s cloth in the Cairo Geniza",
+   "kind": "history",
+   "file": "articles/doaj/cairo-geniza.jsonl",
+   "tie": "A twelfth-century manuscript from the Cairo Geniza mentions a Jewish trader who left Damascus with cloth.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Richard Dietrich, 2024, abstract of “The Cloth that the Turkmān Took”: A Record of Trade in Plundered Goods from the Cairo Geniza?",
+     "url": "https://doaj.org/article/88a6427d563a4560865cb76f9e576ab0"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Richard Dietrich compares the two lines about this trader with accounts of trade in second-hand clothes. He suggests the cloth may have come from goods taken as plunder.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/cairo"
+    ]
+   ]
+  },
+  {
+   "id": "topic/samaritan-pentateuch-and-the-scrolls",
+   "label": "The Samaritan Pentateuch and the Dead Sea Scrolls",
+   "kind": "subject",
+   "file": "articles/doaj/samaritan-pentateuch.jsonl",
+   "tie": "The Samaritan community preserved and passed on its sacred texts.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Fatma Gerçekçioğlu, 2024, abstract of Samiri Tevratı'nın Kökenine Dair Araştırmalar Üzerine Bir Değerlendirme/An Assessment of Research on the Origins of the Samaritan Pentateuch",
+     "url": "https://doaj.org/article/13aedd6e59224902aaf04f17c8c7e8fd"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Fatma Gerçekçioğlu examines claims about the origins of the Samaritan Pentateuch in light of the Abisha Scroll and the Dead Sea Scrolls. The study also compares the Samaritan text with the Septuagint and the Masoretic Text.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/samaritans"
+    ]
+   ]
+  },
+  {
+   "id": "topic/buber-and-hasidic-stories",
+   "label": "Martin Buber and Hasidic stories",
+   "kind": "subject",
+   "file": "articles/doaj/hasidic.jsonl",
+   "tie": "Martin Buber retold stories from earlier Hasidic sources.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Sam Berrin Shonkoff, 2018, abstract of Metanomianism and Religious Praxis in Martin Buber’s Hasidic Tales",
+     "url": "https://doaj.org/article/8a33840cb18f48d0b9b29fa53923997c"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Sam Berrin Shonkoff studies how Buber interpreted the earlier accounts in his own versions. He argues that religious practice was central to Buber’s thinking and that stories convey this better than a fixed code could.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/hasidism"
+    ]
+   ]
   }
  ]
 }

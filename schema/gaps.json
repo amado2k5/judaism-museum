@@ -814,7 +814,10 @@
   {
    "id": "axis/time/between-the-wars",
    "under": "Time",
-   "name": "between the wars"
+   "name": "between the wars",
+   "has": [
+    "topic/interwar-libraries-in-poland"
+   ]
   },
   {
    "id": "axis/time/the-holocaust",
@@ -1116,7 +1119,10 @@
   {
    "id": "axis/texts/karaite-works-and-the-samaritan-torah",
    "under": "Texts",
-   "name": "Karaite works and the Samaritan Torah"
+   "name": "Karaite works and the Samaritan Torah",
+   "has": [
+    "topic/samaritan-pentateuch-and-the-scrolls"
+   ]
   },
   {
    "id": "axis/texts/judeo-arabic-judeo-persian-ladino-and-yiddish",
@@ -1138,7 +1144,10 @@
   {
    "id": "axis/texts/modern-thought-mendelssohn-cohen-buber-rosenzweig-heschel",
    "under": "Texts",
-   "name": "modern thought: Mendelssohn, Cohen, Buber, Rosenzweig, Heschel, Soloveitchik, Levinas, feminist theology"
+   "name": "modern thought: Mendelssohn, Cohen, Buber, Rosenzweig, Heschel, Soloveitchik, Levinas, feminist theology",
+   "has": [
+    "topic/buber-and-hasidic-stories"
+   ]
   },
   {
    "id": "axis/practice/shabbat",
@@ -1295,7 +1304,10 @@
   {
    "id": "axis/life/childhood-women-rabbis-and-lay-leaders-cantors",
    "under": "Life",
-   "name": "childhood, women, rabbis and lay leaders, cantors and scribes, work, trade and crafts, food, dress, languages and names, migration, letters from the Geniza"
+   "name": "childhood, women, rabbis and lay leaders, cantors and scribes, work, trade and crafts, food, dress, languages and names, migration, letters from the Geniza",
+   "has": [
+    "topic/cloth-in-the-cairo-geniza"
+   ]
   },
   {
    "id": "axis/hard-subjects/anti-jewish-laws-blood-libel-massacres-and",
