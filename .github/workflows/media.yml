@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   media:
-    uses: amado2k5/religions-engine/.github/workflows/media.yml@909d3ea84d4e06af91edd86e3705e295c52a12f5
+    uses: amado2k5/religions-engine/.github/workflows/media.yml@dfc6c57c55c7c36b9a456ba12e304dd2a1a975c0
     with:
       plan_only: ${{ inputs.plan_only }}
       max_writes: ${{ inputs.max_writes }}

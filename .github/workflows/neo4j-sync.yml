@@ -10,7 +10,7 @@ permissions:
   contents: read
 jobs:
   neo4j-sync:
-    uses: amado2k5/religions-engine/.github/workflows/neo4j-sync.yml@909d3ea84d4e06af91edd86e3705e295c52a12f5
+    uses: amado2k5/religions-engine/.github/workflows/neo4j-sync.yml@dfc6c57c55c7c36b9a456ba12e304dd2a1a975c0
     with:
       dry_run: ${{ inputs.dry_run }}
       allow_large_delete: ${{ inputs.allow_large_delete }}
