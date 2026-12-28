@@ -75,20 +75,20 @@
    "no_second_source": 3
   },
   "source": {
-   "records": 114,
-   "no_date": 114,
-   "no_place": 114,
-   "no_picture": 114,
+   "records": 115,
+   "no_date": 115,
+   "no_place": 115,
+   "no_picture": 115,
    "no_licence": 0,
-   "no_second_source": 114
+   "no_second_source": 115
   },
   "topic": {
-   "records": 16,
-   "no_date": 16,
-   "no_place": 13,
-   "no_picture": 16,
+   "records": 18,
+   "no_date": 18,
+   "no_place": 15,
+   "no_picture": 18,
    "no_licence": 0,
-   "no_second_source": 13
+   "no_second_source": 15
   },
   "tradition": {
    "records": 63,
