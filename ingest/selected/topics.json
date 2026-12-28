@@ -558,6 +558,27 @@
     }
    ],
    "unfiled": "The article is cited by its DOI and page. The harvest licence entry lacks a version. The text here is a paraphrase."
+  },
+  {
+   "id": "topic/religious-life-after-migration",
+   "label": "Prayer and meals after migration from Ethiopia",
+   "kind": "history",
+   "tie": "Ravit Talmi-Cohn studied how members of the Zera Beta Israel community practised their religion during and after migration from Ethiopia to Israel.",
+   "src": [
+    {
+     "id": "source/article-5070b66e6da3",
+     "loc": "sections 3 and 5, interviews and conclusions",
+     "url": "https://doi.org/10.3390/rel14010034"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "The study draws on 25 interviews and conversations, including ten in Israel in 2022. Participants described combining prayer and Hebrew study with Ethiopian customs. Some described a Simchat Torah meal at a synagogue in Israel that included injera and tala. Talmi-Cohn sees such accounts as evidence of different ways of belonging within the community.",
+     "s": 0
+    }
+   ],
+   "unfiled": "The study is cited by its DOI and section. No words or tables are copied."
   }
  ]
 }
