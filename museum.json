@@ -47,7 +47,15 @@
  "floors": {
   "connections": 1,
   "same_point": 1,
-  "min_nodes": 5
+  "min_nodes": 285,
+  "min_pages": 433,
+  "stories": 0,
+  "guides": 0,
+  "start_people": 0,
+  "typed_queries": 4,
+  "cornerstone_accounts": 0,
+  "major_accounts": 0,
+  "max_writes": 2107
  },
  "budgets": {
   "scripts": 52000,
