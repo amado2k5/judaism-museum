@@ -726,12 +726,19 @@
   {
    "id": "axis/time/the-revolts-against-rome",
    "under": "Time",
-   "name": "the revolts against Rome"
+   "name": "the revolts against Rome",
+   "has": [
+    "object/coin-of-the-bar-kochba-war-walters-102754"
+   ]
   },
   {
    "id": "axis/time/the-mishnah-and-the-two-talmuds",
    "under": "Time",
-   "name": "the Mishnah and the two Talmuds"
+   "name": "the Mishnah and the two Talmuds",
+   "has": [
+    "work/mishnah",
+    "work/babylonian-talmud"
+   ]
   },
   {
    "id": "axis/time/the-geonim-of-babylonia",
@@ -771,7 +778,11 @@
   {
    "id": "axis/time/haskalah-and-emancipation",
    "under": "Time",
-   "name": "Haskalah and emancipation"
+   "name": "Haskalah and emancipation",
+   "has": [
+    "place/odesa",
+    "place/vilnius"
+   ]
   },
   {
    "id": "axis/time/hasidism",
@@ -1019,7 +1030,13 @@
   {
    "id": "axis/texts/the-tanakh-torah-neviim-ketuvim-masorah-cantillation",
    "under": "Texts",
-   "name": "the Tanakh: Torah, Nevi'im, Ketuvim; Masorah, cantillation, the great codices (Aleppo, Leningrad)"
+   "name": "the Tanakh: Torah, Nevi'im, Ketuvim; Masorah, cantillation, the great codices (Aleppo, Leningrad)",
+   "has": [
+    "object/hebrew-bible-castile-met-773026",
+    "work/deuteronomy",
+    "work/leviticus",
+    "work/genesis"
+   ]
   },
   {
    "id": "axis/texts/targums-and-the-septuagint",
@@ -1034,22 +1051,39 @@
   {
    "id": "axis/texts/mishnah-tosefta-both-talmuds-midrash",
    "under": "Texts",
-   "name": "Mishnah, Tosefta, both Talmuds, Midrash"
+   "name": "Mishnah, Tosefta, both Talmuds, Midrash",
+   "has": [
+    "work/mishnah",
+    "work/babylonian-talmud",
+    "passage/mishnah-pesachim-10"
+   ]
   },
   {
    "id": "axis/texts/the-siddur-the-mahzor-the-haggadah-and",
    "under": "Texts",
-   "name": "the siddur, the mahzor, the Haggadah and piyyut"
+   "name": "the siddur, the mahzor, the Haggadah and piyyut",
+   "has": [
+    "work/passover-haggadah",
+    "object/cover-of-a-mahzor-met-910534"
+   ]
   },
   {
    "id": "axis/texts/rashi-maimonides-nahmanides-ibn-ezra-saadia-judah",
    "under": "Texts",
-   "name": "Rashi, Maimonides, Nahmanides, Ibn Ezra, Saadia, Judah Halevi"
+   "name": "Rashi, Maimonides, Nahmanides, Ibn Ezra, Saadia, Judah Halevi",
+   "has": [
+    "place/troyes",
+    "work/kuzari",
+    "work/mishneh-torah"
+   ]
   },
   {
    "id": "axis/texts/mishneh-torah-tur-shulchan-aruch-responsa-down",
    "under": "Texts",
-   "name": "Mishneh Torah, Tur, Shulchan Aruch, responsa down to today"
+   "name": "Mishneh Torah, Tur, Shulchan Aruch, responsa down to today",
+   "has": [
+    "work/mishneh-torah"
+   ]
   },
   {
    "id": "axis/texts/the-zohar-cordovero-luria",
@@ -1074,7 +1108,11 @@
   {
    "id": "axis/texts/womens-prayers-tkhines-glikl-of-hameln-women",
    "under": "Texts",
-   "name": "women's prayers (tkhines), Glikl of Hameln, women scholars and poets"
+   "name": "women's prayers (tkhines), Glikl of Hameln, women scholars and poets",
+   "has": [
+    "passage/neuda-prayer-of-a-mother",
+    "passage/montagu-wednesdays-prayer"
+   ]
   },
   {
    "id": "axis/texts/modern-thought-mendelssohn-cohen-buber-rosenzweig-heschel",
@@ -1115,7 +1153,11 @@
   {
    "id": "axis/practice/daily-prayer-tefillin-tallit-mezuzah",
    "under": "Practice",
-   "name": "daily prayer, tefillin, tallit, mezuzah"
+   "name": "daily prayer, tefillin, tallit, mezuzah",
+   "has": [
+    "object/phylactery-met-442927",
+    "passage/montagu-wednesdays-prayer"
+   ]
   },
   {
    "id": "axis/practice/kashrut",
@@ -1125,7 +1167,12 @@
   {
    "id": "axis/practice/birth-brit-milah-and-naming-of-girls",
    "under": "Practice",
-   "name": "birth, brit milah and naming of girls, bar and bat mitzvah, marriage, divorce, burial and mourning"
+   "name": "birth, brit milah and naming of girls, bar and bat mitzvah, marriage, divorce, burial and mourning",
+   "has": [
+    "object/wedding-cup-met-906820",
+    "object/wedding-ring-walters-11016",
+    "object/circumcision-box-met-910446"
+   ]
   },
   {
    "id": "axis/practice/mikveh",

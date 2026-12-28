@@ -86,3 +86,11 @@ Gemini reviewed nine passages on 27 December 2026. The report appeared in chat. 
 | Fanny Neuda | The title now specifies the daughter’s wedding day, as the source does. |
 | Lilian Montagu | Kept the short form of the name on the record. The source gives her full name. |
 | Edition links and attribution | Sefaria supplied the export. The version metadata names original editions separately. Generic or incomplete links need direct verification before replacement. |
+
+## R-07 · Gemini, 28 December 2026
+
+Gemini checked the internal consistency of the nine catalogue packets. Codex compared the flagged entries to the Met’s open-data rows. No person checked the pages.
+
+The ring 193714 has two possible centuries. The cover 719480 and curtain 849457 have separate dates for their parts. The print 900497 gives publication dates alongside different catalogue bounds. Each now gives the holder’s wording without reducing these dates to a continuous interval. The horn 502076 retains the dimensions with a caution about the reported width.
+
+The holder’s classifications are the evidence for the vessels and horns. The dates and origins of the phylactery, the Mumbai and ram horns, the circumcision box and the pointer keep their qualifications. The Jerusalem view has an open date. The pedestal and scroll holder measurements follow the catalogue.
