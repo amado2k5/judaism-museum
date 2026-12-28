@@ -35,6 +35,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "feasts"
+  },
+  {
+   "name": "texts",
+   "run": "selected",
+   "stage": "objects",
+   "list": "texts"
   }
  ]
 }

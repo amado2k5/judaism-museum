@@ -4,33 +4,38 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "b34880c16b319edc69d0866fa9c814fae2ad0dc6f63c02119002499b827d1865",
+   "inputs": "8f2ede7a61f5603f8cd91b8a3ca7ab411b811567dee4e819e277fc71a5f33fdc",
    "after": ""
   },
   {
    "name": "first",
-   "inputs": "2731184b1cccf7cbda4fb71b5ea902d1304d17d865e982416aa62e00956fe9f1",
-   "after": "47789bbf895f772be1cea9c424a09d8de6639f42a956a182024675165569f080"
+   "inputs": "5d0be34d28a79d00a5cc0ac4317aa03ce1081f68fdda08e21b90d7b903dc3759",
+   "after": "3df32b9cb33231fa43acb0f89c81892d5feaec2928e438057dc4018e5b8a1f6d"
   },
   {
    "name": "places",
-   "inputs": "f780030ebc0207c16fb2b8631e1653f36e6b17476e42f0d189c7315cb763cd40",
-   "after": "7c22fe6855f02bc85de5e76df99e1ddba945d54c6cc5c44fcfa53c73d0036186"
+   "inputs": "a848192197eeb7da0e669575678e713f0655c67c8c1716cf9f826f886d55a5c6",
+   "after": "e67a3570ebf7c4eed00950d96813ae2813a057a5402aebf59e5d1c4455b988cf"
   },
   {
    "name": "communities",
-   "inputs": "d8e6a54d4ab8d65748213b5e26e53bc20da8c01f8987b66e40eb5d31634a6bbd",
-   "after": "0f56b05eb8fbe07a42344e5659ae9ccf748d440691c33779fb98bbb2056840fa"
+   "inputs": "9ac67bef737bc80a34d2349a055d3da852028b898a4ee153c6c96e35ded1b377",
+   "after": "68e866fcee984436c9232bdb92eddcb6b17163c5d3f0c0ee5dd8c1b5c9911f3a"
   },
   {
    "name": "objects",
-   "inputs": "51129043e387a1141056b71cb049f59f6166086e97d4e5ac380f2c1b8b176cae",
-   "after": "ebc50186a4f71b6520b63863dc96ed7f33775e6f7b732f33f4631b013ebb94a6"
+   "inputs": "9d668643aca91f4c13c4b19ede5b92385998a80dc73bb9a5d47a26742ac2527d",
+   "after": "ceea8c875dd1d2d7af128f80d4f254e3280389a66e9f07e282543b1c16911a9d"
   },
   {
    "name": "feasts",
-   "inputs": "3d99a8f1d6b4a852a4ce9b7c3e36e4e00f1a1fc35b1fe41565a55d1c3736d9bb",
-   "after": "80eda0cdba6f89454bb22997a134c41f99a4b1bfc26b427c56d1bcc63d2c1523"
+   "inputs": "eb3f424d1012d0b593161db80da40b1a73da394d54e688f3c5b941f35c87543c",
+   "after": "32e278960f2267933420dea09e1b645243c90b61964d7164c2b015a8b59b1a9b"
+  },
+  {
+   "name": "texts",
+   "inputs": "fab1ad39c33ffc112150a9dbe37021cab786822d6e9fd76b4eb6a73c77e90a9b",
+   "after": "66f83384aa0fb26ab1e7f70c25e19f49d29eea82bedad6ded6a46bf31cfaeffd"
   }
  ]
 }

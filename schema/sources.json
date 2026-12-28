@@ -966,6 +966,138 @@
    "lic": "link-only",
    "url": "https://doi.org/10.3390/rel14030324",
    "publisher": "Religions"
+  },
+  {
+   "id": "source/sefaria-tanach",
+   "kind": "scripture",
+   "label": "Tanach with Ta'amei Hamikra",
+   "desc": "The Hebrew text of tanach.us with vowels and accents, in the export of Sefaria",
+   "lic": "pd",
+   "url": "http://www.tanach.us/Tanach.xml",
+   "publisher": "Sefaria",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/sefaria-jps-1917",
+   "kind": "scripture",
+   "label": "The Holy Scriptures: A New Translation (1917)",
+   "desc": "The translation of the Jewish Publication Society, in the export of Sefaria",
+   "lic": "pd",
+   "url": "https://www.sefaria.org",
+   "publisher": "Sefaria",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/sefaria-yehoyesh",
+   "kind": "scripture",
+   "label": "Yehoyesh's Yiddish Tanakh Translation (1941)",
+   "desc": "In the export of Sefaria, from the Yehoyesh Project",
+   "lic": "cc0",
+   "url": "http://opensiddur.org/praxes/study/yehoyeshs-yiddish-translation-of-the-tanakh/",
+   "publisher": "Sefaria",
+   "inside": [
+    "tradition/ashkenazi-jews"
+   ]
+  },
+  {
+   "id": "source/sefaria-mishnah-1913",
+   "kind": "scripture",
+   "label": "Mishnah, ed. Romm, Vilna 1913",
+   "desc": "In the export of Sefaria",
+   "lic": "pd",
+   "url": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "publisher": "Sefaria",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/sefaria-community",
+   "kind": "scripture",
+   "label": "Sefaria Community Translation",
+   "desc": "English translations by the users of Sefaria",
+   "lic": "cc0",
+   "url": "https://www.sefaria.org",
+   "publisher": "Sefaria",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/sefaria-kuzari-arabic",
+   "kind": "book",
+   "label": "Kitab al Khazari",
+   "desc": "The Judeo-Arabic text of the Kuzari, in the export of Sefaria",
+   "lic": "pd",
+   "url": "http://www.cs.toronto.edu/~yuvalf/kuzari.html",
+   "publisher": "Sefaria",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/sefaria-kuzari-1905",
+   "kind": "book",
+   "label": "Kitab al Khazari, translated by Hartwig Hirschfeld (1905)",
+   "desc": "In the export of Sefaria",
+   "lic": "pd",
+   "url": "http://www.sacred-texts.com/jud/khz/index.htm",
+   "publisher": "Sefaria",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/sefaria-gabirol-1923",
+   "kind": "book",
+   "label": "Selected Religious Poems of Solomon Ibn Gabirol (1923)",
+   "desc": "The Hebrew text of Israel Davidson and the translation of Israel Zangwill, in the export of Sefaria",
+   "lic": "pd",
+   "url": "https://www.nli.org.il/he/books/NNL01",
+   "publisher": "Sefaria",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/sefaria-haggadah",
+   "kind": "scripture",
+   "label": "Pesach Haggadah",
+   "desc": "The Hebrew text of the site Daat, in the export of Sefaria",
+   "lic": "pd",
+   "url": "http://www.daat.ac.il/daat/shabat/pesach/hagada-2.htm",
+   "publisher": "Sefaria",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/sefaria-haggadah-1862",
+   "kind": "scripture",
+   "label": "Pesach Haggadah, Mendes, London, 1862",
+   "desc": "In the export of Sefaria",
+   "lic": "pd",
+   "url": "https://www.sefaria.org",
+   "publisher": "Sefaria",
+   "inside": [
+    "tradition/judaism"
+   ]
+  },
+  {
+   "id": "source/opensiddur-32116",
+   "kind": "web-page",
+   "label": "Prayer of a mother on her daughter's wedding day, by Fanny Neuda (1855)",
+   "desc": "A page of the Open Siddur Project",
+   "lic": "cc-by-sa",
+   "url": "https://opensiddur.org/?p=32116",
+   "publisher": "The Open Siddur Project",
+   "inside": [
+    "tradition/ashkenazi-jews"
+   ]
   }
  ]
 }

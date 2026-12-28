@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "passage": "passage/leviticus-23-1-to-22",
+ "title": "Leviticus 23:1–22",
+ "system": "book, chapter:verse (Jewish numbering)",
+ "versions": [
+  "he-tanach",
+  "en-jps-1917",
+  "yi-yehoyesh"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "he-tanach",
+    "en-jps-1917",
+    "yi-yehoyesh"
+   ],
+   "why": "Each of the editions prints the chapter and the verses with the same numbers.",
+   "source": "source/sefaria-yehoyesh"
+  }
+ ],
+ "notes": [
+  "The marks and the notes of the web page were taken out. No letter was changed."
+ ]
+}

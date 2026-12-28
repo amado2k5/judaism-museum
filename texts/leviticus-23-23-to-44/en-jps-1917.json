@@ -1,0 +1,107 @@
+{
+ "v": 1,
+ "id": "en-jps-1917",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "The Holy Scriptures: A New Translation, Jewish Publication Society, 1917",
+ "translator": "the Jewish Publication Society's board of editors",
+ "lic": "pd",
+ "terms": "Public Domain, as Sefaria marks the version; published in 1917",
+ "source": "source/sefaria-jps-1917",
+ "url": "https://www.sefaria.org",
+ "from": {
+  "file": "texts/passages/leviticus-23-23-to-44.json",
+  "version": 1
+ },
+ "hash": "07ac59c2368594deb46445cbc587a17896fcd60a16892c4a006e48bc97039dd7",
+ "lines": [
+  [
+   "23:23",
+   "And the LORD spoke unto Moses, saying:"
+  ],
+  [
+   "23:24",
+   "Speak unto the children of Israel, saying: In the seventh month, in the first day of the month, shall be a solemn rest unto you, a memorial proclaimed with the blast of horns, a holy convocation."
+  ],
+  [
+   "23:25",
+   "Ye shall do no manner of servile work; and ye shall bring an offering made by fire unto the LORD."
+  ],
+  [
+   "23:26",
+   "And the LORD spoke unto Moses, saying:"
+  ],
+  [
+   "23:27",
+   "Howbeit on the tenth day of this seventh month is the day of atonement; there shall be a holy convocation unto you, and ye shall afflict your souls; and ye shall bring an offering made by fire unto the LORD."
+  ],
+  [
+   "23:28",
+   "And ye shall do no manner of work in that same day; for it is a day of atonement, to make atonement for you before the LORD your God."
+  ],
+  [
+   "23:29",
+   "For whatsoever soul it be that shall not be afflicted in that same day, he shall be cut off from his people."
+  ],
+  [
+   "23:30",
+   "And whatsoever soul it be that doeth any manner of work in that same day, that soul will I destroy from among his people."
+  ],
+  [
+   "23:31",
+   "Ye shall do no manner of work; it is a statute for ever throughout your generations in all your dwellings."
+  ],
+  [
+   "23:32",
+   "It shall be unto you a sabbath of solemn rest, and ye shall afflict your souls; in the ninth day of the month at even, from even unto even, shall ye keep your sabbath."
+  ],
+  [
+   "23:33",
+   "And the LORD spoke unto Moses, saying:"
+  ],
+  [
+   "23:34",
+   "Speak unto the children of Israel, saying: On the fifteenth day of this seventh month is the feast of tabernacles for seven days unto the LORD."
+  ],
+  [
+   "23:35",
+   "On the first day shall be a holy convocation; ye shall do no manner of servile work."
+  ],
+  [
+   "23:36",
+   "Seven days ye shall bring an offering made by fire unto the LORD; on the eighth day shall be a holy convocation unto you; and ye shall bring an offering made by fire unto the LORD; it is a day of solemn assembly; ye shall do no manner of servile work."
+  ],
+  [
+   "23:37",
+   "These are the appointed seasons of the LORD, which ye shall proclaim to be holy convocations, to bring an offering made by fire unto the LORD, a burnt-offering, and a meal-offering, a sacrifice, and drink-offerings, each on its own day;"
+  ],
+  [
+   "23:38",
+   "beside the sabbaths of the LORD, and beside your gifts, and beside all your vows, and beside all your freewill-offerings, which ye give unto the LORD."
+  ],
+  [
+   "23:39",
+   "Howbeit on the fifteenth day of the seventh month, when ye have gathered in the fruits of the land, ye shall keep the feast of the LORD seven days; on the first day shall be a solemn rest, and on the eighth day shall be a solemn rest."
+  ],
+  [
+   "23:40",
+   "And ye shall take you on the first day the fruit of goodly trees, branches of palm-trees, and boughs of thick trees, and willows of the brook, and ye shall rejoice before the LORD your God seven days."
+  ],
+  [
+   "23:41",
+   "And ye shall keep it a feast unto the LORD seven days in the year; it is a statute for ever in your generations; ye shall keep it in the seventh month."
+  ],
+  [
+   "23:42",
+   "Ye shall dwell in booths seven days; all that are home-born in Israel shall dwell in booths;"
+  ],
+  [
+   "23:43",
+   "that your generations may know that I made the children of Israel to dwell in booths, when I brought them out of the land of Egypt: I am the LORD your God."
+  ],
+  [
+   "23:44",
+   "And Moses declared unto the children of Israel the appointed seasons of the LORD."
+  ]
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "v": 1,
+ "about": "Order R-05: the passages of ingest/texts.json and the works that they come from.",
+ "by": "The session religions-build, an AI. No person has checked it.",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "work/deuteronomy",
+   "file": "texts/passages/haazinu-deuteronomy-32.json",
+   "kind": "text",
+   "label": "Deuteronomy",
+   "desc": "A book of the Torah, as the edition of 1917 orders it",
+   "src": [
+    {
+     "id": "source/jps-1917",
+     "loc": "the book Deuteronomy"
+    }
+   ],
+   "tie": "The edition of 1917 prints it among the holy scriptures.",
+   "lic": "pd",
+   "note": "Public domain (published 1917; stated by eBible.org)"
+  },
+  {
+   "id": "work/leviticus",
+   "file": "texts/passages/leviticus-23-1-to-22.json",
+   "kind": "text",
+   "label": "Leviticus",
+   "desc": "A book of the Torah, as the edition of 1917 orders it",
+   "src": [
+    {
+     "id": "source/sefaria-jps-1917",
+     "loc": "the book Leviticus"
+    }
+   ],
+   "tie": "The edition of 1917 prints it among the holy scriptures.",
+   "lic": "pd",
+   "note": "Public Domain, as Sefaria marks the version; published in 1917"
+  },
+  {
+   "id": "work/mishnah",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "legal-work",
+   "label": "Mishnah",
+   "desc": "A collection of laws in six orders",
+   "tie": "Michael Friedländer describes it as the part of the Talmud that holds the traditional laws.",
+   "src": [
+    {
+     "id": "source/gutenberg-73092",
+     "loc": "line 4448 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "The Talmud—which exists in two different recensions, viz., the Jerusalem Talmud and the Babylonian Talmud—consists of two elements, which have to each other the relation of text and commentary, and are called Mishnah (‏משנה‎ “learnt by heart”), and Gemara (‏גמרא‎ lit. “completion,” “a thing settled”); the former contains the traditional laws mostly without argumentation; in the latter these laws are further discussed, examined, and finally settled.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "work/babylonian-talmud",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "legal-work",
+   "label": "Babylonian Talmud",
+   "desc": "One of the two forms of the Talmud",
+   "tie": "Michael Friedländer names it as one of the two forms of the Talmud, which holds laws and narratives.",
+   "src": [
+    {
+     "id": "source/gutenberg-73092",
+     "loc": "line 4454 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "Following the example of the Pentateuch, the Talmud includes two elements: laws and narratives, or Halachah (‏הלכה‎) and Agada (‏אגדה‎); the latter, the Agada, contains history, fables, allegory, meditations, prayers, reflections, philosophical and religious discussions, and a large number of moral sayings.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "work/mishnah"
+    ]
+   ]
+  },
+  {
+   "id": "work/mishneh-torah",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "legal-work",
+   "label": "Mishneh Torah",
+   "desc": "A code of law by Moses Maimonides, in fourteen books",
+   "tie": "Michael Friedländer counts it among the two most important codes of the laws of the Talmud.",
+   "src": [
+    {
+     "id": "source/gutenberg-73092",
+     "loc": "line 4494 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "These laws, as finally settled, were again codified, in various works, the most important of which are the following two: (1) Mishneh-torah (‏משנה תורה‎ or ‏יד החזקה‎ lit. “Copy of the Law,” or “Strong Hand”), by Moses Maimonides (twelfth century) in fourteen books; (2) Shulchan-aruch (‏שלחן ערוך‎, lit. “Table-arranged”), by Rabbi Joseph Caro (sixteenth century).",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "work/babylonian-talmud"
+    ]
+   ]
+  },
+  {
+   "id": "work/kuzari",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "treatise",
+   "label": "Kuzari",
+   "desc": "A book by Judah Halevi",
+   "tie": "Judah Halevi sets out the case for the Jewish religion in it, as a talk with the king of the Khazars.",
+   "src": [
+    {
+     "id": "source/gutenberg-73092",
+     "loc": "line 814 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "R. Judah hallevi, in his “Kuzari,” endeavours to convince the Kuzarite king of the truth of the Jewish religion by philosophical arguments, but gives unhesitatingly the preference and the higher authority to Divine revelation.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/khazars"
+    ]
+   ]
+  },
+  {
+   "id": "work/keter-malkhut",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "poem",
+   "label": "Keter Malkhut",
+   "desc": "A poem by Solomon ibn Gabirol, called the “Royal Crown” in English",
+   "tie": "Michael Friedländer quotes it for what the poet says of the soul and of faith.",
+   "src": [
+    {
+     "id": "source/gutenberg-73092",
+     "loc": "line 755 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "The poet and philosopher Solomon ibn Gabirol, who is lost in enthusiasm in contemplating the powers of the human soul, humbly acknowledges that it was his faith that saved him from fall and ruin.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "work/passover-haggadah",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "book",
+   "label": "Passover Haggadah",
+   "desc": "The book for the first evenings of Passover",
+   "tie": "It holds the service of the Seder.",
+   "src": [
+    {
+     "id": "source/gutenberg-73092",
+     "loc": "line 11244 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/73092"
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "The first two evenings of Passover are therefore called “Seder-evenings,” and the book which contains this Service is generally called Haggadah.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "feast/passover"
+    ]
+   ]
+  },
+  {
+   "id": "passage/haazinu-deuteronomy-32",
+   "file": "texts/passages/haazinu-deuteronomy-32.json",
+   "lic": "pd",
+   "note": "Public domain (the Hebrew text: statement of the Open Scriptures Hebrew Bible)",
+   "kind": "chapter",
+   "label": "Deuteronomy 32, Ha'azinu",
+   "rel": [
+    [
+     "passage_of",
+     "work/deuteronomy"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wlc",
+     "loc": "Deuteronomy 32, Ha'azinu:1–52 (one whole weekly portion; verses 1–43 are a song that Torah scrolls write in two columns)"
+    }
+   ]
+  },
+  {
+   "id": "passage/leviticus-23-1-to-22",
+   "file": "texts/passages/leviticus-23-1-to-22.json",
+   "lic": "pd",
+   "note": "Public Domain, as Sefaria marks the version; statement of Sefaria",
+   "kind": "section",
+   "label": "Leviticus 23:1–22",
+   "desc": "The seasons of the year: Sabbath, Passover and the Feast of Weeks",
+   "rel": [
+    [
+     "passage_of",
+     "work/leviticus"
+    ],
+    [
+     "related_to",
+     "feast/shabbat"
+    ],
+    [
+     "related_to",
+     "feast/passover"
+    ],
+    [
+     "related_to",
+     "feast/shavuot"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sefaria-tanach",
+     "loc": "Leviticus 23:1–22"
+    }
+   ]
+  },
+  {
+   "id": "passage/leviticus-23-23-to-44",
+   "file": "texts/passages/leviticus-23-23-to-44.json",
+   "lic": "pd",
+   "note": "Public Domain, as Sefaria marks the version; statement of Sefaria",
+   "kind": "section",
+   "label": "Leviticus 23:23–44",
+   "desc": "The seasons of the seventh month",
+   "rel": [
+    [
+     "passage_of",
+     "work/leviticus"
+    ],
+    [
+     "related_to",
+     "feast/rosh-hashanah"
+    ],
+    [
+     "related_to",
+     "feast/yom-kippur"
+    ],
+    [
+     "related_to",
+     "feast/sukkot"
+    ],
+    [
+     "related_to",
+     "feast/shemini-atzeret"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sefaria-tanach",
+     "loc": "Leviticus 23:23–44"
+    }
+   ]
+  },
+  {
+   "id": "passage/mishnah-pesachim-10",
+   "file": "texts/passages/mishnah-pesachim-10.json",
+   "lic": "pd",
+   "note": "Public Domain, as Sefaria marks the version; published in 1913",
+   "kind": "chapter",
+   "label": "Mishnah Pesachim 10, the Passover meal",
+   "desc": "The evening of Passover: four cups, the questions of the child, and the story of the way out of Egypt",
+   "rel": [
+    [
+     "passage_of",
+     "work/mishnah"
+    ],
+    [
+     "related_to",
+     "feast/passover"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sefaria-mishnah-1913",
+     "loc": "Mishnah Pesachim 10, the Passover meal"
+    }
+   ]
+  },
+  {
+   "id": "passage/shabbat-31a-hillel-and-shammai",
+   "file": "texts/passages/shabbat-31a-hillel-and-shammai.json",
+   "lic": "cc0",
+   "note": "CC0 1.0, as Sefaria marks the version",
+   "kind": "section",
+   "label": "Shabbat 31a: Hillel and Shammai",
+   "desc": "Three people ask Shammai and then Hillel to convert them",
+   "rel": [
+    [
+     "passage_of",
+     "work/babylonian-talmud"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sefaria-community",
+     "loc": "Babylonian Talmud, Shabbat 31a"
+    }
+   ]
+  },
+  {
+   "id": "passage/gifts-to-the-poor-10-7-to-14",
+   "file": "texts/passages/gifts-to-the-poor-10-7-to-14.json",
+   "lic": "cc0",
+   "note": "CC0 1.0, as Sefaria marks the version",
+   "kind": "section",
+   "label": "Eight levels of charity",
+   "desc": "Maimonides sets eight ways of giving in an order",
+   "rel": [
+    [
+     "passage_of",
+     "work/mishneh-torah"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sefaria-community",
+     "loc": "Mishneh Torah, Gifts to the Poor 10:7–14"
+    }
+   ]
+  },
+  {
+   "id": "passage/kuzari-1-19-to-25",
+   "file": "texts/passages/kuzari-1-19-to-25.json",
+   "lic": "pd",
+   "note": "Public Domain, as Sefaria marks the version; statement of Sefaria",
+   "kind": "section",
+   "label": "Kuzari 1:19–25",
+   "desc": "The parable of the king of India, in Arabic written with Hebrew letters",
+   "rel": [
+    [
+     "passage_of",
+     "work/kuzari"
+    ],
+    [
+     "related_to",
+     "tradition/khazars"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sefaria-kuzari-arabic",
+     "loc": "Kuzari 1:19–25"
+    }
+   ]
+  },
+  {
+   "id": "passage/keter-malkhut-1",
+   "file": "texts/passages/keter-malkhut-1.json",
+   "lic": "pd",
+   "note": "Public Domain, as Sefaria marks the version; published in 1923",
+   "kind": "hymn",
+   "label": "Keter Malkhut, the first part",
+   "desc": "The opening of the “Royal Crown” of Solomon ibn Gabirol",
+   "rel": [
+    [
+     "passage_of",
+     "work/keter-malkhut"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sefaria-gabirol-1923",
+     "loc": "Keter Malkhut, the first part"
+    }
+   ]
+  },
+  {
+   "id": "passage/haggadah-the-four-questions",
+   "file": "texts/passages/haggadah-the-four-questions.json",
+   "lic": "pd",
+   "note": "Public Domain, as Sefaria marks the version; statement of Sefaria",
+   "kind": "section",
+   "label": "Haggadah: the four questions",
+   "desc": "The youngest at the table asks why this night is different",
+   "rel": [
+    [
+     "passage_of",
+     "work/passover-haggadah"
+    ],
+    [
+     "related_to",
+     "feast/passover"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sefaria-haggadah",
+     "loc": "Passover Haggadah: the bread of affliction and the four questions"
+    }
+   ]
+  },
+  {
+   "id": "passage/kaddish-shalem-cochin",
+   "file": "texts/passages/kaddish-shalem-cochin.json",
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (the page of the Open Siddur Project)",
+   "kind": "prayer",
+   "label": "Kaddish Shalem of Cochin",
+   "desc": "A long form of the Kaddish, from prayer books printed for the Jews of Cochin",
+   "rel": [
+    [
+     "related_to",
+     "tradition/cochin-jews"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/opensiddur-30274",
+     "loc": "Kaddish Shalem in the custom of the Jews of Cochin"
+    }
+   ]
+  },
+  {
+   "id": "passage/barukh-sheamar-romaniote",
+   "file": "texts/passages/barukh-sheamar-romaniote.json",
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (the page of the Open Siddur Project)",
+   "kind": "prayer",
+   "label": "Barukh she-Amar, Romaniote rite",
+   "desc": "A morning prayer for the Sabbath whose lines follow the alphabet",
+   "rel": [
+    [
+     "related_to",
+     "tradition/romaniote-jews"
+    ],
+    [
+     "related_to",
+     "feast/shabbat"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/opensiddur-68587",
+     "loc": "Barukh she-Amar in the old Romaniote rite"
+    }
+   ]
+  },
+  {
+   "id": "passage/neuda-prayer-of-a-mother",
+   "file": "texts/passages/neuda-prayer-of-a-mother.json",
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (the page of the Open Siddur Project)",
+   "kind": "prayer",
+   "label": "A mother's prayer on a wedding day",
+   "desc": "A prayer in German by Fanny Neuda, of 1855",
+   "rel": [
+    [
+     "related_to",
+     "tradition/ashkenazi-jews"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/opensiddur-32116",
+     "loc": "Prayer of a mother on her daughter's wedding day"
+    }
+   ]
+  },
+  {
+   "id": "passage/montagu-wednesdays-prayer",
+   "file": "texts/passages/montagu-wednesdays-prayer.json",
+   "lic": "cc0",
+   "note": "CC0 1.0 (the page of the Open Siddur Project)",
+   "kind": "prayer",
+   "label": "Wednesday's Prayer",
+   "desc": "A prayer in English for working girls, by Lilian Montagu, of 1895",
+   "rel": [
+    [
+     "related_to",
+     "person/lilian-montagu"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/opensiddur-50717",
+     "loc": "Wednesday's Prayer"
+    }
+   ]
+  }
+ ]
+}

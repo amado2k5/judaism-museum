@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "id": "en-hirschfeld-1905",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Kitab al Khazari, 1905",
+ "translator": "Hartwig Hirschfeld",
+ "lic": "pd",
+ "terms": "Public Domain, as Sefaria marks the version; published in 1905",
+ "source": "source/sefaria-kuzari-1905",
+ "url": "https://www.sefaria.org",
+ "from": {
+  "file": "texts/passages/kuzari-1-19-to-25.json",
+  "version": 1
+ },
+ "hash": "601fee02302b3379a5313f6090ced68bf77dcf8846b640d25007bbdc3ac5e44d",
+ "lines": [
+  [
+   "1:19",
+   "19. The Rabbi: If thou wert told that the King of India was an excellent man, commanding admiration, and deserving his high reputation, one whose actions were reflected in the justice which rules his country and the virtuous ways of his subjects, would this bind thee to revere him?"
+  ],
+  [
+   "1:20",
+   "20. Al Khazari: How could this bind me, whilst I am not sure if the justice of the Indian people is natural, and not dependent on their king, or due to the king or both?"
+  ],
+  [
+   "1:21",
+   "21. The Rabbi: But if his messenger came to thee bringing presents which thou knowest to be only procurable in India, and in the royal palace, accompanied by a letter in which it is distinctly stated from whom it comes, and to which are added drugs to cure thy diseases, to preserve thy health, poisons for thy enemies, and other means to fight and kill them without battle, would this make thee beholden to him?"
+  ],
+  [
+   "1:22",
+   "22. Al Khazari: Certainly. For this would remove my former doubt that the Indians have a king. I should also acknowledge that a proof of his power and dominion has reached me."
+  ],
+  [
+   "1:23",
+   "23. The Rabbi: How wouldst thou, then, if asked, describe him?"
+  ],
+  [
+   "1:24",
+   "24. Al Khazari: In terms about which I am quite clear, and to these I could add others which were at first rather doubtful, but are no longer so."
+  ],
+  [
+   "1:25",
+   "25. The Rabbi: In this way I answered thy first question. In the same strain spoke Moses to Pharaoh, when he told him: 'The God of the Hebrews sent me to thee,' viz. the God of Abraham, Isaac and Jacob. For Abraham was well known to the nations, who also knew that the divine spirit was in contact with the patriarchs, cared for them, and performed miracles for them. He did not say: 'The God of heaven and earth,' nor 'my Creator and thine sent me.' In the same way God commenced His speech to the assembled people of Israel: 'I am the God whom you worship, who has led you out of the land of Egypt,' but He did not say: 'I am the Creator of the world and your Creator.' Now in the same style I spoke to thee, a Prince of the Khazars, when thou didst ask me about my creed. I answered thee as was fitting, and is fitting for the whole of Israel who knew these things, first from personal experience, and afterwards through uninterrupted tradition, which is equal to the former."
+  ]
+ ]
+}

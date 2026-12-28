@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "passage": "passage/haazinu-deuteronomy-32",
+ "title": "Ha'azinu, Deuteronomy 32:1–52 (one whole weekly portion; verses 1–43 are a song that Torah scrolls write in two columns)",
+ "system": "book, chapter:verse (Jewish numbering)",
+ "versions": [
+  "he-wlc",
+  "en-jps-1917"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "he-wlc",
+    "en-jps-1917"
+   ],
+   "why": "The English edition of 1917 is made after the Masoretic Text and prints its verse numbers.",
+   "source": "source/jps-1917"
+  }
+ ],
+ "notes": [
+  "The Hebrew carries vowels and accents; Torah scrolls have neither."
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "passage": "passage/barukh-sheamar-romaniote",
+ "title": "Barukh she-Amar in the old Romaniote rite",
+ "system": "row of the page of the Open Siddur Project",
+ "versions": [
+  "he-romaniote",
+  "en-open-siddur"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "he-romaniote",
+    "en-open-siddur"
+   ],
+   "why": "The page sets the two versions beside each other in one table.",
+   "source": "source/opensiddur-68587"
+  }
+ ],
+ "notes": [
+  "The marks and the notes of the web page were taken out. No letter was changed."
+ ]
+}

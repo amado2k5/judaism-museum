@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "en-sefaria",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Sefaria Community Translation",
+ "translator": "users of Sefaria",
+ "lic": "cc0",
+ "terms": "CC0 1.0, as Sefaria marks the version",
+ "source": "source/sefaria-community",
+ "url": "https://www.sefaria.org",
+ "from": {
+  "file": "texts/passages/shabbat-31a-hillel-and-shammai.json",
+  "version": 0
+ },
+ "hash": "126fc5d0d0ecc955e6bde97a6550330329ca71bde0c9f4a34a74e0f882c447e1",
+ "lines": [
+  [
+   "31a:5",
+   "It was taught in a baraita that a non-Jew came before Shammai and asked him, \"How many Torahs do you have?\" Shammai responded, \"Two, the Written Torah and the Oral Torah.\" The non-Jew said, \"I believe in the Written Torah, but not in the Oral Torah. Convert me and teach me only the Written Torah.\" Shammai berated the non-Jew and chased him out The non-Jew came before Hillel and Hillel converted him. One day Hillel taught him the alef-bet, and the next day he switched the names of the letters. He said to Hillel, \"Didn't you teach me the opposite yesterday?\" Hillel responded, \"Just as you trust me in the instruction of letters, so to you must trust me in the instruction of the oral Torah.\""
+  ],
+  [
+   "31a:6",
+   "Another time a non-Jew came before Shammai and said, \"I will convert if you can teach me the entire Torah while I stand on one foot.\" Shammai pushed the non-Jews aside with the ruler that was in his hand. The non-Jew came before Hillel and Hillel converted him saying, \"What is hateful to you, do not do to your neighbor, that is the entire Torah, the rest is just commentary, now go and study.\""
+  ],
+  [
+   "31a:7",
+   "Another time a non-Jew was passing behind the Beit Midrash and hear the voice of the sofer who was saying, \"These are the garments you shall make , a breastplate, and an ephod\" (Exodus 28:4) The non-Jews asked, \"Who are these garments for?\" The sofer responded, \"For the Cohen Gadol.\" The same non-Jews said to himself, \"I will go and convert so that they will make me the Cohen Gadol.\" The non-Jew came before Shammai and said, \"Convert me on the condition that you make me Cohen Gadol.\" Shammai pushed him aside with the ruler that was in his hand. The non-Jew came before Hillel, and Hillel converted him."
+  ],
+  [
+   "31a:8",
+   "Hillel said to him, \"We cannot anoint someone unless they learn the ceremonies of kingship, go and learn the ceremonies of kingship.\" The new convert went and learned the ceremonies of kingship. When he arrived at the verse, \"and the common man that draweth nigh shall be put to death\" (Numbers 1:51), he asked, \"Who is this verse speaking about?\" Hillel answered him, \"It's even relevant to David, King of Israel.\" The new convert made himself a \"kal v'chomer\": Israel are called Children of God, and out of God's love for them, they are called the first born children of God. If even in regards to them it is said, \"and the common man that draweth nigh shall be put to death...\" how much more so for me who comes to the Jewish people with his staff and bag."
+  ],
+  [
+   "31a:9",
+   "He came before Shammai and told him: \"How could I have ever qualified to be a high priest? The Torah states: 'and the common man that draweth nigh shall be put to death'\" He came before Hillel and told him: \"You are humble Hillel, may blessings rest on your head for moving me under the wings of the divine presence.\" Eventually the three [converts] happened to meet somewhere and said: \"Shammai's strictness would have killed us. Hillel's humility brought us under the wings of the divine presence.\""
+  ]
+ ]
+}

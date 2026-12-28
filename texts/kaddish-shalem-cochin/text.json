@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "passage": "passage/kaddish-shalem-cochin",
+ "title": "Kaddish Shalem in the custom of the Jews of Cochin",
+ "system": "row of the page of the Open Siddur Project",
+ "versions": [
+  "arc-cochin",
+  "en-open-siddur"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "arc-cochin",
+    "en-open-siddur"
+   ],
+   "why": "The page sets the two versions beside each other in one table.",
+   "source": "source/opensiddur-30274"
+  }
+ ],
+ "notes": [
+  "The marks and the notes of the web page were taken out. No letter was changed.",
+  "The Kaddish is in Aramaic, with parts in Hebrew."
+ ]
+}

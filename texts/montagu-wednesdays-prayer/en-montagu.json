@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "id": "en-montagu",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Lilian Helen Montagu, Prayers for Jewish Working Girls, 1895, Open Siddur Project",
+ "translator": null,
+ "lic": "cc0",
+ "terms": "CC0 1.0 (the page of the Open Siddur Project)",
+ "source": "source/opensiddur-50717",
+ "url": "https://opensiddur.org/?p=50717",
+ "from": {
+  "file": "texts/passages/montagu-wednesdays-prayer.json",
+  "version": 0
+ },
+ "hash": "8dd0772c37164aa7a0ea871c660c51e2917717c670f6ce1e6a021f8f36bcfcf2",
+ "lines": [
+  [
+   "1",
+   "Wednesday’s Prayer."
+  ],
+  [
+   "2",
+   "Almighty God,— In Thy infinite mercy Thou hast been pleased to accept me, unworthy as I am, to be Thy messenger. I belong to an ancient race, whom Thou hast kept alive unto this day, while Thou hast allowed other nations to decay and perish. All this Thou hast done for Thy particular purpose. Thou hast willed that we should teach all peoples at all times to trust in Thee, O God, in Thee alone."
+  ],
+  [
+   "3",
+   "On each one of us Thou hast laid the duty to preach Thy glorious name. Not by force, nor by words, hast Thou bidden us make others believe. Thou hast charged us to let our lives declare Thy praise."
+  ],
+  [
+   "4",
+   "By the beauty and purity of our conduct, by the truthfulness and earnestness of our hearts, we have to bear witness that Thou art our God."
+  ],
+  [
+   "5",
+   "Oh, my Father, make me always proud that I belong to the House of Israel. Let me neyer bring shame upon my people. Train my mind and heart to serve thee in truth and faithfulness, that I may do Thy glorious work."
+  ],
+  [
+   "6",
+   "O God, Thou hast taught me from my youth; and hitherto have I declared Thy glorious works. Even when I am old and grey-headed, O God, forsake me not; until I have showed Thy strength unto this generation, and Thy power to every one that is to come. (Psalms 71:17-18)"
+  ]
+ ]
+}
