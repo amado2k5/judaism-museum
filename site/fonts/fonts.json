@@ -139,9 +139,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/noto-serif-hebrew-var-latin-989c3594ff.woff2",
-  "bytes": 1516,
-  "range": "U+0020, U+0027-0029, U+002C-002E, U+003A-003B, U+2013-2014",
+  "file": "text/noto-serif-hebrew-var-latin-f230068793.woff2",
+  "bytes": 1748,
+  "range": "U+0020, U+0027-0029, U+002C-002E, U+003A-003B, U+003F, U+2013-2014",
   "scripts": [
    "arab",
    "hebr"

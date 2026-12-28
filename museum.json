@@ -5,8 +5,8 @@
   "wikidata": "Q9268"
  },
  "engine": {
-  "ref": "39cebf1dc597ccce291ebfe269ca5f5a14ce635c",
-  "sha": "39cebf1dc597ccce291ebfe269ca5f5a14ce635c"
+  "ref": "f3ca2d9029f57db6092ddedc7c9bba49a657dbbb",
+  "sha": "f3ca2d9029f57db6092ddedc7c9bba49a657dbbb"
  },
  "lang": "en",
  "title": "Judaism in Time",
@@ -50,11 +50,14 @@
   "min_nodes": 5
  },
  "budgets": {
-  "scripts": 50000,
+  "scripts": 52000,
   "fonts": 160000
  },
  "email": "judaism@islam.museum",
  "support": true,
  "raw": "/Volumes/LaCie/judaism-museum-raw",
- "raw_shared": "/Volumes/LaCie/religion-museums"
+ "raw_shared": "/Volumes/LaCie/religion-museums",
+ "pictures": {
+  "never_shown": "muhammad-and-companions"
+ }
 }

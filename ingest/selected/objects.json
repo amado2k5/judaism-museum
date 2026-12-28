@@ -2473,6 +2473,9 @@
   },
   {
    "id": "object/preparation-for-the-passover-met-706551",
+   "flags": [
+    "prophet-depiction"
+   ],
    "file": "datasets/museums/MetObjects.csv",
    "kind": "print",
    "label": "Preparation for the Passover, from \"The Story of Moses, before the Exodus\"",
