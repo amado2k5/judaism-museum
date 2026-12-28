@@ -134,3 +134,7 @@ Gemini distinguished the abstract from its bibliographic details. The authors an
 ## pilgrimage and the graves of the righteous · 28 December 2026
 
 Gemini flagged the scope of the Uman interviews and the meaning of the Ghriba ritual. The entries now distinguish the residents in the study and the author’s interpretation of the stranger saint.
+
+## Hasidic and Mussar books · 28 December 2026
+
+Gemini read both studies. The entries identify the political position of the author of Netivot Shalom and the distinction between the promised and actual number of excerpts in the Ladino collection. The sources give little evidence about the teachings of Safed.

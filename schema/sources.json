@@ -1106,6 +1106,15 @@
    "lic": "cc0",
    "url": "https://doaj.org/",
    "publisher": "DOAJ"
+  },
+  {
+   "id": "source/article-ab27c9bb26ff",
+   "kind": "article",
+   "label": "Ḥam Ribi Avram Finci’s Ladino Translation of Selected Texts from the Zohar as a Rare Glimpse into the Methodology of Traditional Bosnian Sephardic Yeshivot (Adult Learning Clubs) and Its Relation to the Local Sufi Islamic Tradition of Ders",
+   "desc": "Eliezer Papo. Colloquia Humanistica, 2020",
+   "lic": "link-only",
+   "url": "https://doi.org/10.11649/ch.2020.013",
+   "publisher": "Colloquia Humanistica"
   }
  ]
 }

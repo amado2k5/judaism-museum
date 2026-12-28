@@ -1117,7 +1117,11 @@
   {
    "id": "axis/texts/hasidic-and-mussar-books",
    "under": "Texts",
-   "name": "Hasidic and Mussar books"
+   "name": "Hasidic and Mussar books",
+   "has": [
+    "topic/netivot-shalom",
+    "topic/leket-a-zoar"
+   ]
   },
   {
    "id": "axis/texts/karaite-works-and-the-samaritan-torah",
