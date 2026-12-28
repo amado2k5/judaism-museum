@@ -126,3 +126,7 @@ The study of public libraries gives a 1937 estimate and notes resistance to earl
 ## Further topics · Gemini, 28 December 2026
 
 The account of employment distinguishes the mismatch in skills from the opportunity to serve others from the former Soviet Union.
+
+## Jewish aid societies in eastern Siberia · 28 December 2026
+
+Gemini distinguished the abstract from its bibliographic details. The authors and year come from the article record. The account of aid is limited to the two provinces studied.

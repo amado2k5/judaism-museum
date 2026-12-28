@@ -1229,7 +1229,10 @@
   {
    "id": "axis/practice/charity-and-mutual-aid",
    "under": "Practice",
-   "name": "charity and mutual aid"
+   "name": "charity and mutual aid",
+   "has": [
+    "topic/charity-in-eastern-siberia"
+   ]
   },
   {
    "id": "axis/practice/pilgrimage-and-the-graves-of-the-righteous",
