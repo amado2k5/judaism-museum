@@ -1098,6 +1098,14 @@
    "inside": [
     "tradition/ashkenazi-jews"
    ]
+  },
+  {
+   "id": "source/doaj",
+   "kind": "database",
+   "label": "Directory of Open Access Journals, article records",
+   "lic": "cc0",
+   "url": "https://doaj.org/",
+   "publisher": "DOAJ"
   }
  ]
 }

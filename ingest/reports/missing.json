@@ -67,12 +67,20 @@
    "no_second_source": 1
   },
   "source": {
-   "records": 113,
-   "no_date": 113,
-   "no_place": 113,
-   "no_picture": 113,
+   "records": 114,
+   "no_date": 114,
+   "no_place": 114,
+   "no_picture": 114,
    "no_licence": 0,
-   "no_second_source": 113
+   "no_second_source": 114
+  },
+  "topic": {
+   "records": 3,
+   "no_date": 3,
+   "no_place": 2,
+   "no_picture": 3,
+   "no_licence": 0,
+   "no_second_source": 3
   },
   "tradition": {
    "records": 63,
