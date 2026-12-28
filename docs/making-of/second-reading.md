@@ -110,3 +110,7 @@ The other dates compared with Chabad are from the annual lists. Each table gives
 Gemini read the new entries against the attached abstracts and raised questions about the links. Codex compared the claims to the catalogue records and added sources where needed. The entries give examples from the studies. No person has checked them.
 
 The first entry distinguishes archaeological evidence from the biblical accounts. The findings on the seals supply the link to Jerusalem. The sermon entry distinguishes the movement from its literature. The calendar entry presents the two dates for the origin of the calendar as interpretations.
+
+## Further subjects · Gemini, 28 December 2026
+
+The mikveh and kashrut entries concern Jewish practice and give no single community as their owner. The poetry entry uses the source on Sephardi language. The two readings of Genesis now have chapter references. The account of Qumran attributes the interpretation of the site to Vainstub.

@@ -102,6 +102,180 @@
      "loc": "S. Najm, 2005, abstract of Jubilee Calendar Rescued From the Flood Narrative"
     }
    ]
+  },
+  {
+   "id": "topic/ladino-poetry",
+   "label": "Contemporary poetry in Ladino",
+   "kind": "language",
+   "file": "articles/doaj/ladino-judeo-spanish.jsonl",
+   "tie": "Poets write in Judeo-Spanish, also known as Ladino.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Agnieszka August-Zarębska, 2025, abstract of Contemporary Judeo-Spanish Poetry:  Language in Search of a Modern Form",
+     "url": "https://doaj.org/article/229ca25bf7aa4ef4ab0bb98abd9b9ccc"
+    },
+    {
+     "id": "source/article-493c8fb0205b",
+     "loc": "p. 1"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/sephardi-jews",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Agnieszka August-Zarębska studied poetry collections published from 1975 into the 2020s. She describes the use of several languages and writing systems in the books and different ways of spelling Ladino in Latin letters.",
+     "s": 0
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "One study of Sephardi life distinguishes everyday Judeo-Spanish from the language used to translate religious texts from Hebrew."
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "practice/ritual-baths",
+   "label": "The mikveh",
+   "kind": "rite",
+   "file": "articles/doaj/mikveh.jsonl",
+   "tie": "A mikveh is a Jewish ritual bath.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Iulia Bădilaș, 2020, abstract of Ritual baths and the construction of Jewish identities",
+     "url": "https://doaj.org/article/aadd033fdc2447f7afba1b1617af3927"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Iulia Bădilaș discusses immersion and Jewish identity among women and men. She describes how some scholars see the practice as discriminatory towards women and others see it as a source of pride.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "practice/kosher-food-in-denmark",
+   "label": "Keeping kosher in Denmark",
+   "kind": "rule",
+   "file": "articles/doaj/kashrut.jsonl",
+   "tie": "Kashrut is the body of Jewish dietary law. The term kosher describes food that meets its requirements.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Johan Fischer, 2019, abstract of Keeping kosher or not keeping kosher in contemporary Denmark",
+     "url": "https://doaj.org/article/afe9b29ccef245989da569f2d7496b5d"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Johan Fischer examines how Jews in Denmark keep kosher. He argues that the rules governing large-scale production increasingly affect these choices.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/noah-in-the-targum",
+   "label": "Noah in the Targum and other commentaries",
+   "kind": "subject",
+   "file": "articles/doaj/targum.jsonl",
+   "tie": "The Targum is among the Jewish sources that Lena-Sofia Tiemeyer examines in her study of Noah, Abraham and Moses.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Lena-Sofia Tiemeyer, 2007, abstract of The Compassionate God of Traditional Jewish and Christian Exegesis",
+     "url": "https://doaj.org/article/00d3ed3463d74d77bb474c351b33b92d"
+    },
+    {
+     "id": "source/jps-1917",
+     "loc": "Genesis 6 and 7"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "work/genesis",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Tiemeyer compares readings of Genesis and Exodus. She identifies two responses in the commentaries, pleading for others and calling for repentance.",
+     "s": 0
+    },
+    {
+     "k": "record",
+     "s": 1,
+     "t": "The account of Noah and the flood stands in Genesis 6 and 7."
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "topic/qumran-and-covenant-renewal",
+   "label": "The gathering at Qumran",
+   "kind": "history",
+   "file": "articles/doaj/mikveh.jsonl",
+   "tie": "Daniel Vainstub proposes that members of the Yaḥad gathered at Qumran to renew their covenant with God each year.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Daniel Vainstub, 2021, abstract of The Covenant Renewal Ceremony as the Main Function of Qumran",
+     "url": "https://doaj.org/article/8702c61a000d45ff9c354c8e078e1dc6"
+    },
+    {
+     "id": "source/jps-1917",
+     "loc": "Genesis 17, covenant with Abraham"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "work/genesis",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "He argues that the growing number of communities in the first century BCE required facilities for the gathering. In his reading, the southern open space and the buildings around it formed the centre of the event.",
+     "s": 0
+    },
+    {
+     "k": "record",
+     "s": 1,
+     "t": "Genesis 17 describes the covenant with Abraham. The account of the gathering at Qumran is a later interpretation of the site."
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
   }
  ]
 }
