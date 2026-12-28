@@ -11,7 +11,8 @@
   "terms": "BSD-2-Clause and GPL-2.0-or-later; run to make the table, no code copied"
  },
  "tested": [
-  "The Hebrew calendar of ICU, the Unicode library, which is other code: 20 dates compared, 0 differ"
+  "The Hebrew calendar of ICU, the Unicode library, which is other code: 20 dates compared, 0 differ",
+  "Chabad, 2027–2029, outside Israel: 3 observances compared, 0 differ."
  ],
  "limits": [
   "Karaites and Samaritans count differently. Their days are not in this table.",

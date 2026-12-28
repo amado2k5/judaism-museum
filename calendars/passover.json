@@ -11,11 +11,15 @@
   "terms": "BSD-2-Clause and GPL-2.0-or-later; run to make the table, no code copied"
  },
  "tested": [
-  "two other computations of the Hebrew calendar"
+  "two other computations of the Hebrew calendar",
+  "Canadian Jewish Archives, 2026–2030, outside Israel: 4 observances compared, 2 differ. The difference is in 2029, 2030.",
+  "Chabad, 2027–2030, outside Israel: 4 observances compared, 0 differ."
  ],
  "limits": [
   "Karaites and Samaritans count differently. Their days are not in this table.",
-  "The table was not compared with a printed calendar."
+  "The table was not compared with a printed calendar.",
+  "In 2029 the Canadian table gives 1 April for the first day. Chabad gives the evening of 30 March, so the first day is 31 March.",
+  "In 2029 the Canadian table gives 1 April for the first day. Chabad gives the evening of 30 March, so the first day is 31 March. In 2030 the Canadian table starts on 19 April. Chabad gives the evening of 17 April, so the first day is 18 April."
  ],
  "days": [
   {
