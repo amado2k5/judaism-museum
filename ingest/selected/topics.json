@@ -708,6 +708,42 @@
      "t": "The Library of Congress identifies a commentary on Esther printed in Safed in 1577 and a copy of Leviticus printed there in 1833."
     }
    ]
+  },
+  {
+   "id": "topic/the-zohar-cordovero-luria",
+   "label": "The Zohar, Cordovero and Luria",
+   "kind": "history",
+   "tie": "The Zohar was central to the study of Kabbalah in Safed.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/posen-kabbalah",
+     "loc": "The Zohar and the mystics of Safed",
+     "url": "https://www.posenlibrary.com/guide/rise-kabbalah"
+    },
+    {
+     "id": "source/mystics-safed",
+     "loc": "Divine Emanations",
+     "url": "https://www.myjewishlearning.com/article/the-mystics-of-safed/"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Yosef Kaplan describes the varied manuscripts of the Zohar and the transmission of Isaac Luria’s teachings by his disciples."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "Dan Cohn-Sherbok describes Moses Cordovero’s work of organising earlier mystical teachings."
+    }
+   ],
+   "unfiled": "The account paraphrases two published studies cited by address."
   }
  ]
 }

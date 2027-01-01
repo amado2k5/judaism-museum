@@ -1142,6 +1142,24 @@
    "desc": "Words Like Sapphires. Hebraica at the Library of Congress, 1912–2012.",
    "publisher": "Library of Congress",
    "url": "https://loc.gov/exhibits/words-like-sapphires/holy-land-holy-tongue.html"
+  },
+  {
+   "id": "source/posen-kabbalah",
+   "label": "The Rise of Kabbalah",
+   "kind": "web-page",
+   "lic": "link-only",
+   "desc": "Yosef Kaplan. Introduction to volume 5 of the Posen Library.",
+   "publisher": "Posen Library",
+   "url": "https://www.posenlibrary.com/guide/rise-kabbalah"
+  },
+  {
+   "id": "source/mystics-safed",
+   "label": "The Mystics of Safed",
+   "kind": "web-page",
+   "lic": "link-only",
+   "desc": "Dan Cohn-Sherbok. From Jewish and Christian Mysticism, An Introduction.",
+   "publisher": "My Jewish Learning",
+   "url": "https://www.myjewishlearning.com/article/the-mystics-of-safed/"
   }
  ]
 }
