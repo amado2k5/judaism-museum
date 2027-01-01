@@ -744,6 +744,73 @@
     }
    ],
    "unfiled": "The account paraphrases two published studies cited by address."
+  },
+  {
+   "id": "topic/jewish-communities-in-1648",
+   "label": "Jewish communities in Ukraine in 1648",
+   "kind": "history",
+   "tie": "In 1648 Jewish families fled to fortified towns as Cossack forces advanced through the Ukrainian lands.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/hanover-chronicle",
+     "loc": "Pages 37–38 and 50–52, note 97",
+     "url": "https://ukrainianjewishencounter.org/media/ganover_book_compressed.pdf"
+    },
+    {
+     "id": "source/stampfer-1648",
+     "loc": "Conclusions, pages 221–222",
+     "url": "https://home.uncg.edu/~jwjones/ukraine/jewish-victims-1648.pdf"
+    },
+    {
+     "id": "source/stampfer-uprising",
+     "loc": "Pages 36–39 and 44–45",
+     "url": "https://doi.org/10.14653/ju.2015.03"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Nathan Hanover describes families seeking refuge in Nemyriv and other towns."
+    },
+    {
+     "k": "found",
+     "s": 2,
+     "t": "Shaul Stampfer compares estimates of the Jewish population before the uprising with evidence about survivors."
+    }
+   ],
+   "unfiled": "The chronicle and the studies are cited by page."
+  },
+  {
+   "id": "topic/jewish-communities-after-1096",
+   "label": "Jewish communities in the Rhineland after 1096",
+   "kind": "history",
+   "tie": "Jewish accounts of the First Crusade describe burial, mourning and the return to communal prayer.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/shum-written-sources",
+     "loc": "Entries 15–18",
+     "url": "https://gdke.rlp.de/fileadmin/gdke/Wer_wir_sind/Werlterbe_Sekretariat/Written_Sources_on_the_History_of_ShUM_Sites_of_Speyer__Worms_and_Mainz.pdf"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "The source collection preserves accounts of the dead at Worms and Mainz and of the inauguration of the synagogue at Speyer in 1104."
+    }
+   ],
+   "unfiled": "The dossier is cited by entry number."
   }
  ]
 }

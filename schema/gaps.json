@@ -765,7 +765,10 @@
   {
    "id": "axis/time/1096-and-after",
    "under": "Time",
-   "name": "1096 and after"
+   "name": "1096 and after",
+   "has": [
+    "topic/jewish-communities-after-1096"
+   ]
   },
   {
    "id": "axis/time/expulsions",
@@ -794,7 +797,10 @@
   {
    "id": "axis/time/1648",
    "under": "Time",
-   "name": "1648"
+   "name": "1648",
+   "has": [
+    "topic/jewish-communities-in-1648"
+   ]
   },
   {
    "id": "axis/time/haskalah-and-emancipation",
