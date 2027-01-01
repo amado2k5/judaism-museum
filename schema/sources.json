@@ -1133,6 +1133,15 @@
    "desc": "Tero Alstola. Version of 23 July 2021, excluding Yahudu and the Murasu archive.",
    "publisher": "Zenodo",
    "url": "https://zenodo.org/records/5126937"
+  },
+  {
+   "id": "source/loc-safed",
+   "label": "Holy Land and Holy Tongue",
+   "kind": "web-page",
+   "lic": "link-only",
+   "desc": "Words Like Sapphires. Hebraica at the Library of Congress, 1912–2012.",
+   "publisher": "Library of Congress",
+   "url": "https://loc.gov/exhibits/words-like-sapphires/holy-land-holy-tongue.html"
   }
  ]
 }

@@ -154,3 +154,7 @@ Gemini read both sections of Dubnow with numbered lines and notes through lines 
 ## Exile and return · 1 January 2027
 
 Gemini reviewed Graetz’s chapters XVIII and XIX and the guide to Alstola’s dataset. The initial CSV attachment appeared empty. I supplied all rows as numbered text and Gemini confirmed the 79 rows, 61 distinct identifiers and twelve doubtful identifications. I checked those counts independently. The revision identifies Graetz’s nineteenth-century account and adds the dispute over who could join in rebuilding the temple.
+
+## Safed · 1 January 2027
+
+Gemini read three chapters of Graetz through lines 12931, 18137 and 19269 and the Library of Congress exhibit through its final item. It found the cited claims supported but flagged the omission of Graetz’s hostility to Luria’s teachings. The revision attributes this view, adds the title and printer’s mark of the Esther commentary and describes Saragossi’s work settling disputes.
