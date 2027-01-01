@@ -150,3 +150,7 @@ Gemini read chapter IV of Graetz and chapter II of Abrahams. It flagged the dist
 ## The Council of Four Lands · 1 January 2027
 
 Gemini read both sections of Dubnow with numbered lines and notes through lines 4149 and 7311. It found the claims supported and questioned the emphasis on defending communal interests. I added Dubnow’s criticism of the selection of delegates and distinguished it from complaints about local taxation.
+
+## Exile and return · 1 January 2027
+
+Gemini reviewed Graetz’s chapters XVIII and XIX and the guide to Alstola’s dataset. The initial CSV attachment appeared empty. I supplied all rows as numbered text and Gemini confirmed the 79 rows, 61 distinct identifiers and twelve doubtful identifications. I checked those counts independently. The revision identifies Graetz’s nineteenth-century account and adds the dispute over who could join in rebuilding the temple.

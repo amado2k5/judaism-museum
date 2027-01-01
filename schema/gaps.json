@@ -719,7 +719,10 @@
   {
    "id": "axis/time/exile-and-return",
    "under": "Time",
-   "name": "exile and return"
+   "name": "exile and return",
+   "has": [
+    "topic/exile-and-return"
+   ]
   },
   {
    "id": "axis/time/the-second-temple",

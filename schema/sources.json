@@ -1124,6 +1124,15 @@
    "url": "https://www.gutenberg.org/ebooks/6971",
    "publisher": "Project Gutenberg",
    "lic": "pd"
+  },
+  {
+   "id": "source/alstola-judeans",
+   "label": "Prosopographical Database of Judeans in Babylonia",
+   "kind": "dataset",
+   "lic": "cc0",
+   "desc": "Tero Alstola. Version of 23 July 2021, excluding Yahudu and the Murasu archive.",
+   "publisher": "Zenodo",
+   "url": "https://zenodo.org/records/5126937"
   }
  ]
 }

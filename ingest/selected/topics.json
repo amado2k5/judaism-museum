@@ -636,6 +636,42 @@
      "t": "Simon Dubnow describes how the meetings grew from courts of appeal into assemblies that regulated elections, judicial powers and the publication of books."
     }
    ]
+  },
+  {
+   "id": "topic/exile-and-return",
+   "label": "Exile and return",
+   "kind": "history",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "tie": "Babylonian documents preserve traces of people who lived far from Judah.",
+   "x": {
+    "s": {
+     "tie": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/gutenberg-43056",
+     "loc": "Chapters XVIII and XIX",
+     "url": "https://www.gutenberg.org/ebooks/43056"
+    },
+    {
+     "id": "source/alstola-judeans",
+     "loc": "Row numbers and the guide to the ID and JUDEAN columns",
+     "url": "https://zenodo.org/records/5126937"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Heinrich Graetz describes the rebuilding of the temple in Jerusalem and the families who remained in Babylonia."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "Tero Alstola records people of probable or doubtful Judean descent in documents including ration lists and marriage agreements."
+    }
+   ]
   }
  ]
 }
