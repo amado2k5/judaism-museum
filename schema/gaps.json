@@ -778,7 +778,10 @@
   {
    "id": "axis/time/safed",
    "under": "Time",
-   "name": "Safed"
+   "name": "Safed",
+   "has": [
+    "topic/safed"
+   ]
   },
   {
    "id": "axis/time/the-council-of-four-lands",

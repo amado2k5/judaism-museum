@@ -672,6 +672,42 @@
      "t": "Tero Alstola records people of probable or doubtful Judean descent in documents including ration lists and marriage agreements."
     }
    ]
+  },
+  {
+   "id": "topic/safed",
+   "label": "Safed",
+   "kind": "history",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "tie": "The town in northern Galilee drew scholars and printers.",
+   "x": {
+    "s": {
+     "tie": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/gutenberg-43900",
+     "loc": "Chapters XIII, XVI and XVII",
+     "url": "https://www.gutenberg.org/ebooks/43900"
+    },
+    {
+     "id": "source/loc-safed",
+     "loc": "The first and second printing presses in Safed",
+     "url": "https://loc.gov/exhibits/words-like-sapphires/holy-land-holy-tongue.html"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Heinrich Graetz describes the dispute over ordination and Joseph Karo’s work on the Shulchan Aruch."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "The Library of Congress identifies a commentary on Esther printed in Safed in 1577 and a copy of Leviticus printed there in 1833."
+    }
+   ]
   }
  ]
 }
