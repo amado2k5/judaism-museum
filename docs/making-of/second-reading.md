@@ -162,3 +162,11 @@ Gemini read three chapters of Graetz through lines 12931, 18137 and 19269 and th
 ## The Zohar, Cordovero and Luria · 1 January 2027
 
 Gemini checked Kaplan’s guide through the last note and Cohn-Sherbok’s account through its closing credit. It found the claims supported and pointed out omissions about the exile of the shekhinah and the purification of the disciples. I added both. The reference to the full title of Cordovero’s book comes from Kaplan. The guide’s note numbering is inconsistent, so the account cites the discussion itself.
+
+## Jewish communities in Ukraine in 1648 · 1 January 2027
+
+Gemini read Stampfer’s 2003 and 2015 papers through their final notes and the 2010 Ukrainian edition of Hanover’s chronicle in three sections. The sections cover the complete text through the indexes. A separate reading compared the draft to all three texts. I checked note 97 on Nemyriv, note 10 on refugees in Kyiv and the scope of the two estimates. I added the route by which the Kyiv report reached Stampfer and distinguished the estimate of deaths from a count of murders.
+
+## Jewish communities in the Rhineland after 1096 · 1 January 2027
+
+Gemini reviewed the five sections of the ShUM source dossier and its bibliography. The collection selects passages about the sites. I checked the account against entries 15–18. The separate reading of the draft and the first section identified the location of the survivors in Worms, the names of the poets and the distinction between the Ark and the scrolls at Speyer. I added the date of the inauguration and specified which account describes each town.

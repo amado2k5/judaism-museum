@@ -1160,6 +1160,42 @@
    "desc": "Dan Cohn-Sherbok. From Jewish and Christian Mysticism, An Introduction.",
    "publisher": "My Jewish Learning",
    "url": "https://www.myjewishlearning.com/article/the-mystics-of-safed/"
+  },
+  {
+   "id": "source/hanover-chronicle",
+   "label": "Hlybokyi mul. Khronika Natana Hanovera",
+   "kind": "book",
+   "lic": "link-only",
+   "publisher": "Dukh i Litera",
+   "desc": "Nathan Hanover. Ukrainian edition, edited and annotated by Natalia Yakovenko, Kyiv, 2010.",
+   "url": "https://ukrainianjewishencounter.org/media/ganover_book_compressed.pdf"
+  },
+  {
+   "id": "source/stampfer-1648",
+   "label": "What Actually Happened to the Jews of Ukraine in 1648?",
+   "kind": "article",
+   "lic": "link-only",
+   "publisher": "Jewish History",
+   "desc": "Shaul Stampfer. Jewish History 17, no. 2, 2003, pages 207–227.",
+   "url": "https://home.uncg.edu/~jwjones/ukraine/jewish-victims-1648.pdf"
+  },
+  {
+   "id": "source/stampfer-uprising",
+   "label": "Jewish Population Losses in the Course of the Khmelnytsky Uprising",
+   "kind": "article",
+   "lic": "link-only",
+   "publisher": "Judaica Ukrainica",
+   "desc": "Shaul Stampfer. Judaica Ukrainica 4, 2015, pages 36–52.",
+   "url": "https://doi.org/10.14653/ju.2015.03"
+  },
+  {
+   "id": "source/shum-written-sources",
+   "label": "Written Sources on the History of ShUM Sites of Speyer, Worms and Mainz, 10th to 17th Centuries",
+   "kind": "document",
+   "lic": "link-only",
+   "publisher": "State of Rhineland-Palatinate",
+   "desc": "Source dossier for the World Heritage nomination of the ShUM sites.",
+   "url": "https://gdke.rlp.de/fileadmin/gdke/Wer_wir_sind/Werlterbe_Sekretariat/Written_Sources_on_the_History_of_ShUM_Sites_of_Speyer__Worms_and_Mainz.pdf"
   }
  ]
 }
