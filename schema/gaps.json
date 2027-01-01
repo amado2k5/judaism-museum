@@ -1127,7 +1127,10 @@
   {
    "id": "axis/texts/the-zohar-cordovero-luria",
    "under": "Texts",
-   "name": "the Zohar, Cordovero, Luria"
+   "name": "the Zohar, Cordovero, Luria",
+   "has": [
+    "topic/the-zohar-cordovero-luria"
+   ]
   },
   {
    "id": "axis/texts/hasidic-and-mussar-books",

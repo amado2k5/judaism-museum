@@ -158,3 +158,7 @@ Gemini reviewed Graetz’s chapters XVIII and XIX and the guide to Alstola’s d
 ## Safed · 1 January 2027
 
 Gemini read three chapters of Graetz through lines 12931, 18137 and 19269 and the Library of Congress exhibit through its final item. It found the cited claims supported but flagged the omission of Graetz’s hostility to Luria’s teachings. The revision attributes this view, adds the title and printer’s mark of the Esther commentary and describes Saragossi’s work settling disputes.
+
+## The Zohar, Cordovero and Luria · 1 January 2027
+
+Gemini checked Kaplan’s guide through the last note and Cohn-Sherbok’s account through its closing credit. It found the claims supported and pointed out omissions about the exile of the shekhinah and the purification of the disciples. I added both. The reference to the full title of Cordovero’s book comes from Kaplan. The guide’s note numbering is inconsistent, so the account cites the discussion itself.
