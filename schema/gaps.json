@@ -780,7 +780,10 @@
   {
    "id": "axis/time/the-council-of-four-lands",
    "under": "Time",
-   "name": "the Council of Four Lands"
+   "name": "the Council of Four Lands",
+   "has": [
+    "topic/the-council-of-four-lands"
+   ]
   },
   {
    "id": "axis/time/1648",
