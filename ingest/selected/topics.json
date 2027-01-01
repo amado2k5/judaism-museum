@@ -615,6 +615,27 @@
      "t": "Israel Abrahams describes the Geonim as interpreters of Jewish law who adapted rulings to changing needs."
     }
    ]
+  },
+  {
+   "id": "topic/the-council-of-four-lands",
+   "label": "The Council of Four Lands",
+   "kind": "history",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "tie": "Jewish communal leaders met at fairs to hear disputes and make rules for their communities.",
+   "src": [
+    {
+     "id": "source/gutenberg-41547",
+     "loc": "Chapter IV, section 1 and chapter VI, section 1",
+     "url": "https://www.gutenberg.org/ebooks/41547"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Simon Dubnow describes how the meetings grew from courts of appeal into assemblies that regulated elections, judicial powers and the publication of books."
+    }
+   ]
   }
  ]
 }

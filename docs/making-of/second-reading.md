@@ -146,3 +146,7 @@ Gemini distinguished the 2022 interviews from a different study of earlier emigr
 ## The Geonim of Babylonia · 28 December 2026
 
 Gemini read chapter IV of Graetz and chapter II of Abrahams. It flagged the distinction between the title at Sura and the broader historical use of Geonim, and the limits of a chapter covering 640 to 760. The page attributes the distinction to Graetz, avoids his judgements about other communities and names the period he describes.
+
+## The Council of Four Lands · 1 January 2027
+
+Gemini read both sections of Dubnow with numbered lines and notes through lines 4149 and 7311. It found the claims supported and questioned the emphasis on defending communal interests. I added Dubnow’s criticism of the selection of delegates and distinguished it from complaints about local taxation.
